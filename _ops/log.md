@@ -2516,3 +2516,10 @@ title: "활동 로그"
 - raw 미처리 **0건** — 139개 대조, 탐지 9건은 전부 기처리분(지난주와 동일)
 - 자동 갱신: `_ops/status.md` 6곳(INGEST 90→95 · 소스 226→231 · 개념 82→83 · 총 md 471→477 · 헤더 날짜 · 마지막 갱신) / `wiki/overview.md` 핵심 테마 1줄 추가(monetization-regulation), 커버리지 변경 없음
 - changelog 2026-11 4주차 블록 반영(사용자 승인, updated 11-25)
+
+## [2026-11-25] 배포 | 주간 LINT 배포 창구 — push 1건
+
+- push: **ec3872e** (11-17·11-24 ingest 5건 + 주간 lint + changelog 11월 4주차 + source radar 파사본 위클리 규칙, 사용자 승인). 직전 push는 287375f(66ae8d5 배포 기록 커밋이 이번에 함께 올라감). 빌드 검사 통과(477 파싱 · 1,002 emit) · 줄바꿈 churn 0
+- my-wiki `Update Quartz` run 45551817819 success (15s) — QUARTZ_TOKEN 정상
+- `Deploy Quartz site to GitHub Pages` run **45551844508 success** (1m34s, 2026-11-25T05:13:06Z)
+- deck 신규·수정 없음 → 단독 배포본(`dist/`) 재생성 불필요 / 챗봇 재색인 해당 없음(delist) / Quartz repo 변경 없음
