@@ -2667,3 +2667,10 @@ title: "활동 로그"
 - 카탈로그: concepts/all(2행, updated 11-17 → 12-07) · comparisons/all(1행, updated 08-31 → 12-07) · index.md(개념 83 → 85 · 비교 22 → 23 · 소스 241 · pill 3개) · overview 핵심 테마 2줄 · `_ops/status.md`(INGEST 105 · 소스 241 · 개념 85 · 비교 23 · 총 md 490)
 - 줄바꿈: 12-07 lint에서 잡은 churn 3건(game-pricing-strategy · steam-next-fest → CRLF 복원, log.md → LF 복원) 해소. 이번 편집은 전부 바이트 단위 치환으로 기존 방식 유지
 - **미커밋 상태**
+
+## [2026-12-07] 배포 | 주간 LINT 배포 창구 — push 1건
+
+- push: **772cc06** (11-30 ingest 6건 + 12-07 ingest 4건 + 신규 페이지 3건(coop-play · gacha-battle-pass · data-vendor-estimates) + lint 2회분 + changelog 11월 5주차·12월 1주차, 사용자 승인). 직전 push는 ec3872e(285ea2a 배포 기록 커밋이 이번에 함께 올라감). 빌드 검사 통과(490 파싱 · 1,028 emit) · 줄바꿈 churn 0
+- my-wiki `Update Quartz` run 47739703736 success — QUARTZ_TOKEN 정상
+- `Deploy Quartz site to GitHub Pages` run **47739727933 success** (1m47s, 2026-12-07T03:05:22Z)
+- deck 신규·수정 없음 → 단독 배포본(`dist/`) 재생성 불필요 / 챗봇 재색인 해당 없음(delist) / Quartz repo 변경 없음
