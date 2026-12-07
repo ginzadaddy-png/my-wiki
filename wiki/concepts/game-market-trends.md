@@ -1,10 +1,10 @@
 ---
 title: "게임 시장 트렌드"
 type: concept
-sources: ["[[gdc26-newzoo-market-analysis]]", "[[sensortower-2026-report]]", "[[matthew-ball-2026-report]]", "[[gdc26-idg-finding-signal-noise]]", "[[missing-middle-paradigm-shift-2026]]", "[[bain-gaming-report-2026]]", "[[newzoo-pc-console-2026]]", "[[newzoo-ggmr-2026-preview]]", "[[ukyou-sweden-steam-2025]]", "[[capcom-fy26-ir]]", "[[carless-genres-ruled-steam-2025-06]]", "[[zukowski-2025-year-review]]", "[[alinea-steam-record-year-2026]]", "[[sp-kagan-console-shipments-2026]]", "[[naavik-ai-memory-console-economics-2026-07]]", "[[pearl-abyss-ir-1q26]]", "[[alinea-ps-physical-fc27-odyssey-2026-07]]", "[[sony-ir-1q-fy2026]]", "[[alinea-phantom-blade-zero-preorder-2026-08]]", "[[circana-us-physical-lowest-2026-07]]", "[[gi-newzoo-console-gta6-2026-08]]", "[[carless-hit-pc-genres-2021-2025]]", "[[gi-newzoo-ggmr-2026-release-2026-09]]", "[[alinea-phantom-blade-zero-ff-resonance-2026-10]]", "[[carless-ai-signifier-engines-2026-10]]", "[[phantom-blade-zero-launch-4m-2026-11]]"]
+sources: ["[[gdc26-newzoo-market-analysis]]", "[[sensortower-2026-report]]", "[[matthew-ball-2026-report]]", "[[gdc26-idg-finding-signal-noise]]", "[[missing-middle-paradigm-shift-2026]]", "[[bain-gaming-report-2026]]", "[[newzoo-pc-console-2026]]", "[[newzoo-ggmr-2026-preview]]", "[[ukyou-sweden-steam-2025]]", "[[capcom-fy26-ir]]", "[[carless-genres-ruled-steam-2025-06]]", "[[zukowski-2025-year-review]]", "[[alinea-steam-record-year-2026]]", "[[sp-kagan-console-shipments-2026]]", "[[naavik-ai-memory-console-economics-2026-07]]", "[[pearl-abyss-ir-1q26]]", "[[alinea-ps-physical-fc27-odyssey-2026-07]]", "[[sony-ir-1q-fy2026]]", "[[alinea-phantom-blade-zero-preorder-2026-08]]", "[[circana-us-physical-lowest-2026-07]]", "[[gi-newzoo-console-gta6-2026-08]]", "[[carless-hit-pc-genres-2021-2025]]", "[[gi-newzoo-ggmr-2026-release-2026-09]]", "[[alinea-phantom-blade-zero-ff-resonance-2026-10]]", "[[carless-ai-signifier-engines-2026-10]]", "[[phantom-blade-zero-launch-4m-2026-11]]", "[[gi-sp-console-price-2028-2026-11]]", "[[gi-gta6-week-one-impact-2026-11]]"]
 related: ["[[marketing-strategy|마케팅 전략]]", "[[launch-metrics|흥행 예측 지표]]", "[[indie-business-strategy|인디 비즈니스 전략]]", "[[catalog-economics|카탈로그 이코노믹스]]", "[[console-retail-strategy|콘솔 리테일·유통 전략]]", "[[mid-price-sweet-spot|중가 프리미엄 스위트스폿]]", "[[long-tail-survival-economics|롱테일 생존 경제학]]", "[[2026-08-03-console-retail-arpu-focus|콘솔 물리 유통 폐지는 옳은가 — 확장 vs 수익]]", "[[gta-6|GTA 6]]", "[[call-of-duty|Call of Duty]]"]
 created: 2026-04-20
-updated: 2026-11-02
+updated: 2026-11-30
 confidence: high
 ---
 
@@ -74,6 +74,8 @@ AI 메모리 쇼크발 가격 인상으로 콘솔 출하가 꺾인다. S&P Globa
 **실측 대조** ([[sony-ir-1q-fy2026]]): PS5 2026 Q1(4~6월) 출하는 **160만 대로 전년 동기 250만 대 대비 -36%** — Kagan의 연간 -19.5% 전망보다 가파르다(단 Q1은 계절적 비수기라 연간 추세와 직결되지 않음). 누적 출하 9,530만 대. 한편 소니는 **FY26 판매 예상량에 필요한 메모리를 확보했고 하드웨어 수익성 계획에도 변화가 없다**고 밝혀, AI 메모리 쇼크가 원가를 압박한다는 주장을 일부 반박한다 — 다만 *출하 전망 자체를 낮게 잡아둔 상태에서 확보한 것*이라는 점은 감안해야 한다.
 
 > 💡 **개발사 함의:** 콘솔 *설치기반 성장 정체 → 신작 TAM(총 시장) 압박*. 프리미엄 콘솔 AAA 의존도가 높을수록 리스크. 대응은 (1) 저가 기기(Switch 2)·구세대·PC·클라우드로 **멀티플랫폼 분산**, (2) 위의 [저가 프리미엄 부상](#저가-프리미엄의-부상)·PC 카탈로그 축과 연결. 회복은 부품 위기 2028 완화 + 차세대기 \$600–800 전제 → 그 전까진 콘솔 신규 하드웨어 TAM이 좁다.
+
+**2026-11 갱신 — 가격 인하는 빨라야 2028년** ([[gi-sp-console-price-2028-2026-11]]). 같은 S&P Global Kagan이 DRAM 증설 일정으로 시점을 다시 짚었다. 증설 누계가 2026년 말 18.4만 장, 2027년 말 43.4만 장, 2028년 81.9만 장(300mm 환산 웨이퍼)이라 공급이 풀리는 것은 2028년부터다. 애널리스트 Barbour는 이것이 "대화가 시작되는 시점"일 뿐이라고 단서를 단다 — 메모리 회사는 데이터센터를 보고 증설하므로 그쪽 수요가 더 커지면 늘어난 공급을 다 먹는다. 2027년 내내 기기 값은 적어도 지금 수준이라는 전망이다. 차세대 Xbox는 2028년 · \$1,200–\$1,800라는 소문이 돌아 위 "\$600–800 전제"와 거리가 멀다. 이 제약이 실제로 드러난 사례가 [[gta-6|GTA 6]]다 — 출시 1주 만에 애널리스트들이 콘솔 대수를 판매의 천장으로 지목했다([[gi-gta6-week-one-impact-2026-11]]).
 
 ## 콘솔 소매 채널이 사라진다 — 마진을 걷는 쪽으로 ([[alinea-ps-physical-fc27-odyssey-2026-07]])
 

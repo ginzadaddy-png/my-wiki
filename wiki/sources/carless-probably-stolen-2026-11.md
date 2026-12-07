@@ -5,9 +5,9 @@ source_url: "https://newsletter.gamediscover.co/p/how-probably-stolen-traded-up-
 source_author: "Simon Carless (GameDiscoverCo)"
 source_published: 2026-11-03
 sources: []
-related: ["[[launch-metrics|흥행 예측 지표]]", "[[playtesting|플레이테스팅]]", "[[roguelike|로그라이크]]", "[[game-pricing-strategy|게임 가격 전략]]", "[[small-team-development|소규모 팀 개발]]", "[[publisher-deal-structures|퍼블리셔 계약 구조]]", "[[steam-next-fest|Steam Next Fest]]", "[[game-market-trends|게임 시장 트렌드]]", "[[carless-wishlist-conversions-2025-10]]", "[[alinea-wardogs-launch-2026-09]]"]
+related: ["[[launch-metrics|흥행 예측 지표]]", "[[playtesting|플레이테스팅]]", "[[roguelike|로그라이크]]", "[[game-pricing-strategy|게임 가격 전략]]", "[[small-team-development|소규모 팀 개발]]", "[[publisher-deal-structures|퍼블리셔 계약 구조]]", "[[steam-next-fest|Steam Next Fest]]", "[[game-market-trends|게임 시장 트렌드]]", "[[carless-wishlist-conversions-2025-10]]", "[[alinea-wardogs-launch-2026-09]]", "[[gi-tinybuild-ai-clones-2026-11]]"]
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-11-30
 confidence: medium
 ---
 
@@ -53,7 +53,7 @@ Probably Stolen은 사이버펑크 상점 운영 시뮬레이터(로그라이트
 - **판매·위시리스트·플레이테스트 모두 퍼블리셔 발표다.** 독립 검증이 없고, 성공 직후 퍼블리셔가 공개한 수치라 자기 홍보 성격이 있다
 - **Deepspace Emporium의 원래 성적이 없다.** "얼마나 바뀌었나"를 수치로 비교할 수 없어, 재작업의 효과 크기를 알 수 없다
 - **"판매 > 위시리스트"를 전환율로 읽으면 안 된다.** 75만에는 위시리스트 없이 바로 산 구매자가 섞여 있고, 출시 후 동접·방송 노출로 새로 유입된 사람도 들어 있다. 중국 비중이 큰 게임이라 그 효과가 더 클 수 있지만, 원문에 지역별 판매 분할이 없어 확인할 수 없다(발췌자 추정)
-- **가격 표기 불일치.** 기사는 55위안을 "미국 대비 59% 할인"이라 쓰는데, \$17.99 기준이면 약 54%다(\$20 기준일 때만 59%)
+- **가격 표기 불일치.** 기사는 55위안을 "미국 대비 59% 할인"이라 쓰는데, \$17.99 기준이면 약 54%다(\$20 기준일 때만 59%). 뒤이은 tinyBuild 대표 인터뷰는 미국 가격을 \$19.99, 발표 시점을 08-03으로 말한다([[gi-tinybuild-ai-clones-2026-11]]). 이 글의 \$17.99는 출시 할인가였을 가능성이 있으나 확인하지 못했다
 - **생존 편향.** 다시 만들어 성공한 사례만 기사가 된다. 같은 시도로 실패한 게임은 보이지 않는다
 
 ## 같은 호의 기타 데이터

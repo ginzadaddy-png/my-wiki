@@ -1,10 +1,10 @@
 ---
 title: "Steam Next Fest"
 type: concept
-sources: ["[[zukowski-next-fest-strategy]]", "[[steam-next-fest-2026-analysis]]", "[[steam-next-fest-wishlist-benchmarks-2025]]", "[[gdc25-balatro-marketing]]", "[[gdc25-steam-new-rules]]", "[[gdc26-lieu-back-to-basics-marketing]]", "[[airbridge-steam-marketing-playbook]]", "[[cgdc-dave-the-diver]]", "[[sgc-steam-survival]]", "[[gdc2023-no-budget-marketing]]", "[[carless-steam-personal-calendar-2026-06]]", "[[carless-twitch-discovery-2026-06]]", "[[carless-next-fest-june-2026]]", "[[zukowski-personal-calendar-launch]]", "[[zukowski-golden-age-week-2026-08]]", "[[zukowski-next-fest-october-2026]]", "[[carless-ai-decompilation-demos-2026-10]]", "[[carless-next-fest-october-2026-results]]", "[[carless-ai-signifier-engines-2026-10]]", "[[zukowski-ai-cloners-2026-10]]"]
-related: ["[[marketing-strategy|마케팅 전략]]", "[[launch-metrics|흥행 예측 지표]]", "[[playtesting|플레이테스팅]]", "[[indie-business-strategy|인디 비즈니스 전략]]", "[[early-access-strategy|얼리 액세스 전략]]", "[[valve|Valve]]", "[[festival-showcase-strategy|페스티벌·쇼케이스 노출 전략]]"]
+sources: ["[[zukowski-next-fest-strategy]]", "[[steam-next-fest-2026-analysis]]", "[[steam-next-fest-wishlist-benchmarks-2025]]", "[[gdc25-balatro-marketing]]", "[[gdc25-steam-new-rules]]", "[[gdc26-lieu-back-to-basics-marketing]]", "[[airbridge-steam-marketing-playbook]]", "[[cgdc-dave-the-diver]]", "[[sgc-steam-survival]]", "[[gdc2023-no-budget-marketing]]", "[[carless-steam-personal-calendar-2026-06]]", "[[carless-twitch-discovery-2026-06]]", "[[carless-next-fest-june-2026]]", "[[zukowski-personal-calendar-launch]]", "[[zukowski-golden-age-week-2026-08]]", "[[zukowski-next-fest-october-2026]]", "[[carless-ai-decompilation-demos-2026-10]]", "[[carless-next-fest-october-2026-results]]", "[[carless-ai-signifier-engines-2026-10]]", "[[zukowski-ai-cloners-2026-10]]", "[[carless-coop-habits-survey-2026-11]]", "[[gi-tinybuild-ai-clones-2026-11]]", "[[alinea-steam-discoverability-crisis-2026-12]]", "[[valve-next-fest-feb-2027-cancel-2026-12]]"]
+related: ["[[marketing-strategy|마케팅 전략]]", "[[launch-metrics|흥행 예측 지표]]", "[[playtesting|플레이테스팅]]", "[[indie-business-strategy|인디 비즈니스 전략]]", "[[early-access-strategy|얼리 액세스 전략]]", "[[valve|Valve]]", "[[festival-showcase-strategy|페스티벌·쇼케이스 노출 전략]]", "[[coop-play|협동 플레이]]"]
 created: 2026-05-18
-updated: 2026-11-02
+updated: 2026-12-07
 confidence: high
 ---
 
@@ -74,8 +74,10 @@ confidence: high
 2026-02 페스트 상위는 코옵 게임이 점유 ([[zukowski-next-fest-strategy]]).
 - 코옵 게임은 **플레이 대비 위시리스트 비율이 낮음**
 - 가설: 평소 위시리스트 안 쓰는 일반 유저("normals")가 친구와 함께 들어왔다 그냥 나감
-- 출시 시점 구매 가능성은 있음 — 위시리스트 부재 ≠ 매출 손실
+- 출시 시점 구매 가능성은 있음 — 위시리스트 부재 ≠ 매출 손실 (협동 게임 전반은 [[coop-play|협동 플레이]] 참조)
 - [[peak|PEAK]]·Lethal Company류 *친구와 함께 본다*는 동기가 알고리즘 패턴을 바꾸는 중
+
+**수요 쪽 설문** ([[carless-coop-habits-survey-2026-11]]). GameDiscoverCo가 Steam 이용자 5,500명 남짓에게 물었더니 협동 플레이를 하는 사람의 **37%는 늘 똑같은 친구들과**, 25.9%는 핵심 멤버가 같은 무리와 한다. 매칭으로 만난 사람과 주로 하는 쪽은 19.6%다. 새 게임으로 옮기지 못하는 이유로는 가격보다 **일정**이 더 많이 꼽혔고, 싼 게임은 무리에서 가장 내키지 않는 사람의 문턱을 낮춘다. 위시리스트가 적게 쌓이는 까닭을 이렇게 읽을 수 있다 — 사는 결정이 개인의 "나중에 살 목록"이 아니라 무리의 "오늘 저녁 뭐 하지"에서 내려진다. 다만 응답자는 경품에 반응하는 적극 구매층이라, 위에서 말한 일반 유저는 이 설문에 덜 잡혔다.
 
 ## 사례
 
@@ -128,6 +130,19 @@ confidence: high
 > 💡 클론이 베낄 수 있는 것은 코드와 컨셉이지 쌓인 팔로워가 아니다. 위 「총량과 모멘텀」 절의 데이터대로 페스트 성과를 가르는 것이 팔로워 총량이라면, 데모를 내려 잃는 것(노출·위시리스트)이 클론 위험보다 크다. 위험이 실재하는 곳은 *구현이 쉬워 컨셉 자체가 상품*인 게임뿐이다. (근거 사례가 Needle In A Haystack 장르 하나라 판단의 폭이 좁다)
 
 **결과편 — 데모를 늦춘 쪽이 졌다** ([[zukowski-ai-cloners-2026-10]]). 같은 사건을 SteamDB 팔로워로 끝까지 따라가 보면, 원작은 바이럴·플레이테스트(신청 2.3만)·퍼블리셔 계약까지 갖췄지만 **공개 데모를 먼저 낸 클론 Find The Needle이 10-05 팔로워를 추월**했고 Next Fest에서 유니크 플레이어 3위에 올랐다. 반대로 숨겼다가 가장 먼저 정식 출시한 클론은 팔로워 452에서 멈췄다. Zukowski의 결론: 바이럴이 확인된 컨셉이라면 **플레이테스트를 건너뛰고 곧장 데모**, 기습 출시는 "클론당하는 것보다 나쁘다". 클론 위험은 *고유하지 않은 아트 + 극도의 바이럴 + 이미 다뤄진 장르*가 모두 맞을 때뿐이다.
+
+**퍼블리셔의 실행 — 공개를 늦추고 간격을 줄였다** ([[gi-tinybuild-ai-clones-2026-11]]). tinyBuild는 Probably Stolen을 2026-08-03에 발표해 10-28에 냈다. 약 3개월이다. 대표는 100만 장 넘게 팔렸다고 밝힌다. 위 표의 "공개 → 유료 출시 간격을 줄인다"를 그대로 한 셈인데 조건이 붙는다 — 발표를 5월에서 석 달 미루며 내부 테스트 점수가 나올 때까지 고쳤고, 플레이테스트 반응으로 확신을 얻은 뒤에 공개했다. Zukowski의 "데모를 먼저"와 겉으로는 반대지만 둘 다 **컨셉이 알려진 뒤 살 수 없는 기간**을 줄이라는 말이다. 차이는 바이럴이 이미 터졌느냐다. 수치는 모두 퍼블리셔 대표의 말이고, 간격이 짧아서 클론이 붙지 않았다는 증거는 없다.
+
+## 2027년 2월 회차 취소 ([[valve-next-fest-feb-2027-cancel-2026-12]] · [[alinea-steam-discoverability-crisis-2026-12]])
+
+[[valve|Valve]]가 2027년 2월 Next Fest를 열지 않기로 했다. Alinea가 전한 배경은 물량이다 — 게임 · 데모 · DLC를 합친 Steam 출시가 2021년 월 약 1,900건에서 2026년 10월 11,950건으로 늘었고, 사람이 하는 빌드 심사가 목표였던 3–5영업일을 지키지 못하고 있다. 10월 회차 참가작은 약 7,300개로 6월보다 66% 많았는데 눈에 띄게 성공한 게임 수는 그대로였다.
+
+- Valve가 공지에서 고치겠다고 한 것은 빌드 심사(첫 제출 통과율 · 인력 · 도구), 행사 첫날부터 거는 개인화 추천, "적당한 양의 무작위", 장르 · 테마 탐색 도구다. 들어오는 수를 줄이는 조치(등록비 · 자격 강화)는 없다
+- **대신 여는 행사는 없고 다음은 6월 회차다.** Valve는 개선을 6월까지 마치는 것이 "목표"라고만 적었다. 2월에 등록한 게임은 자동으로 풀려 6월에 다시 등록할 수 있지만, **그 사이 출시하면 참가할 수 없다**
+- **일정에 미치는 영향**: Next Fest는 출시 전에 한 번만 쓸 수 있다. 2027년 상반기 출시작은 2월 회차 없이 내거나, 다음 회차까지 출시를 미루거나, [[festival-showcase-strategy|서드파티 페스티벌]]로 대신해야 한다. 아래 "캘린더 시그널"의 "2월 · 6월 · 10월"은 2027년에 한해 2월이 빠진다
+- 위 "축제는 화제를 키우는 곳이다"에서 본 성과 하락(상위 10% 팔로워 증가 −48%)이 개발자 쪽 비용이었다면, 이번에는 플랫폼 운영이 막혔다
+
+Valve 공지 원문을 확인했다([[valve-next-fest-feb-2027-cancel-2026-12]]). 공지가 든 이유는 셋 — 심사 적체, 늘어난 참가작에 맞춘 행사 재설계, Steam Direct 신규 가입 대기 — 이고 모두 물량이다. 다만 공지에는 숫자가 없다. 위 문단의 출시 수와 "3–5영업일"은 Alinea 글에서 온 것이고, 그 글이 Valve의 말로 전한 "12를 목표로 한다"와 저품질작 · 표절 대응이라는 풀이는 공지에 없다.
 
 ## 캘린더 시그널
 

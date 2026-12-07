@@ -5,9 +5,9 @@ source_url: "https://alineaanalytics.substack.com/p/how-well-have-past-goty-winn
 source_author: "Rhys Elliott (Alinea Analytics)"
 source_published: 2026-10-22
 sources: []
-related: ["[[elden-ring|엘든링]]", "[[baldurs-gate-3|발더스 게이트3]]", "[[astro-bot|아스트로봇]]", "[[clair-obscur-expedition-33|클레르 옵스퀴르: 33원정대]]", "[[small-studio-goty|소규모 스튜디오 대작 전략]]", "[[evergreen-ip|에버그린 IP]]", "[[catalog-economics|카탈로그 이코노믹스]]", "[[game-pass|Game Pass]]", "[[game-pricing-strategy|게임 가격 전략]]", "[[physical-retail-retention|물리 유통 잔존율 3층 비교]]"]
+related: ["[[elden-ring|엘든링]]", "[[baldurs-gate-3|발더스 게이트3]]", "[[astro-bot|아스트로봇]]", "[[clair-obscur-expedition-33|클레르 옵스퀴르: 33원정대]]", "[[small-studio-goty|소규모 스튜디오 대작 전략]]", "[[evergreen-ip|에버그린 IP]]", "[[catalog-economics|카탈로그 이코노믹스]]", "[[game-pass|Game Pass]]", "[[game-pricing-strategy|게임 가격 전략]]", "[[physical-retail-retention|물리 유통 잔존율 3층 비교]]", "[[alinea-goty-win-sales-lift-2026-12]]"]
 created: 2026-10-26
-updated: 2026-10-26
+updated: 2026-12-07
 confidence: medium
 ---
 
@@ -35,7 +35,7 @@ TGA 2026을 두 달 앞두고 최근 수상작 4편의 누적 판매를 추정�
 
 ## 약점과 한계 (비판적 읽기)
 
-- **"수상 효과"는 재지 않았다.** 수상 전후 판매를 비교하지 않아, 수상이 판매를 늘렸는지 원래 잘 팔릴 게임이 상을 탔는지 가를 수 없다. 이 글을 "GOTY를 타면 이만큼 판다"로 읽으면 안 된다
+- **"수상 효과"는 재지 않았다.** 수상 전후 판매를 비교하지 않아, 수상이 판매를 늘렸는지 원래 잘 팔릴 게임이 상을 탔는지 가를 수 없다. 이 글을 "GOTY를 타면 이만큼 판다"로 읽으면 안 된다. 같은 저자가 12월에 시상식 전후 판매를 따로 비교했다 → [[alinea-goty-win-sales-lift-2026-12]]
 - **생존 편향.** 수상작 4편만 봤다. 같은 해 후보작이나 비슷한 평점의 비수상작과 비교하지 않아 "좋은 게임은 오래 팔린다"의 반례가 빠져 있다
 - **4편의 조건이 너무 다르다.** PS5 독점 퍼스트파티(아스트로봇)와 멀티플랫폼(나머지), Game Pass 데이원(E33)과 아닌 것이 섞여 있어 합계 38억 달러는 의미가 약하다
 - **아스트로봇 예산은 추론이다.** "거의 확실히 1억 달러 미만"은 팀 규모·기간에서 짐작한 것이다

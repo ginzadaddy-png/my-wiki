@@ -1,10 +1,10 @@
 ---
 title: "Epic Games"
 type: entity
-sources: []
+sources: ["[[unreal-engine-6-blueprints-update-2026-11]]"]
 related: ["[[unreal-engine-5|Unreal Engine 5]]", "[[live-service-design|라이브 서비스 설계]]", "[[game-market-trends|게임 시장 트렌드]]", "[[subscription-economy-gaming|구독 경제와 게이밍]]", "[[catalog-economics|카탈로그 이코노믹스]]", "[[multi-project-development|멀티 프로젝트 개발]]", "[[proprietary-engine-vs-ue5|자체 엔진 vs UE5 의사결정 매트릭스]]"]
 created: 2026-05-29
-updated: 2026-05-29
+updated: 2026-11-30
 confidence: medium
 relations:
   parentOf: []
@@ -36,6 +36,7 @@ relations:
 - *5% 로열티 + \$1M까지 무료* 라이선스 모델
 - AAA 표준 — [[clair-obscur-expedition-33|33원정대]]·[[hogwarts-legacy|호그와트 레거시]]·[[cd-projekt-red|CDPR]] Witcher 4
 - *수직 통합 효과* — Fortnite의 엔진 요구사항이 UE5 기능 우선순위 결정
+- **UE6 (2026-11 수정)** — 얼리 액세스부터 Blueprint와 Actor 프레임워크를 넣지 않고 Verse와 Scene Graph로 간다. UE5 프로젝트 변환은 AI에 맡긴다는 계획이고, 근거로 Fortnite의 Blueprint 2만 개 이상을 Verse로 옮긴 실험을 든다. 6월 로드맵을 다섯 달 만에 고쳤다 ([[unreal-engine-6-blueprints-update-2026-11]])
 
 ### 2. Fortnite — 라이브 서비스
 - 2017-09 BR 출시, *F2P + 시즌 패스 + V-Bucks* 모델

@@ -1,10 +1,10 @@
 ---
 title: "게임 개발에서의 생성형 AI"
 type: concept
-sources: ["[[gamedev-leadership-dynamics]]", "[[gi-tencent-live-service-strategy-2026-09]]", "[[carless-ai-decompilation-demos-2026-10]]", "[[zukowski-ai-cloners-2026-10]]", "[[carless-ai-signifier-engines-2026-10]]"]
-related: ["[[tencent|텐센트]]", "[[studio-culture|스튜디오 문화]]", "[[dev-org-structure|개발 조직 구조]]", "[[data-driven-development|데이터 기반 개발]]", "[[ai-asset-pipeline|AI 게임 에셋 산업화 파이프라인]]", "[[ai-disclosure-player-sentiment|AI 디스클로저 플레이어 정서]]"]
+sources: ["[[gamedev-leadership-dynamics]]", "[[gi-tencent-live-service-strategy-2026-09]]", "[[carless-ai-decompilation-demos-2026-10]]", "[[zukowski-ai-cloners-2026-10]]", "[[carless-ai-signifier-engines-2026-10]]", "[[gi-tinybuild-ai-clones-2026-11]]", "[[unreal-engine-6-blueprints-update-2026-11]]"]
+related: ["[[tencent|텐센트]]", "[[studio-culture|스튜디오 문화]]", "[[dev-org-structure|개발 조직 구조]]", "[[data-driven-development|데이터 기반 개발]]", "[[ai-asset-pipeline|AI 게임 에셋 산업화 파이프라인]]", "[[ai-disclosure-player-sentiment|AI 디스클로저 플레이어 정서]]", "[[unreal-engine-5|Unreal Engine 5]]"]
 created: 2026-04-23
-updated: 2026-11-02
+updated: 2026-11-30
 confidence: high
 ---
 
@@ -70,6 +70,12 @@ AI는 만드는 쪽만이 아니라 *베끼는 쪽*의 비용도 낮춘다. 2026
 결과 데이터도 나왔다([[zukowski-ai-cloners-2026-10]]). Needle In A Haystack 사건에서 디컴파일 의혹 클론과 기습 출시한 클론은 품질·노출 부족으로 정체했고, 원작을 추월한 것은 *먼저 데모를 낸* 클론이었다. 베끼는 비용이 낮아져도 결과를 가른 것은 품질과 노출 순서였다.
 
 공급 쪽에서는 바이브 코딩이 **엔진 선택**까지 바꾸는 신호가 보인다([[carless-ai-signifier-engines-2026-10]]). 2026-10 Next Fest 데모에서 엔진 미탐지(Three.js 같은 웹 프레임워크로 추정)가 17.7%, MCP 연동이 있는 Godot이 17.4%로 커졌지만, 이 둘은 피크 CCU 상위 100에서 합쳐 13%뿐이다. Carless의 결론: 바이브 코딩 게임은 차트를 위협하지 않고, **진짜 경쟁자는 AI 코드 도움을 "메스처럼" 쓰는 숙련된 1인·초소형 팀**이다.
+
+출시된 게임도 대상이다([[gi-tinybuild-ai-clones-2026-11]]). 실행 파일을 소스 코드로 되돌리는 도구가 퍼지면서 Graveyard Keeper가 무단으로 Android에 이식됐고, [[gta-6|GTA 6]]는 출시 하루 만에 Xbox 빌드를 Windows용으로 다시 컴파일하려는 프로젝트가 GitHub에 올라와 Take-Two가 저장소 3,007개를 내리게 했다. Rob Fahey는 GTA 6에는 오차 수준의 피해지만 **콘솔 독점 기간이 계약의 일부인 작은 게임**이 위험하다고 보고, 기술 대책 대신 좋은 PC판을 더 일찍 내는 것을 해법으로 든다. 미출시 게임의 클론과 출시작의 무단 이식 모두 처방이 같다 — 알려졌는데 살 수 없는 기간을 줄인다.
+
+## 엔진 회사가 이전 비용을 AI에 맡긴다 ([[unreal-engine-6-blueprints-update-2026-11]])
+
+2026-11 Epic은 UE6에서 Blueprint와 Actor 프레임워크를 빼면서, UE5 프로젝트를 옮기는 일은 AI가 크게 돕거나 전부 자동으로 할 것이라고 밝혔다. 근거는 Fortnite의 Blueprint 2만 개 이상을 AI로 Verse 약 300만 줄로 옮긴 실험이다(검증 중). AI가 "만드는 비용"을 낮춘다는 이야기에서 한 걸음 나아가 **플랫폼이 호환성을 끊는 근거로 AI를 쓴 첫 사례**다. 비용이 실제로 얼마인지, 외부 스튜디오의 프로젝트에서도 되는지는 아직 아무도 보여 주지 않았다. 상세는 [[unreal-engine-5|Unreal Engine 5]] 「UE6 로드맵」 절.
 
 ## 역할 변화
 

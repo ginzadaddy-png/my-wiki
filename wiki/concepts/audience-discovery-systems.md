@@ -1,10 +1,10 @@
 ---
 title: "오디언스 발견 시스템 — Intent vs Algorithm"
 type: concept
-sources: ["[[ign-generations-in-play-2026]]", "[[carless-dear-passengers-wishlists-2026-07]]", "[[roblox-retention-algorithm-tradeoff-2026-08]]", "[[carless-discovery-by-age-2026-09]]", "[[carless-steam-daily-deals-end-2026-10]]"]
-related: ["[[audience-age-segmentation|연령대별 발견 경로]]", "[[marketing-strategy|마케팅 전략]]", "[[creator-economy-trust|크리에이터 경제와 신뢰]]", "[[subscription-economy-gaming|구독 경제와 게이밍]]", "[[community-management|커뮤니티 운영]]", "[[launch-metrics|흥행 예측 지표]]", "[[steam-next-fest|Steam Next Fest]]", "[[player-retention|플레이어 리텐션]]"]
+sources: ["[[ign-generations-in-play-2026]]", "[[carless-dear-passengers-wishlists-2026-07]]", "[[roblox-retention-algorithm-tradeoff-2026-08]]", "[[carless-discovery-by-age-2026-09]]", "[[carless-steam-daily-deals-end-2026-10]]", "[[carless-coop-habits-survey-2026-11]]", "[[alinea-steam-discoverability-crisis-2026-12]]"]
+related: ["[[audience-age-segmentation|연령대별 발견 경로]]", "[[marketing-strategy|마케팅 전략]]", "[[creator-economy-trust|크리에이터 경제와 신뢰]]", "[[subscription-economy-gaming|구독 경제와 게이밍]]", "[[community-management|커뮤니티 운영]]", "[[launch-metrics|흥행 예측 지표]]", "[[steam-next-fest|Steam Next Fest]]", "[[player-retention|플레이어 리텐션]]", "[[coop-play|협동 플레이]]"]
 created: 2026-05-12
-updated: 2026-10-06
+updated: 2026-12-07
 confidence: high
 ---
 
@@ -107,6 +107,27 @@ Steam이 2027년 초부터 모두에게 같은 Daily·Weekend Deals를 없애고
 Gen Z의 Feed-First 성향이 "18세 미만 숏폼 53.5%"로 재현된다. 서로 다른 표본·방법의 두 자료가 같은 결론에 닿는다.
 
 **실무 함의는 채널을 두 부류로 나누는 것**이다 — 입소문·스토어 페이지는 연령 무관하게 평탄한 *바닥*, 숏폼·전통 미디어는 타깃 연령에 따라 두 배 이상 조정하는 *변동 예산*. 상세와 한계는 [[audience-age-segmentation|연령대별 발견 경로]] 참조.
+
+## 친구 무리 — 검색도 피드도 아닌 경로 ([[carless-coop-habits-survey-2026-11]])
+
+협동 게임은 Seek도 Feed도 아닌 길로 퍼진다. 함께 하는 친구가 데려온다. GameDiscoverCo가 Steam 이용자 5,500명 남짓에게 물은 결과다.
+
+| 누구와 하나 | 비율 |
+|---|---|
+| 늘 똑같은 친구들 | 37% |
+| 핵심 멤버는 같고 일부가 바뀜 | 25.9% |
+| 여러 친구 무리를 오감 | 17.5% |
+| 주로 매칭으로 만난 사람 | 19.6% |
+
+- 63%가 고정된 무리와 한다. 이 경로에서 설득할 상대는 개인이 아니라 **무리**이고, 무리에는 이미 하던 게임이 있다
+- 새 게임으로 옮기지 못하는 이유로는 가격보다 일정이 더 많이 꼽혔다. 싼 게임은 가장 내키지 않는 사람의 문턱을 낮춘다
+- 작은 협동 게임([[peak|PEAK]] · R.E.P.O.)이 관심을 오래 붙들고, 사람들은 끊임없이 갈아타지 않는다
+
+알고리즘이 고르는 피드와 달리 이 경로는 플랫폼 바깥(메신저 · 음성 채팅)에서 결정된다. 가격·트레일러·테스트까지 이어지는 정리는 [[coop-play|협동 플레이]]에 있다. [[steam-next-fest|Steam Next Fest]]의 협동 게임이 플레이에 비해 위시리스트가 적게 쌓이는 현상과 맞닿는다. 표본이 적극 구매층이고, 누가 고르고 몇 명이 따라 사는지는 묻지 않았다는 한계가 있다.
+
+## 공급이 심사를 넘었다 — 행사에서 추천으로 ([[alinea-steam-discoverability-crisis-2026-12]])
+
+2026년 11월 Steam 출시 11,127건(게임 · 데모 · DLC 합산) 가운데 동시 접속 10명을 넘긴 것은 약 17%였다(Alinea 추정). [[valve|Valve]]는 심사 적체를 이유로 2027년 2월 [[steam-next-fest|Next Fest]]를 취소했고, 고치겠다고 한 것 가운데 하나가 추천 강화다. 위 "Steam 할인 노출도 알고리즘으로"와 같은 방향이다 — 사람이 날짜를 정해 여는 노출 자리가 줄고 개인별 추천이 그 몫을 가져간다. 분모에 데모와 DLC가 섞여 있어 17%는 실제보다 나쁘게 보이는 값이고, Valve 공지 원문은 확인하지 못했다.
 
 ## 시사 — 마케팅·런칭 전략 (참고: [[marketing-strategy|마케팅 전략]])
 

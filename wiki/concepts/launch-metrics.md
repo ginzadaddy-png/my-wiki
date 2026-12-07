@@ -1,10 +1,10 @@
 ---
 title: "흥행 예측 지표"
 type: concept
-sources: ["[[firstlook-signals-of-success]]", "[[gdc25-balatro-marketing]]", "[[gdc25-steam-new-rules]]", "[[steam-next-fest-wishlist-benchmarks-2025]]", "[[zukowski-next-fest-strategy]]", "[[ign-generations-in-play-2026]]", "[[zrconsulting-steam-forecaster-2026]]", "[[carless-steam-reviews-purchase-2026-07]]", "[[gamesight-creator-count-prediction-2026-07]]", "[[zukowski-golden-age-week-2026-08]]", "[[alinea-phantom-blade-zero-preorder-2026-08]]", "[[alinea-mortal-shell-2-launch-2026-08]]", "[[zukowski-demos-wishlist-conversion]]", "[[carless-steam-demo-ccu-2026-09]]", "[[alinea-wardogs-launch-2026-09]]", "[[alinea-q4-games-to-watch-2026-09]]", "[[alinea-gears-e-day-launch-2026-10]]", "[[alinea-phantom-blade-zero-ff-resonance-2026-10]]", "[[phantom-blade-zero-launch-4m-2026-11]]", "[[alinea-phantom-blade-zero-223m-2026-11]]", "[[carless-probably-stolen-2026-11]]", "[[gi-gta6-launch-numbers-2026-11]]", "[[alinea-gta6-launch-449m-2026-11]]"]
-related: ["[[marketing-strategy|마케팅 전략]]", "[[indie-business-strategy|인디 비즈니스 전략]]", "[[game-market-trends|게임 시장 트렌드]]", "[[subscription-economy-gaming|구독 경제와 게이밍]]", "[[audience-discovery-systems|오디언스 발견 시스템]]", "[[steam-revenue-forecasting|Steam 매출 예측 모델]]", "[[creator-economy-trust|크리에이터 경제와 신뢰]]", "[[forecasting-vs-launch-metrics|예측 vs 측정 비교]]", "[[audience-age-segmentation|연령대별 발견 경로]]", "[[wardogs|Wardogs]]"]
+sources: ["[[firstlook-signals-of-success]]", "[[gdc25-balatro-marketing]]", "[[gdc25-steam-new-rules]]", "[[steam-next-fest-wishlist-benchmarks-2025]]", "[[zukowski-next-fest-strategy]]", "[[ign-generations-in-play-2026]]", "[[zrconsulting-steam-forecaster-2026]]", "[[carless-steam-reviews-purchase-2026-07]]", "[[gamesight-creator-count-prediction-2026-07]]", "[[zukowski-golden-age-week-2026-08]]", "[[alinea-phantom-blade-zero-preorder-2026-08]]", "[[alinea-mortal-shell-2-launch-2026-08]]", "[[zukowski-demos-wishlist-conversion]]", "[[carless-steam-demo-ccu-2026-09]]", "[[alinea-wardogs-launch-2026-09]]", "[[alinea-q4-games-to-watch-2026-09]]", "[[alinea-gears-e-day-launch-2026-10]]", "[[alinea-phantom-blade-zero-ff-resonance-2026-10]]", "[[phantom-blade-zero-launch-4m-2026-11]]", "[[alinea-phantom-blade-zero-223m-2026-11]]", "[[carless-probably-stolen-2026-11]]", "[[gi-gta6-launch-numbers-2026-11]]", "[[alinea-gta6-launch-449m-2026-11]]", "[[gi-gta6-week-one-impact-2026-11]]"]
+related: ["[[marketing-strategy|마케팅 전략]]", "[[indie-business-strategy|인디 비즈니스 전략]]", "[[game-market-trends|게임 시장 트렌드]]", "[[subscription-economy-gaming|구독 경제와 게이밍]]", "[[audience-discovery-systems|오디언스 발견 시스템]]", "[[steam-revenue-forecasting|Steam 매출 예측 모델]]", "[[creator-economy-trust|크리에이터 경제와 신뢰]]", "[[forecasting-vs-launch-metrics|예측 vs 측정 비교]]", "[[audience-age-segmentation|연령대별 발견 경로]]", "[[wardogs|Wardogs]]", "[[data-vendor-estimates|데이터 벤더 추정치 비교]]"]
 created: 2026-04-20
-updated: 2026-11-24
+updated: 2026-11-30
 confidence: high
 ---
 
@@ -440,7 +440,8 @@ Probably Stolen(1인 개발 + 외주, tinyBuild, 2026-10-28)은 출시 5일 **75
 | 4일 추정 | 4,490만 장 · \$4.0B 이상 | Alinea ([[alinea-gta6-launch-449m-2026-11]]) |
 
 - 같은 범위를 잰 추정이 공식 발표보다 장수로 25%, 금액으로 38% 적었다. 업체는 8월 전망을 출시일까지 유지했다
+- **1주 뒤 해명** ([[gi-gta6-week-one-impact-2026-11]]): Sensor Tower는 2,450만 장이 디지털 사전 주문만 센 값이었고 공식 수치에는 출시일 판매와 패키지 출하가 들어 있다고 밝혔다. 디지털 사전 주문은 최종 2,600만이었고 추정은 "거의 맞았다"는 입장이다. 맞다면 빗나간 것은 추정이 아니라 **추정이 무엇을 세는지 알리는 방식**이다. 처음 보도는 "사전 주문과 출시일 판매"였다. 애널리스트 van Dreunen은 따로 "첫 주말 \$2B" 전망이 빗나갔다고 인정했다 — 소비 부진과 가격 인상의 영향을 크게 잡았다는 설명이다
 - 2주 전 771만에서 출시 전 3,250만까지의 간격은 패키지 판매와 마지막 2주 몰림으로 설명해야 하는데, 디지털 스토어만 보는 추적으로는 둘 다 잡히지 않는다
 - 사전구매자 구성은 따로 쓸모가 있었다. Newzoo는 사전구매자의 16%가 직전 1년간 정가 게임을 사지 않았다는 점을 들어 "다른 게임 몫을 뺏는 것이 아니라 새 지출"이라고 읽었다. **누가 사는가**를 보면 총량 추정이 못 주는 답(잠식인가 확대인가)을 얻는다
 
-> ⚠️ 공식 수치와 추정의 범위가 서로 다르다. "첫날 소매 매출"이 소비자 판매인지 유통 출하 포함인지 밝혀지지 않았고, 공식 금액을 공식 장수로 나누면 장당 약 \$117로 최고가 에디션을 넘는다. 추정이 틀렸다고 단정하기 전에 **같은 것을 쟀는지**부터 확인해야 한다. 표본도 이 한 건이다.
+> ⚠️ 공식 수치와 추정의 범위가 서로 다르다. "첫날 소매 매출"이 소비자 판매인지 유통 출하 포함인지 밝혀지지 않았고, 공식 금액을 공식 장수로 나누면 장당 약 \$117로 최고가 에디션을 넘는다. 추정이 틀렸다고 단정하기 전에 **같은 것을 쟀는지**부터 확인해야 한다. 표본도 이 한 건이다. 업체별로 무엇을 어디까지 재는지는 [[data-vendor-estimates|데이터 벤더 추정치 비교]]에 모았다.

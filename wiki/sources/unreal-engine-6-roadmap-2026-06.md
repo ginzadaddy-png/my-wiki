@@ -5,9 +5,9 @@ source_url: "https://www.unrealengine.com/news/the-road-to-ue-6"
 source_author: "Epic Games (Marcus Wassmer 설명)"
 source_published: 2026-06-17
 sources: []
-related: ["[[unreal-engine-5|Unreal Engine 5]]", "[[proprietary-engine-vs-ue5|자체 엔진 vs UE5 의사결정 매트릭스]]", "[[designer-empowerment|디자이너 도구화]]", "[[game-market-trends|게임 시장 트렌드]]"]
+related: ["[[unreal-engine-5|Unreal Engine 5]]", "[[proprietary-engine-vs-ue5|자체 엔진 vs UE5 의사결정 매트릭스]]", "[[designer-empowerment|디자이너 도구화]]", "[[game-market-trends|게임 시장 트렌드]]", "[[unreal-engine-6-blueprints-update-2026-11]]"]
 created: 2026-06-23
-updated: 2026-06-23
+updated: 2026-11-30
 confidence: high
 ---
 
@@ -23,3 +23,5 @@ Epic이 **UE5와 UEFN(Unreal Editor for Fortnite)을 단일 통합 엔진 UE6로
 - **타임라인**: **2027년 말 Early Access**, 정식 출시는 그 12~18개월 후.
 
 > ⚠️ **산업 시그널·쟁점:** [[clair-obscur-expedition-33|33원정대]]의 *Blueprint 95%* 모델([[designer-empowerment|디자이너 도구화]]의 기술 토대)이 장기적으로 폐기 대상이 됨 → 소규모 팀의 비주얼 스크립팅 접근성 경로 재편 우려로 백래시. [[unreal-engine-5]] "한계와 우려"에 적힌 *Epic 의존성*이 더 심화되는 방향.
+
+> ⚠️ 모순: 위 "초기 UE6엔 유지 — 즉시 제거 아님"은 2026-11-20에 뒤집혔다. Epic은 UE6 얼리 액세스부터 Blueprint와 Actor 프레임워크를 넣지 않고, UE5 프로젝트 변환은 AI에 맡기겠다고 밝혔다 → [[unreal-engine-6-blueprints-update-2026-11]]

@@ -1,10 +1,10 @@
 ---
 title: "Unreal Engine 5"
 type: concept
-sources: ["[[expedition33-ue5-interview]]", "[[missing-middle-paradigm-shift-2026]]", "[[gdc26-expedition33-programmers]]", "[[gdc26-hogwarts-evolving-aaa]]", "[[gdc26-newzoo-market-analysis]]", "[[capcom-fy26-ir]]", "[[unreal-engine-6-roadmap-2026-06]]"]
+sources: ["[[expedition33-ue5-interview]]", "[[missing-middle-paradigm-shift-2026]]", "[[gdc26-expedition33-programmers]]", "[[gdc26-hogwarts-evolving-aaa]]", "[[gdc26-newzoo-market-analysis]]", "[[capcom-fy26-ir]]", "[[unreal-engine-6-roadmap-2026-06]]", "[[unreal-engine-6-blueprints-update-2026-11]]"]
 related: ["[[proprietary-engine-strategy|독자 엔진 전략]]", "[[sandfall-interactive|샌드폴 인터랙티브]]", "[[clair-obscur-expedition-33|클레르 옵스퀴르: 33원정대]]", "[[small-team-development|소규모 팀 개발]]", "[[designer-empowerment|디자이너 도구화]]", "[[avalanche-software|Avalanche Software]]", "[[hogwarts-legacy|호그와트 레거시]]", "[[game-market-trends|게임 시장 트렌드]]", "[[proprietary-engine-vs-ue5|자체 엔진 vs UE5 의사결정 매트릭스]]"]
 created: 2026-05-18
-updated: 2026-08-31
+updated: 2026-11-30
 confidence: high
 ---
 
@@ -109,6 +109,16 @@ UE5 Blueprint는 [[designer-empowerment]]의 *기술적 인프라*:
 - **타임라인**: 2027년 말 Early Access, 정식은 +12~18개월
 
 > ⚠️ 위 *Blueprint 95%* 모델([[clair-obscur-expedition-33|33원정대]])이 장기적으로 폐기 대상 — 소규모 팀의 비주얼 스크립팅 접근성 경로가 재편될 수 있고, 아래 "한계와 우려"의 *Epic 의존성* 리스크가 심화되는 방향.
+
+### 2026-11 수정 — 얼리 액세스부터 Blueprint 없음 ([[unreal-engine-6-blueprints-update-2026-11]])
+
+> ⚠️ 모순: 위 "초기 UE6엔 유지 — 즉시 제거 아님"은 다섯 달 만에 뒤집혔다. Epic은 2026-11-20 글에서 UE6에는 **얼리 액세스 버전부터** Blueprint와 Actor 프레임워크가 들어가지 않는다고 밝혔다.
+
+- **이전 방법**: 단계적 업그레이드 대신 **AI가 UE5 프로젝트를 변환**한다. Epic의 근거는 둘이다 — AI 작업 비용이 해마다 13분의 1로 내려왔다는 것, 그리고 Fortnite 배틀로얄의 Blueprint 2만 개 이상을 AI로 Verse 약 300만 줄로 옮긴 프로토타입이 돌아간다는 것. 성능 · 메모리 · 구조는 검증 중이다
+- **UE5에 남는 길**: Epic은 UE5에 남는 것을 선택지로 인정하고 UE6용 AI 도구(Python 스크립팅 확대 · MCP 연결 · 웹 빌드 · Unreal Canvas)를 UE 5.9부터 넣는다. UE5의 "특정 기능"은 계속 지원한다고 했으나 범위와 기한은 없다
+- **반응**: 전 Valve 작가 Chet Faliszek은 팀이 UE5에 남는다고 밝혔다. 직군마다 직접 쥐던 작업이 프롬프트 방식에서는 손을 떠난다는 이유다
+
+위 *Blueprint 95%* 모델로 만든 스튜디오가 골라야 하는 것은 "AI를 쓰느냐"가 아니라 **Blueprint로 쌓은 것을 들고 UE5에 언제까지 머무느냐**다. 변환 도구의 시점과 값, UE5 지원 종료 시점이 발표되지 않아 지금은 답을 정할 수 없다. 다섯 달 만에 계획이 바뀌었다는 사실 자체가 아래 「한계와 우려」의 Epic 의존성을 보여 주는 사례다.
 
 ## 추가 조사 주제
 

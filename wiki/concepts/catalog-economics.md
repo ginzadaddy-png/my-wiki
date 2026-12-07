@@ -1,10 +1,10 @@
 ---
 title: "카탈로그 이코노믹스 (Catalog Economics)"
 type: concept
-sources: ["[[capcom-fy26-ir]]", "[[catalog-economics-cross-company-2026]]", "[[nexon-ncsoft-mmo-recurrent-2026]]", "[[alinea-steam-record-year-2026]]", "[[alinea-steam-15b-mid-market-2026-09]]", "[[bain-gaming-report-2026]]", "[[newzoo-pc-console-2026]]", "[[krafton-ir-fy2025-1q26]]", "[[krafton-ir-2q26]]", "[[pearl-abyss-ir-1q26]]", "[[nexon-ir-3q26]]", "[[alinea-ps-july-2026-cod-catalog]]", "[[alinea-remakes-remasters-ranking-2026-07]]", "[[alinea-steam-september-2026]]", "[[carless-steam-daily-deals-end-2026-10]]", "[[alinea-ps-studios-top10-2026-11]]", "[[alinea-phantom-blade-zero-223m-2026-11]]"]
+sources: ["[[capcom-fy26-ir]]", "[[catalog-economics-cross-company-2026]]", "[[nexon-ncsoft-mmo-recurrent-2026]]", "[[alinea-steam-record-year-2026]]", "[[alinea-steam-15b-mid-market-2026-09]]", "[[bain-gaming-report-2026]]", "[[newzoo-pc-console-2026]]", "[[krafton-ir-fy2025-1q26]]", "[[krafton-ir-2q26]]", "[[pearl-abyss-ir-1q26]]", "[[nexon-ir-3q26]]", "[[alinea-ps-july-2026-cod-catalog]]", "[[alinea-remakes-remasters-ranking-2026-07]]", "[[alinea-steam-september-2026]]", "[[carless-steam-daily-deals-end-2026-10]]", "[[alinea-ps-studios-top10-2026-11]]", "[[alinea-phantom-blade-zero-223m-2026-11]]", "[[gi-gta6-week-one-impact-2026-11]]", "[[alinea-gta6-week-one-2026-11]]"]
 related: ["[[capcom|캡콤]]", "[[rockstar-games|록스타]]", "[[cd-projekt-red|CD 프로젝트 레드]]", "[[bethesda-game-studios|베데스다]]", "[[fromsoftware|프롬소프트웨어]]", "[[nintendo|닌텐도]]", "[[nexon|넥슨]]", "[[krafton|크래프톤]]", "[[pearl-abyss|펄어비스]]", "[[larian-studios|라리안]]", "[[game-pricing-strategy|게임 가격 전략]]", "[[marketing-strategy|마케팅 전략]]", "[[ip-adaptation-design|IP 적응 설계]]", "[[live-service-design|라이브 서비스 설계]]", "[[dev-talent-pipeline|개발 인재 파이프라인]]", "[[catalog-economics-3-publishers|3사 비교 (캡콤·닌텐도·Take-Two)]]", "[[nexon-ncsoft-mmo-recurrent-2026|한국 MMO recurrent]]", "[[hit-driven-strategy|홈런 전략]]", "[[hit-driven-vs-catalog-economics|홈런 vs 카탈로그 전략]]", "[[remaster-rerelease-strategy|구작 재발매·리마스터 전략]]", "[[studio-acquisition-outcomes|스튜디오 인수·통합의 사후 성적]]", "[[long-tail-survival-economics|롱테일 생존 경제학]]", "[[call-of-duty|Call of Duty]]", "[[pubg|PUBG]]", "[[mmorpg|MMO·MMORPG]]", "[[witcher-3|위쳐 3]]"]
 created: 2026-05-18
-updated: 2026-11-11
+updated: 2026-11-30
 confidence: high
 ---
 
@@ -149,6 +149,7 @@ Alinea 79%가 *매출*, Bain 2/3가 *수요·설문*이라면, Newzoo 2026은 **
 - 3회 cross-gen 재발매: PS3/X360 → PS4/XB1 (2014) → PS5/XSX (2021)
 - GTA Online RCS — Take-Two FY24 net bookings의 **78%**가 recurrent (GTA Online + NBA 2K MyTeam)
 - Epic Store 무료 배포 (2020-05) → 7M+ 다운로드 추가
+- **GTA 6 출시 주의 동반 상승** (2026-11, AppMagic 추정 — [[gi-gta6-week-one-impact-2026-11]]): 신작을 못 하는 플랫폼에서 구작이 올랐다. Steam의 GTA 5 Enhanced DAU 40.7만 → 71.8만, GTA 모바일 이식작 다운로드 주간 59만 → 230만. 콘솔의 GTA 5 수치는 없어 잠식 여부는 아직 모른다. 같은 주 PS에서는 새 기기 구매자가 Gran Turismo 7 같은 플랫폼 대표작을 함께 샀다([[alinea-gta6-week-one-2026-11]])
 
 ### [[cd-projekt-red|CDPR]] — Witcher 3 + Cyberpunk 2077
 - *Witcher 3* (2015-05): 누적 **60M+ units** (2024-12), Witcher 시리즈 전체 **85M+**

@@ -29,7 +29,7 @@ confidence: medium
 ## 행동심리학 기제
 
 - **John Hopson "Behavioral Game Design"(2001)** — Skinner 강화 스케줄을 게임에 적용한 토대 문헌. 'contingency' = 보상이 주어지는 시점을 규율하는 규칙. (출처: [gamedeveloper.com](https://www.gamedeveloper.com/design/behavioral-game-design))
-- **변동비율(variable ratio)** 강화는 가장 높은 전반적 활동률을 산출하고 고정 스케줄의 "보상 후 멈춤"이 적다 → 가챠·루트박스의 행동학적 근거. *단 Hopson 본인이 "가장 높은 율 ≠ 최선의 디자인"이라 단서를 달았고, 비율이 커지면 멈춤도 증가한다.*
+- **변동비율(variable ratio)** 강화는 가장 높은 전반적 활동률을 산출하고 고정 스케줄의 "보상 후 멈춤"이 적다 → 가챠·루트박스의 행동학적 근거 ([[gacha-battle-pass|가챠·배틀패스]]). *단 Hopson 본인이 "가장 높은 율 ≠ 최선의 디자인"이라 단서를 달았고, 비율이 커지면 멈춤도 증가한다.*
 - **Nir Eyal Hook 모델**(*Hooked*, 2014) — 트리거(외부/내부)→행동→가변보상→투자(매몰비용)의 4단계 순환으로 습관 형성. (출처: [nirandfar.com](https://www.nirandfar.com/how-to-manufacture-desire/)). 보상 예측·갈망의 신경과학 근거는 Schultz의 보상 예측 오차(reward prediction error)로 인용되나, "도파민=쾌락 화학물질" 등식은 과잉단순화.
 
 ## 라이브서비스 케이던스

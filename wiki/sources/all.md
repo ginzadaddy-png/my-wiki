@@ -1,16 +1,26 @@
 ---
 title: "소스 전체 목록"
 created: 2026-04-16
-updated: 2026-11-24
+updated: 2026-12-07
 ---
 
-총 231개 | 최신순 정렬
+총 241개 | 최신순 정렬
 
 | 파일 | 제목 | 날짜 |
 |------|------|------|
+| [valve-next-fest-feb-2027-cancel-2026-12](valve-next-fest-feb-2027-cancel-2026-12.md) | Valve — 2027년 2월 Next Fest 취소 공지 (Steamworks) — 이유 셋 모두 물량(심사 적체·행사 재설계·신규 가입 대기)·대체 행사 없음·다음은 6월(목표)·그 사이 출시하면 참가 불가·개인화 추천 강화와 "적당한 양의 무작위"·공지에 숫자 없음 | 2026-12-01 |
+| [carless-november-2026-top-new-games](carless-november-2026-top-new-games.md) | GameDiscoverCo — 2026년 11월 신작 결산 (Carless) — Steam 판매량 상위 10개가 \$6.99–\$9.99·Worst Class Ever 100만 장 이상·매출 \$3.5M 넘긴 신작 하나·GTA VI 11월 5,850만 장 · 약 \$5B(PS 77% · Xbox 23%)·미국 하드웨어 2배 이상·PS5 위젯 유출 주간 이용자 4,380만·Phantom Blade Zero 700만 장 이상·후반부 유료 | 2026-12-04 |
+| [alinea-goty-win-sales-lift-2026-12](alinea-goty-win-sales-lift-2026-12.md) | Alinea — GOTY 수상은 판매를 늘리는가 (Elliott) — 시상식 전 2주 대비·Expedition 33 다음 날 약 10만 장(가격 그대로인 Steam도 6배)·Astro Bot 정가로 4배 · 크리스마스 9배·후보작은 할인 없이 0.7–1.2배·KCD2 반값 4.58배·15–25% 할인은 효과 없음·증분 56.4만 · 41.6만 · 26.3만 장·수상작 표본 2편 | 2026-12-04 |
+| [alinea-steam-discoverability-crisis-2026-12](alinea-steam-discoverability-crisis-2026-12.md) | Alinea — Steam 디스커버리 위기 (Elliott) — 11월 매출 \$1.59B · 첫 전년 대비 감소(−2.7%)·월 출시 1,900건(2021) → 11,950건(게임 · 데모 · DLC)·11월 출시분 중 동접 10명 초과 17%·심사 3–5영업일 미달·2027년 2월 Next Fest 취소·10월 참가 약 7,300개(+66%)·AI 공시 수치는 다른 집계와 불일치 | 2026-12-01 |
+| [alinea-gta6-week-one-2026-11](alinea-gta6-week-one-2026-11.md) | Alinea — GTA 6 출시 1주차 5,300만 장·\$4.7B (Elliott) — PS5 75.7% · Xbox 24.3%·PS 정가 게임 11종 매출 −24%(Phantom Blade Zero 제외 −12%)·직전 할인 4종은 판매량 그대로 · 매출 −25%·Gran Turismo 7 정가 +86% 뒤 할인 3일 −72%·새 PS5 구매자가 함께 산 3종 | 2026-11-27 |
+| [gi-gta6-week-one-impact-2026-11](gi-gta6-week-one-impact-2026-11.md) | GTA 6 출시 1주차 묶음 (GamesIndustry.biz 4건) — 현세대 콘솔 약 1억 3,700만 대의 4분의 1이 출시 전 구매 · 연말 5,000만 장 전망 · 그 위는 PC판·Sensor Tower의 2,450만 장 해명(디지털 사전 주문만)·Call of Duty DAU −46% · Steam은 변화 없음·NielsenIQ 영국 3일 소매 +99%(£142M) · 디스크 없는 패키지 £32M · 콘솔 +38%·GTA 5 Steam DAU 40.7만 → 71.8만 | 2026-11-27 |
+| [gi-sp-console-price-2028-2026-11](gi-sp-console-price-2028-2026-11.md) | S&P Global — 콘솔 가격 인하는 빨라야 2028년 (GamesIndustry.biz) — DRAM 증설 누계 2026년 말 18.4만 · 2027년 말 43.4만 · 2028년 81.9만 장·2027년 내내 가격은 적어도 지금 수준·데이터센터 수요가 늘면 증설분도 소진·차세대 Xbox 2028년 · \$1,200–\$1,800는 소문 | 2026-11-25 |
+| [carless-coop-habits-survey-2026-11](carless-coop-habits-survey-2026-11.md) | GameDiscoverCo — Steam 이용자의 협동 플레이 습관 설문 (Carless) — 5,500명 남짓·싱글 위주 24%·늘 같은 친구들과 37% · 핵심 멤버 고정 25.9% · 매칭 19.6%·게임을 바꾸는 걸림돌은 가격보다 일정·싼 게임이 무리의 문턱을 낮춤·표본은 적극 구매층 | 2026-11-24 |
+| [gi-tinybuild-ai-clones-2026-11](gi-tinybuild-ai-clones-2026-11.md) | tinyBuild Nichiporchik — AI 클론 대응: 공개와 출시 사이를 줄여라 (GamesIndustry.biz 인터뷰 + Fahey 칼럼) — Probably Stolen 08-03 발표 → 10-28 출시 · 100만 장 이상(대표 발언)·발표를 석 달 미루며 테스트 점수 확보·역공학 도구로 Graveyard Keeper 무단 Android 이식·출시 시점 중국 약 4분의 3·GTA 6 무단 PC 이식과 저장소 3,007개 삭제·해법은 더 이른 PC판 | 2026-11-23 |
 | [alinea-gta6-launch-449m-2026-11](alinea-gta6-launch-449m-2026-11.md) | Alinea — GTA 6 4일 4,490만 장·\$4.0B 이상 (Elliott) — PS5 75.1%·일요일 DAU 약 4,080만·PS5 미국 1,110만 · 중국 160만(회색 시장)·Call of Duty DAU −42%(4일 뒤 −41%) · Fortnite −28% · FC 27 −27%·EA의 \$70→\$35 맞대응·출시 전 예측 채점 | 2026-11-23 |
 | [gi-gta6-launch-numbers-2026-11](gi-gta6-launch-numbers-2026-11.md) | GTA 6 출시 수치 묶음 (GamesIndustry.biz 4건) — 공식 출시 전 3,250만 장 · 첫날 \$3.79B·Sensor Tower 추정 2,450만 · \$2.36B(빗나감)·Newzoo 사전구매자: GTA 이력 52% · 1년간 정가 게임 미구매 16% · 여성 15% 미만·Circana 출시일 미국 PS5 61% 참여 · 평균 513분·AAA 출시 회피 2개(전년 10개) | 2026-11-23 |
 | [gi-lober-dfa-game-design-2026-11](gi-lober-dfa-game-design-2026-11.md) | Lober — EU Digital Fairness Act가 게임 설계에 닿는 지점 (GamesIndustry.biz 기고) — 가상 화폐를 쓸 때도 실제 금액 표시·2차 화폐 포함·pay-to-win 정의는 좁고 pay-to-progress는 DLC까지·다른 EU 법 6개와 중복·집행이 가까운 회사부터 닿는다는 반론·의견 제출 2027-01-14 | 2026-11-20 |
+| [unreal-engine-6-blueprints-update-2026-11](unreal-engine-6-blueprints-update-2026-11.md) | Epic — UE6에서 Blueprint · Actor 프레임워크 제외 (Wassmer) — 6월 "초기엔 유지" 계획을 얼리 액세스부터 미포함으로 수정·UE5 → UE6 변환은 AI에 맡김·근거: AI 비용 연 13분의 1 · Fortnite Blueprint 2만 개 이상 → Verse 약 300만 줄(검증 중)·UE 5.9에 AI 도구 이식·Faliszek "UE5에 남는다" | 2026-11-20 |
 | [carless-pc-trends-beyond-tags-2026-11](carless-pc-trends-beyond-tags-2026-11.md) | GameDiscoverCo — 스팀 태그 너머의 PC 게임 트렌드 (Carless) — 태그 추가 2023–2025년 8개 · 2026-05 약 25개·Trends 분류 1,400개(트렌드당 게임 3–73개)·가장 뜨거운 것: 검문·검사 시뮬 · 자동차 서바이벌 · 추출 슈터 두 갈래·카테고리 1위 Vampire Survivors류·기준 비공개 | 2026-11-17 |
 | [eu-digital-fairness-act-2026-11](eu-digital-fairness-act-2026-11.md) | EU Digital Fairness Act 제안 — 게임 수익화 조항과 업계 반응 (리서치 종합 10건) — 규정 형식으로 27개국 직접 적용·미성년자 대상 유료 루트박스·pay-to-win 금지·유료 가상 화폐 기본 비활성화와 실제 금액 표시·로그인 보상·연속 접속 끄기 기능·집행위 직접 집행과 매출 6% 과징금·"미성년자 대상" 판정에 연령 등급·업계 공동성명 "게임 오버"·Fahey 공유지의 비극·법안 원문 미확인 | 2026-11-11 |
 | [alinea-gta6-engagement-whirlpool-2026-11](alinea-gta6-engagement-whirlpool-2026-11.md) | Alinea — GTA 6 출시로 가장 흔들릴 콘솔 라이브 게임 (Elliott) — PS + Xbox 월평균 MAU Fortnite 4,790만 · Minecraft 2,420만 · Roblox 2,290만 · GTA 5 2,280만 · Rocket League 2,060만·같은 달 GTA 5 중복 플레이 15–25%(Roblox 최고)·DAU 급락 뒤 대부분 회복 전망·GTA Online이 예외·리메이크 3단계(포트 · 그래픽 갱신 · 전면 재해석)·오카리나 리메이크와 세대 승계 | 2026-11-10 |

@@ -2,7 +2,7 @@
 title: "F2P·부분유료 모델"
 type: concept
 sources: ["[[missing-middle-paradigm-shift-2026]]", "[[gdc26-arc-raiders-reset]]", "[[ign-generations-in-play-2026]]", "[[newzoo-pc-console-2026]]", "[[gi-newzoo-ggmr-2026-release-2026-09]]", "[[gdc26-rules-of-the-game]]", "[[alinea-steam-dlc-attach-rates-2026-05]]", "[[roblox-retention-algorithm-tradeoff-2026-08]]", "[[bain-gaming-report-2026]]", "[[newzoo-free-to-play-2026]]", "[[alinea-steam-september-2026]]", "[[eu-digital-fairness-act-2026-11]]"]
-related: ["[[live-service-design|라이브 서비스 설계]]", "[[game-pricing-strategy|게임 가격 전략]]", "[[mid-price-sweet-spot|중가 프리미엄 스위트스폿]]", "[[player-trust-design|플레이어 신뢰 설계]]", "[[engagement-loop|인게이지먼트 루프]]", "[[webshop-direct-monetization|웹샵·D2C 직접 수익화]]", "[[subscription-economy-gaming|구독 경제]]", "[[mmorpg|MMO·MMORPG]]", "[[arc-raiders|아크 레이더스]]", "[[marathon|Marathon]]", "[[fortnite|Fortnite]]", "[[genshin-impact|원신]]", "[[roblox|Roblox]]", "[[hoyoverse|HoYoverse]]", "[[monetization-regulation|게임 수익화 규제]]"]
+related: ["[[live-service-design|라이브 서비스 설계]]", "[[game-pricing-strategy|게임 가격 전략]]", "[[mid-price-sweet-spot|중가 프리미엄 스위트스폿]]", "[[player-trust-design|플레이어 신뢰 설계]]", "[[engagement-loop|인게이지먼트 루프]]", "[[webshop-direct-monetization|웹샵·D2C 직접 수익화]]", "[[subscription-economy-gaming|구독 경제]]", "[[mmorpg|MMO·MMORPG]]", "[[arc-raiders|아크 레이더스]]", "[[marathon|Marathon]]", "[[fortnite|Fortnite]]", "[[genshin-impact|원신]]", "[[roblox|Roblox]]", "[[hoyoverse|HoYoverse]]", "[[monetization-regulation|게임 수익화 규제]]", "[[gacha-battle-pass|가챠·배틀패스]]"]
 created: 2026-09-29
 updated: 2026-11-17
 confidence: medium
@@ -21,7 +21,7 @@ confidence: medium
 | 외형·재화 | 포트나이트 V-Bucks, Apex 팩(외형 가챠), LoL 스킨 | [[apex-legends]] · [[league-of-legends]] |
 | 웹샵 직판 | 모바일 D2C 약 \$17B — 모바일 인앱 결제의 약 15% | [[webshop-direct-monetization]] |
 
-가챠·루트박스가 잘 먹히는 행동학적 근거로는 *변동비율 강화*(보상이 언제 나올지 모를 때 활동률이 가장 높다)가 인용된다. 다만 이 개념을 게임 설계에 적용한 Hopson 본인이 *"가장 높은 활동률이 최선의 디자인은 아니다"*라고 단서를 달았다 ([[engagement-loop|인게이지먼트 루프]]).
+두 장치의 구조와 차이는 [[gacha-battle-pass|가챠·배틀패스]]에 따로 정리했다. 가챠·루트박스가 잘 먹히는 행동학적 근거로는 *변동비율 강화*(보상이 언제 나올지 모를 때 활동률이 가장 높다)가 인용된다. 다만 이 개념을 게임 설계에 적용한 Hopson 본인이 *"가장 높은 활동률이 최선의 디자인은 아니다"*라고 단서를 달았다 ([[engagement-loop|인게이지먼트 루프]]).
 
 **운영하는 쪽의 네 가지 모양** — 위키 엔티티 페이지들이 서로 비교해 둔 것이다.
 

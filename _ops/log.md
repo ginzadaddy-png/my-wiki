@@ -2523,3 +2523,147 @@ title: "활동 로그"
 - my-wiki `Update Quartz` run 45551817819 success (15s) — QUARTZ_TOKEN 정상
 - `Deploy Quartz site to GitHub Pages` run **45551844508 success** (1m34s, 2026-11-25T05:13:06Z)
 - deck 신규·수정 없음 → 단독 배포본(`dist/`) 재생성 불필요 / 챗봇 재색인 해당 없음(delist) / Quartz repo 변경 없음
+
+## [2026-11-30] ingest | Alinea — GTA 6 출시 1주차와 PS 정가 게임 11종의 할인 성적
+
+- 트리거: 11-30 source radar 추천 1번, 사용자 지정 ("추천 6건 ingest" — 강조점 확인 없이 일괄 진행)
+- Source: raw/articles/2026-11-27-alinea-gta6-week-in.md (구조화 발췌. WebFetch 본문 전체 확인, 차트 이미지 미확인)
+- 생성(source 1): **alinea-gta6-week-one-2026-11** (confidence medium, 「약점과 한계」 포함 — 추정 방법 비공개 · 패널 11종은 저자 선정 · 대조군 없음 · 블랙프라이데이와 겹침)
+- 업데이트(concept 3): game-pricing-strategy (세일 전략 아래 하위 절 추가 "큰 경쟁작이 나오는 주의 할인") · console-retail-strategy · catalog-economics (아래 묶음 건과 같은 편집)
+- 업데이트(entity 1): gta-6 (아래 묶음 건과 같은 편집)
+- 모순 없음. 본문 수치 불일치 2건(+86% 대 계산값 +90%, Xbox 24.3% 대 계산값 24.5%)은 한계 절에 기록
+- **미커밋 상태**
+
+## [2026-11-30] ingest | GTA 6 출시 1주차 묶음 — 업계 영향·판매 상한·영국 소매·모바일 이식작 (GamesIndustry.biz 4건)
+
+- 트리거: 11-30 source radar 추천 2번, 사용자 지정
+- Source: raw/articles/2026-11-27-gi-gta6-week-one-bundle.md (구조화 발췌. GamesIndustry.biz는 WebFetch·검색 차단 → 크롬으로 4건 모두 본문 확인)
+- 생성(source 1): **gi-gta6-week-one-impact-2026-11** (confidence medium, 「약점과 한계」 포함 — 조사업체 7곳 방법 비공개 · 콘솔 1억 3,700만 대는 애널리스트 1인 발언 · 영국 3일은 기준이 낮은 주)
+- 업데이트(entity 1): gta-6 (출시 실측 표 4행 · ⚠️ 블록에 Sensor Tower 해명 · ① 판매 상한 · ② 1주 실측 · ③ Ultimate 경고 · 테이크투 물음에 구작 동반 상승 · 한계 3줄, sources 3건, updated)
+- 업데이트(concept 4): console-retail-strategy (절 추가 "디스크 없는 패키지의 첫 실측") · launch-metrics (GTA 6 절에 "1주 뒤 해명") · catalog-economics (록스타 항목 1줄) · game-market-trends (아래 S&P 건과 같은 편집)
+- 업데이트(source 1): gi-gta6-launch-numbers-2026-11 (기존 위키 연결 1줄 + related)
+- 카탈로그: entities/all (gta-6 행, updated 11-30)
+- ⚠️ 모순 기록 2건(이 source · gta-6): Sensor Tower "2,450만 장은 디지털 사전 주문만" 해명 대 처음 보도 제목 / Call of Duty 낙폭 Sensor Tower −46% 대 Alinea −42% · 출시 주말 누적 4,700만(Sensor Tower) · 4,490만(Alinea 4일) · 4,020만(Ampere)
+- **미커밋 상태**
+
+## [2026-11-30] ingest | GameDiscoverCo — Steam 이용자의 협동 플레이 습관 설문
+
+- 트리거: 11-30 source radar 추천 3번, 사용자 지정
+- Source: raw/articles/2026-11-24-carless-coop-survey.md (구조화 발췌. WebFetch 본문 전체 확인, 차트 이미지 미확인 — 빈도 표 4항목 합 76%, 나머지 항목 미확인)
+- 생성(source 1): **carless-coop-habits-survey-2026-11** (confidence medium, 「약점과 한계」 포함 — 표본이 적극 구매층 · 주관식은 건수 없는 서술 · 구매 결정자는 묻지 않음)
+- 업데이트(concept 2): steam-next-fest (「Friendslop」 절에 "수요 쪽 설문" 문단) · audience-discovery-systems (절 추가 "친구 무리 — 검색도 피드도 아닌 경로")
+- 모순 없음. 협동 게임 전용 개념 페이지는 만들지 않음(소스 1건) — 후속 소스가 쌓이면 검토
+- **미커밋 상태**
+
+## [2026-11-30] ingest | Epic — UE6에서 Blueprint·Actor 프레임워크 제외
+
+- 트리거: 11-30 source radar 추천 4번, 사용자 지정
+- Source: raw/articles/2026-11-20-epic-ue6-blueprints-update.md (구조화 발췌. Epic 공식 글은 크롬으로 한국어판 본문 전체 확인 · Game Developer 기사 본문 확인 · GamesIndustry.biz판은 제목만)
+- 발굴 경로: source radar 직접 스캔(Game Developer) + 파사본 위클리 11/27 호의 원문 링크 (메일 본문은 쓰지 않음)
+- 생성(source 1): **unreal-engine-6-blueprints-update-2026-11** (confidence medium, 「약점과 한계」 포함 — 근거 실험이 검증 중 · Fortnite는 가장 유리한 사례 · 변환 도구 시점·값과 UE5 지원 기한 없음 · 다섯 달 만의 번복)
+- 업데이트(concept 2): unreal-engine-5 (UE6 절 아래 하위 절 "2026-11 수정" + ⚠️ 블록) · ai-gamedev (절 추가 "엔진 회사가 이전 비용을 AI에 맡긴다", related에 unreal-engine-5)
+- 업데이트(entity 1): epic-games (Unreal Engine 항목 1줄, sources, updated)
+- 업데이트(source 1): unreal-engine-6-roadmap-2026-06 (⚠️ 블록 + related, updated)
+- ⚠️ 모순 기록 3곳(이 source · unreal-engine-5 · 6월 source): "초기 UE6엔 유지 — 즉시 제거 아님"이 얼리 액세스부터 미포함으로 뒤집힘
+- 미확인: Naavik "How Epic Is Rebuilding Game Development for AI"(11-24)는 곁들이지 않음 — 수치가 재인용 위주
+- **미커밋 상태**
+
+## [2026-11-30] ingest | tinyBuild — AI 클론 대응: 공개와 출시 사이를 줄여라 + Fahey 칼럼 (GamesIndustry.biz 2건)
+
+- 트리거: 11-30 source radar 추천 5번, 사용자 지정
+- Source: raw/articles/2026-11-23-gi-tinybuild-ai-clones.md (구조화 발췌. 크롬으로 2건 모두 본문 확인)
+- 생성(source 1): **gi-tinybuild-ai-clones-2026-11** (confidence low — 수치 전부 퍼블리셔 대표 발언 · 사례 2건 모두 같은 회사 · 간격이 클론을 막았다는 증거 없음 · 칼럼 수치 출처 없음. 「약점과 한계」 포함)
+- 업데이트(concept 3): steam-next-fest (「클론 공포와 데모」 절에 "퍼블리셔의 실행" 문단) · ai-gamedev (「베끼는 비용도 낮아진다」 절에 무단 이식 문단) · game-pricing-strategy (인디 사례에 1문장)
+- 업데이트(source 2): zukowski-ai-cloners-2026-10 (기존 위키 연결 1줄 + related) · carless-probably-stolen-2026-11 (한계 절 가격 항목 보강 + related)
+- ⚠️ 모순 기록 1건(이 source): Probably Stolen 미국 가격 \$19.99(인터뷰) 대 \$17.99(Carless), 발표 시점 08-03 대 "8월 말"
+- **미커밋 상태**
+
+## [2026-11-30] ingest | S&P Global — 콘솔 가격 인하는 빨라야 2028년 (GamesIndustry.biz)
+
+- 트리거: 11-30 source radar 추천 6번, 사용자 지정
+- Source: raw/articles/2026-11-25-gi-sp-console-price-2028.md (구조화 발췌. 크롬으로 본문 전체 확인, S&P 원 보고서 미확인)
+- 생성(source 1): **gi-sp-console-price-2028-2026-11** (confidence medium, 「약점과 한계」 포함 — 원 보고서 미확인 · 증설 계획은 계획 · DRAM 하나만 봄 · 가격 전망에 숫자 없음 · Helix는 소문)
+- 업데이트(concept 1): game-market-trends (「콘솔 하드웨어 수축」 절에 "2026-11 갱신" 문단, sources 2건, updated)
+- 모순 없음. 다만 기존 "차세대기 \$600–800 전제"와 Helix 소문 가격(\$1,200–\$1,800)의 거리를 본문에 적음
+- 카탈로그(6건 공통): sources/all(231 → 237, updated 11-30) · index.md(소스 237 · Last updated 11-30). 개념·엔티티 신규 없음 → concepts/all 변경 없음. `_ops/status.md` 통계는 주간 LINT에서 갱신
+- 줄바꿈: CRLF 파일 3개(game-pricing-strategy · steam-next-fest · game-market-trends) 기존 방식 유지. game-market-trends의 기존 LF 5줄은 편집 도구가 CRLF로 바꾼 것을 되돌림
+- source radar 잔여: Push Square(봇 확인) · 네이버 뉴스(도메인 차단) · Gamelook(접속 실패) 3건 미열람. 보류 2건(엑스엘게임즈 구조조정 · 해리 포터: 깨어난 마법 종료)과 선택 후보 2건(The Game Bakers · Fable 인터뷰)은 ingest하지 않음
+- **미커밋 상태** — 배포는 주간 LINT로 유예 (INGEST 절차 9번)
+
+## [2026-11-30] lint | 주간 정기 점검 (스케줄 루틴)
+
+- 빌드: **통과** (483 파싱 · 1,014 emit · 약 1분). frontmatter YAML 오류 0 → 자동 수정 없음
+- 모순 블록 33(신규 6 — GTA 6 Sensor Tower 해명·낙폭 불일치 2 · UE6 Blueprint 제외 번복 3 · Probably Stolen 가격 1) · 끊긴 wikilink 0 · 고립 0(카탈로그 all 4개는 사이드바에서만 링크) · `]](` 0 · alias 슬래시 0 · frontmatter `\$` 0 · confidence 위반 0 · 줄바꿈 churn 0
+- 카탈로그 updated: sources 11-30 · entities 11-30 · concepts 11-17 · reports 11-11 · comparisons 08-31 (뒤 셋은 이후 행 변경 없어 정상)
+- 미페이지 개념(파일 수): 협동 플레이 34 · 가챠 22 · Minecraft 21 · 리니지 17 · Horizon 16 · Gears of War 15 · Resident Evil 13 · 클래식 서버 11 / 데이터 벤더 엔티티 없음(Alinea 73 · Newzoo 34 · Sensor Tower 24 · Circana 14)
+- raw 미처리 **0건** — 145개 대조, 탐지 9건은 전부 기처리분(지난주와 동일)
+- 자동 갱신: `_ops/status.md` 5곳(INGEST 95→101 · 소스 231→237 · 총 md 477→483 · 헤더 날짜 · 마지막 갱신) / `wiki/overview.md` 변경 없음(개념·엔티티 신규 없음)
+- changelog 2026-11 5주차 블록은 **초안만 보고** — 사용자 승인 대기, 파일 미반영
+- 커밋·push 미실행 — 11-30 ingest 6건 + 이번 lint가 미push 상태
+
+## [2026-12-07] ingest | Alinea — Steam 디스커버리 위기: 11월 매출 첫 감소와 Next Fest 취소
+
+- 트리거: 12-07 source radar 추천 1번, 사용자 지정
+- Source: raw/articles/2026-12-01-alinea-steam-discoverability-crisis.md (구조화 발췌. 본문 전체 확인, 차트 이미지 미열람, Valve 공지 원문은 본문이 로드되지 않아 미확인)
+- 생성(source 1): **alinea-steam-discoverability-crisis-2026-12** (confidence medium, 「약점과 한계」 포함 — 매출 수치 출처 없음 · GTA 6 원인은 저자 추론 · 출시 수는 게임·데모·DLC 합산 · Valve 공지 미확인 · 승자 기준 없음)
+- 업데이트(concept 2): steam-next-fest (절 추가 "2027년 2월 회차 취소", sources, updated) · audience-discovery-systems (절 추가 "공급이 심사를 넘었다", sources, updated)
+- ⚠️ 모순 기록 1건(이 source): AI 공시 "월 230건"(11월 출시의 약 2%) 대 10월 Next Fest 데모 공시율 34.4%(Carless) · 하위권 35%(Zukowski). ai-gamedev에는 이 수치를 넣지 않음
+- **미커밋 상태**
+
+## [2026-12-07] ingest | Alinea — GOTY 수상은 판매를 늘리는가: 시상식 전후 비교
+
+- 트리거: 12-07 source radar 추천 2번, 사용자 지정
+- Source: raw/articles/2026-12-04-alinea-goty-win-sales.md (구조화 발췌. 본문 전체 확인, 차트 이미지 미열람)
+- 생성(source 1): **alinea-goty-win-sales-lift-2026-12** (confidence medium, 「약점과 한계」 포함 — 수상작 표본 2편 · 수상과 할인이 섞임 · 기준선이 낮게 잡혔을 가능성 · 이미 오르던 게임 · 닌텐도·패키지 제외)
+- 업데이트(concept 1): game-pricing-strategy (세일 전략 아래 하위 절 "시상식 주의 할인", sources, updated)
+- 업데이트(source 1): alinea-goty-winners-sales-2026-10 (한계 절 "수상 효과는 재지 않았다"에 후속 글 연결, related, updated)
+- 모순 없음
+- **미커밋 상태**
+
+## [2026-12-07] ingest | GameDiscoverCo — 2026년 11월 신작 결산 (Carless)
+
+- 트리거: 12-07 source radar 추천 3번, 사용자 지정
+- Source: raw/articles/2026-12-04-carless-november-top-new-games.md (구조화 발췌. **무료 구간만** — "This week on Steam" 절부터 유료라 미열람, 차트 이미지 미열람)
+- 생성(source 1): **carless-november-2026-top-new-games** (confidence medium, 「약점과 한계」 포함 — 유료 구간 미열람 · 5,850만 장은 예상을 50% 벗어난 추정 · PS5 위젯 수치는 유출 · 미국 하드웨어 비교 기준 엇갈림)
+- 업데이트(entity 1): gta-6 (출시 실측 표에 2행 — 11월 판매 추정 · 하드웨어, sources, updated)
+- 모순 블록 없음. 다만 업체별 수치 차이(영국 하드웨어 +46%·+75% 대 NielsenIQ +38%, PS5 주간 이용자 4,380만 대 Sony 고유 3,900만)는 source 한계 절에 적음
+- 카탈로그(3건 공통): sources/all(237 → 240, updated 12-07) · index.md(소스 240 · Last updated 12-07). 개념·엔티티 신규 없음 → concepts/all · entities/all 변경 없음. `_ops/status.md` 통계는 주간 LINT에서 갱신
+- 줄바꿈: 신규 wiki 페이지 3개는 CRLF, raw 3개는 LF(기존 방식). 편집한 CRLF 파일 7개 모두 줄 수 = CRLF 수 확인
+- 강조점 확인(INGEST 2–3번)은 따로 묻지 않고 레이더 보고의 요약을 기준으로 진행 — 사용자가 추가 강조점을 주면 반영
+- source radar 잔여: 추천 4번(PocketGamer D2C) · 5번(Hoofprint Bay) · 6번(GI 플레이타임, 본문 미열람)은 ingest하지 않음. GamesIndustry.biz는 이번 주 인덱스·기사 모두 접근 실패
+- **미커밋 상태** — 배포는 주간 LINT로 유예 (INGEST 절차 9번)
+
+## [2026-12-07] lint | 주간 정기 점검 (스케줄 루틴)
+
+- 빌드: **통과** (486 파싱 · 1,020 emit · 43초). frontmatter YAML 오류 0 → 자동 수정 없음
+- 모순 블록 38줄·35개 파일(이번 주 신규 1 — Steam AI 공시 "월 230건·약 2%" 대 10월 Next Fest 데모 공시율 34.4%) · 끊긴 wikilink 0 · 고립 0(카탈로그 all 4개는 사이드바에서만 링크) · `]](` 0 · alias 슬래시 0 · frontmatter 역슬래시-달러 0 · confidence 위반 0
+- **줄바꿈 churn 3건 (미수정 — 사용자 확인 대기)**: 12-07 ingest가 game-pricing-strategy.md(CRLF 319줄 → LF 355줄) · steam-next-fest.md(CRLF 178줄 → LF 192줄)를 통째로 LF로 바꿈 → diff가 355/319 · 192/178로 부풀어 있음(실제 변경은 39/3 · 16/2). `_ops/log.md`는 LF 파일인데 12-07 ingest 3건(32줄)이 CRLF로 붙음. 12-07 ingest 로그의 "편집한 CRLF 파일 7개 모두 확인" 문구와 실제가 다름
+- 카탈로그 updated: sources 12-07 · entities 11-30 · concepts 11-17 · reports 11-11 · comparisons 08-31 (뒤 넷은 이후 행 변경 없어 정상). 카탈로그 누락 페이지 0
+- 미페이지 개념(파일 수): 협동 플레이 38 · Minecraft 21 · Horizon 19 · 가챠 16 · Resident Evil 15 · 리니지 14 · Gears of War 13 · 배틀패스 13 · 던파 13 · MapleStory 12 · 클래식 서버 8 / 데이터 벤더 엔티티 없음(Alinea 92 · GameDiscoverCo 40 · Newzoo 36 · Sensor Tower 22 · Circana 18)
+- raw 미처리 **0건** — 148개 대조, 탐지 9건은 전부 기처리분(지난주와 동일)
+- 자동 갱신: `_ops/status.md` 5곳(INGEST 101→104 · 소스 237→240 · 총 md 483→486 · 헤더 날짜 · 마지막 갱신) / `wiki/overview.md` 변경 없음(개념·엔티티 신규 없음)
+- changelog는 11월 5주차(11-30 초안 미승인분) + 12월 1주차 두 블록 **초안만 보고** — 사용자 승인 대기, 파일 미반영
+- 커밋·push 미실행 — 11-30 ingest 6건 + 12-07 ingest 3건 + lint 2회분이 미push. 로컬 285ea2a(11-25 배포 기록)도 origin보다 1커밋 앞섬
+
+## [2026-12-07] ingest | Valve — 2027년 2월 Next Fest 취소 공지 (Steamworks 원문 확인)
+
+- 트리거: 12-07 주간 lint 조사 주제 3번, 사용자 지정 — Alinea 글을 거쳐서만 알던 공지를 1차 출처로 확인
+- Source: raw/articles/2026-12-01-valve-next-fest-feb-2027-cancel.md (구조화 발췌. WebFetch는 제목만 → 크롬으로 store.steampowered.com 본문 전체 확인. 11월 초 심사 절차 변경은 Shacknews 2차 보도만)
+- 생성(source 1): **valve-next-fest-feb-2027-cancel-2026-12** (confidence high — 1차 공지. 「약점과 한계」 포함 — 플랫폼의 자기 설명 · 숫자 없음 · 6월은 목표 · 추천 비율 미공개)
+- 업데이트(concept 1): steam-next-fest (「2027년 2월 회차 취소」 절 — 미확인 문단을 확인 결과로 교체, 6월 회차·참가 자격 bullet 추가, sources)
+- 업데이트(source 1): alinea-steam-discoverability-crisis-2026-12 (한계 절 — 공지와 대조: 취소·약속 셋은 확인, "3–5영업일"·"12를 목표로"·저품질작 대응 풀이는 공지에 없음. related)
+- 모순 블록 없음 — Alinea 글의 미확인 인용은 source의 대조 표와 한계 절에 기록
+- 카탈로그: sources/all(240 → 241)
+- **미커밋 상태**
+
+## [2026-12-07] 신규 페이지 | 조사 주제 1·2·5번 — 협동 플레이 · 데이터 벤더 추정치 비교 · 가챠·배틀패스
+
+- 트리거: 12-07 주간 lint 조사 주제 제안 중 사용자 지정(1·2·3·5번). 새 소스 없이 기존 위키 근거를 모은 종합 페이지 3건 (병렬 작성 후 본 세션에서 검수·등재)
+- 생성(concept 2): **coop-play** (협동 플레이, friendslop 포함. confidence medium — 수요 쪽 근거가 설문 1건. sources 9) · **gacha-battle-pass** (가챠·배틀패스. confidence low — 사례가 엔티티 서술에 기대고 매출 비중 수치 없음. sources 5)
+- 생성(comparison 1): **data-vendor-estimates** (데이터 벤더 추정치 비교. confidence medium. sources 12 — 업체 8곳 범위 표 · GTA 6 수치 대조 · 읽기 전 가를 일곱 가지)
+- 역링크(본문 1문장 또는 related): steam-next-fest · audience-discovery-systems · game-pricing-strategy · peak (coop-play) / monetization-regulation · free-to-play · live-service-design · engagement-loop (gacha-battle-pass) / gta-6 · launch-metrics · gi-gta6-week-one-impact-2026-11 · gi-gta6-launch-numbers-2026-11 (data-vendor-estimates)
+- ⚠️ 모순 블록 신규 2건: coop-play("협동은 위시리스트가 적게 쌓인다" 대 Dear Passengers 3일 100만, 3일 대 이틀) · gacha-battle-pass(원신 "비약탈적 가챠" 대 같은 페이지의 "FOMO + 가챠 매출 급증")
+- 미해결(수정 안 함): 영국 하드웨어 수치 출처가 위키 안에서 엇갈림 — gi-gta6-week-one-impact는 +38%·PS5 +46%·Xbox +75%를 모두 NielsenIQ로, carless-november는 +46·+75를 The Game Business 인용으로 적음
+- 카탈로그: concepts/all(2행, updated 11-17 → 12-07) · comparisons/all(1행, updated 08-31 → 12-07) · index.md(개념 83 → 85 · 비교 22 → 23 · 소스 241 · pill 3개) · overview 핵심 테마 2줄 · `_ops/status.md`(INGEST 105 · 소스 241 · 개념 85 · 비교 23 · 총 md 490)
+- 줄바꿈: 12-07 lint에서 잡은 churn 3건(game-pricing-strategy · steam-next-fest → CRLF 복원, log.md → LF 복원) 해소. 이번 편집은 전부 바이트 단위 치환으로 기존 방식 유지
+- **미커밋 상태**

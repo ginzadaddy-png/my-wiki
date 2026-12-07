@@ -1,15 +1,15 @@
 # Game Dev Wiki
 
-Last updated 2026-11-24
+Last updated 2026-12-07
 
 ![[overview#^wiki-intro]]
 
 <div class="wiki-stats">
-  <div class="stat-card"><a href="sources/all.md" class="internal"><span class="stat-label">소스</span><span class="stat-num">231</span></a></div>
+  <div class="stat-card"><a href="sources/all.md" class="internal"><span class="stat-label">소스</span><span class="stat-num">241</span></a></div>
   <div class="stat-card"><a href="entities/all.md#스튜디오" class="internal"><span class="stat-label">스튜디오</span><span class="stat-num">55</span></a></div>
   <div class="stat-card"><a href="entities/all.md#게임" class="internal"><span class="stat-label">게임</span><span class="stat-num">54</span></a></div>
-  <div class="stat-card"><a href="concepts/all.md" class="internal"><span class="stat-label">개념</span><span class="stat-num">83</span></a></div>
-  <div class="stat-card"><a href="comparisons/all.md" class="internal"><span class="stat-label">비교 분석</span><span class="stat-num">22</span></a></div>
+  <div class="stat-card"><a href="concepts/all.md" class="internal"><span class="stat-label">개념</span><span class="stat-num">85</span></a></div>
+  <div class="stat-card"><a href="comparisons/all.md" class="internal"><span class="stat-label">비교 분석</span><span class="stat-num">23</span></a></div>
   <div class="stat-card"><a href="reports/all.md" class="internal"><span class="stat-label">보고서</span><span class="stat-num">7</span></a></div>
   <div class="stat-card"><a href="decisions/all.md" class="internal"><span class="stat-label">결정·가설</span><span class="stat-num">1</span></a></div>
 </div>
@@ -59,6 +59,7 @@ Last updated 2026-11-24
 - [[game-market-trends|게임 시장 트렌드 — 저가 프리미엄 부상, 세분화]]
 - [[game-pricing-strategy|게임 가격 전략 — 가격대 지형, 지역 차등화, 세일 타이밍, 비즈니스 모델]]
 - [[console-retail-strategy|콘솔 리테일·유통 전략 — 디스크 vs 디지털 단위 경제, 패키지 비중 편차, 에디션 티어링, 진입 사다리]]
+- [[coop-play|협동 플레이 — 개인이 아니라 친구 무리에게 판다·발견 경로·가격·트레일러·테스트가 혼자 하는 게임과 다르게 움직이는 축·friendslop 포함]]
 - [[catalog-economics|카탈로그 이코노믹스 — 시리즈 IP의 장기 매출 모델, 캡콤 카탈로그 84%]]
 - [[evergreen-ip|에버그린 IP — 라이브서비스형·시리즈 반복형·카탈로그 롱테일형 3갈래]]
 - [[long-tail-survival-economics|롱테일 생존 경제학 — Top 20 밖 게임의 생존 조건·PC Rank 21+ ▲44%·progression 깊이·백카탈로그]]
@@ -69,6 +70,7 @@ Last updated 2026-11-24
 - [[mobile-gamedev|모바일 게임 개발 — 4대 현장 벽, 상업 성립 4요소, 원신 쇼크의 역설]]
 - [[free-to-play|F2P·부분유료 모델 — 배틀패스·가챠·외형, F2P를 떠난 사례와 장르가 진 불신, 서구 시장 약세]]
 - [[monetization-regulation|게임 수익화 규제 — 사후 벌금에서 설계 요건으로·EU Digital Fairness Act 제안·루트박스·가상 화폐·접속 유도 장치]]
+- [[gacha-battle-pass|가챠·배틀패스 — 가챠는 확률에, 배틀패스는 시간에 돈을 걸게 한다·규제도 서로 다른 문으로 들어온다]]
 - [[mmorpg|MMO·MMORPG — 수십 년 운영하는 사업 구조, 바닥은 되지만 천장은 안 된다, 클래식 서버]]
 - [[genre-tag-taxonomy|장르 태그 분류 체계 — 태그는 마케팅 산물·관행 변화와 장르 이동의 미분리·렌즈 격차가 드러내는 단가]]
 - [[audience-discovery-systems|오디언스 발견 시스템 — Intent vs Algorithm, Seek→Feed, 표면 alignment 함정]]
@@ -150,6 +152,7 @@ Last updated 2026-11-24
 - [[physical-retail-retention|물리 유통 잔존율 3층 — 플랫폼 매출 7% vs 타이틀 48%·닌텐도 63% vs PS 32%·공급 차단 vs 유인 부착]]
 - [[project-cycle-length|프로젝트 사이클 길이 — 초고속 출시(4–12개월) vs 장기 AAA(3–6년)의 손익 기준선·실패 비용·파이프라인 리스크]]
 - [[price-distribution-middle-vs-barbell|가격 분포 — 미싱 미들 vs 양끝 확산 — 밴드 매출 성장과 히트작 중앙값이 동시에 참인 이유]]
+- [[data-vendor-estimates|데이터 벤더 추정치 비교 — 누가 무엇을 어디까지 재나·GTA 6 숫자 여러 벌 읽는 법·수치 옮기기 전 가를 일곱 가지]]
 
 </div>
 

@@ -5,9 +5,9 @@ source_url: "https://howtomarketagame.com/2026/10/28/ai-cloners-are-here-are-ind
 source_author: "Chris Zukowski (How To Market A Game)"
 source_published: 2026-10-28
 sources: []
-related: ["[[steam-next-fest|Steam Next Fest]]", "[[carless-ai-decompilation-demos-2026-10]]", "[[ai-gamedev|게임 개발에서의 생성형 AI]]", "[[playtesting|플레이테스팅]]", "[[marketing-strategy|마케팅 전략]]", "[[carless-next-fest-october-2026-results]]", "[[zukowski-next-fest-october-2026]]", "[[valve|Valve]]"]
+related: ["[[steam-next-fest|Steam Next Fest]]", "[[carless-ai-decompilation-demos-2026-10]]", "[[ai-gamedev|게임 개발에서의 생성형 AI]]", "[[playtesting|플레이테스팅]]", "[[marketing-strategy|마케팅 전략]]", "[[carless-next-fest-october-2026-results]]", "[[zukowski-next-fest-october-2026]]", "[[valve|Valve]]", "[[gi-tinybuild-ai-clones-2026-11]]"]
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-30
 confidence: medium
 ---
 
@@ -69,3 +69,4 @@ confidence: medium
 - [[carless-ai-decompilation-demos-2026-10]] — 같은 사건, 데모 철회 쪽 시각
 - [[playtesting|플레이테스팅]] — 바이럴 국면에서는 플레이테스트보다 데모가 노출에 유리
 - [[ai-gamedev|게임 개발에서의 생성형 AI]] — 베끼는 비용이 낮아진 뒤에도 품질과 노출 순서가 결과를 가른다
+- [[gi-tinybuild-ai-clones-2026-11]] — 퍼블리셔 쪽의 다른 처방. 공개를 늦추고 공개에서 출시까지를 3개월로 줄였다

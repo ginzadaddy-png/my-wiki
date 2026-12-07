@@ -2,7 +2,7 @@
 title: "게임 수익화 규제"
 type: concept
 sources: ["[[eu-digital-fairness-act-2026-11]]", "[[roblox-retention-algorithm-tradeoff-2026-08]]", "[[gi-lober-dfa-game-design-2026-11]]"]
-related: ["[[free-to-play|F2P·부분유료 모델]]", "[[engagement-loop|인게이지먼트 루프]]", "[[live-service-design|라이브 서비스 설계]]", "[[player-trust-design|플레이어 신뢰 설계]]", "[[mobile-gamedev|모바일 게임 개발]]", "[[webshop-direct-monetization|웹샵·D2C 직접 수익화]]", "[[roblox|Roblox]]", "[[epic-games|Epic Games]]", "[[electronic-arts|Electronic Arts]]"]
+related: ["[[free-to-play|F2P·부분유료 모델]]", "[[engagement-loop|인게이지먼트 루프]]", "[[live-service-design|라이브 서비스 설계]]", "[[player-trust-design|플레이어 신뢰 설계]]", "[[mobile-gamedev|모바일 게임 개발]]", "[[webshop-direct-monetization|웹샵·D2C 직접 수익화]]", "[[roblox|Roblox]]", "[[epic-games|Epic Games]]", "[[electronic-arts|Electronic Arts]]", "[[gacha-battle-pass|가챠·배틀패스]]"]
 created: 2026-11-17
 updated: 2026-11-24
 confidence: medium
@@ -39,7 +39,7 @@ confidence: medium
 
 ## 설계 쪽에서 따져야 할 것
 
-- **격리돼 있는가.** 무작위 유료 보상이 한 모드에 모여 있으면 연령 게이트로 대응할 수 있다. 게임의 전제 자체라면(카드 수집형) 끄는 스위치를 넣는 순간 게임이 성립하지 않는다 → [[free-to-play|F2P]]의 "무엇을 파는가" 표에서 가챠 비중이 커지는 흐름과 정면으로 부딪친다
+- **격리돼 있는가.** 무작위 유료 보상이 한 모드에 모여 있으면 연령 게이트로 대응할 수 있다. 게임의 전제 자체라면(카드 수집형) 끄는 스위치를 넣는 순간 게임이 성립하지 않는다 → [[free-to-play|F2P]]의 "무엇을 파는가" 표에서 가챠 비중이 커지는 흐름과 정면으로 부딪친다 ([[gacha-battle-pass|가챠·배틀패스]])
 - **접속 유도가 핵심 루프에 얼마나 박혀 있는가.** 일일 로그인은 [[engagement-loop]]가 적은 케이던스의 첫 층이다. 이용자가 끌 수 있게 되면 그 위에 쌓은 주간·시즌 구조의 전제가 흔들린다. [[live-service-design|라이브 서비스 설계]]가 피로 원인으로 꼽은 FOMO 설계와 같은 대상이다
 - **연령 판별 수단이 있는가.** 조항 대부분이 미성년자 여부에 따라 갈린다. 판별 못 하면 전원을 미성년자처럼 다뤄야 한다
 - **등급을 올리는 선택의 값.** 18+ 등급은 규제를 줄이지만 관객을 줄인다. 해설자들은 이 유인이 조문의 허점이라고 본다

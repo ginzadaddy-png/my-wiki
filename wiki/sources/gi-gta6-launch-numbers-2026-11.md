@@ -5,9 +5,9 @@ source_url: "https://www.gamesindustry.biz/newzoo-gta-6-pre-orders-are-archetypa
 source_author: "Jon Hicks · Sophie McEvoy (GamesIndustry.biz)"
 source_published: 2026-11-17
 sources: []
-related: ["[[gta-6|GTA 6]]", "[[gta5|GTA V]]", "[[rockstar-games|록스타 게임즈]]", "[[take-two-interactive|테이크투 인터랙티브]]", "[[launch-metrics|흥행 예측 지표]]", "[[game-market-trends|게임 시장 트렌드]]", "[[console-retail-strategy|콘솔 리테일·유통 전략]]", "[[fortnite|Fortnite]]", "[[call-of-duty|Call of Duty]]", "[[roblox|Roblox]]", "[[gi-newzoo-console-gta6-2026-08]]", "[[gi-sensortower-gta6-preorders-2026-11]]", "[[alinea-gta6-launch-449m-2026-11]]"]
+related: ["[[gta-6|GTA 6]]", "[[gta5|GTA V]]", "[[rockstar-games|록스타 게임즈]]", "[[take-two-interactive|테이크투 인터랙티브]]", "[[launch-metrics|흥행 예측 지표]]", "[[game-market-trends|게임 시장 트렌드]]", "[[console-retail-strategy|콘솔 리테일·유통 전략]]", "[[fortnite|Fortnite]]", "[[call-of-duty|Call of Duty]]", "[[roblox|Roblox]]", "[[gi-newzoo-console-gta6-2026-08]]", "[[gi-sensortower-gta6-preorders-2026-11]]", "[[alinea-gta6-launch-449m-2026-11]]", "[[gi-gta6-week-one-impact-2026-11]]"]
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-11-30
 confidence: medium
 ---
 
@@ -47,7 +47,7 @@ confidence: medium
 | Sensor Tower | 사전 주문 + 출시일 | 2,450만 이상 (PS5 1,840만 · Xbox 610만) | 약 \$2.36B |
 | Alinea ([[alinea-gta6-launch-449m-2026-11]]) | 4일 실제 판매 | 4,490만 | \$4.0B 이상 |
 
-> ⚠️ 모순: 같은 범위(출시 전 + 첫날)를 잰 Sensor Tower 추정은 공식 발표보다 장수로 25%, 금액으로 38% 적다. 8월의 "출시 때 약 2,500만" 전망([[gi-sensortower-gta6-preorders-2026-11]])을 끝까지 유지했다가 빗나간 것이다. 한편 공식 \$3.79B를 3,250만 장으로 나누면 장당 약 \$117로 \$100 Ultimate 가격을 넘는다. 금액은 첫날 판매까지, 장수는 출시 전까지여서 범위가 다르고, "소매 매출"이 소비자 판매인지 유통 출하를 포함하는지도 기사에 없다. 세 수치를 한 줄에 놓고 비교하면 안 된다.
+> ⚠️ 모순: 같은 범위(출시 전 + 첫날)를 잰 Sensor Tower 추정은 공식 발표보다 장수로 25%, 금액으로 38% 적다. 8월의 "출시 때 약 2,500만" 전망([[gi-sensortower-gta6-preorders-2026-11]])을 끝까지 유지했다가 빗나간 것이다. 한편 공식 \$3.79B를 3,250만 장으로 나누면 장당 약 \$117로 \$100 Ultimate 가격을 넘는다. 금액은 첫날 판매까지, 장수는 출시 전까지여서 범위가 다르고, "소매 매출"이 소비자 판매인지 유통 출하를 포함하는지도 기사에 없다. 세 수치를 한 줄에 놓고 비교하면 안 된다. 읽는 기준은 [[data-vendor-estimates|데이터 벤더 추정치 비교]].
 
 > 💡 **핵심 인사이트 — 사전 주문 궤도로는 가장 큰 출시의 끝을 맞히지 못했다.** 출시 2주 전 디지털 사전 주문은 771만 장이었다. 공식 출시 전 판매는 3,250만 장이다. 패키지를 감안해도 마지막 2주에 몇 배가 붙었다는 뜻이고, Sensor Tower는 그 구간을 2,450만으로 봤다. 위키가 [[launch-metrics|흥행 예측 지표]]에 적어 둔 "출시일 정렬 궤도 비교"는 선행작이 있어야 쓸 수 있는데, 13년 만의 신작에는 겹쳐 볼 선행작이 없었다.
 
@@ -77,3 +77,4 @@ confidence: medium
 - [[gi-newzoo-console-gta6-2026-08]] — 같은 분석가의 출시 전 전망. 이번 글이 구매 기록으로 이어 붙는다
 - [[gi-sensortower-gta6-preorders-2026-11]] — 출시 2주 전 사전 주문 추정과 2,500만 전망
 - [[launch-metrics]] — 사전 주문 궤도 판정이 빗나간 사례
+- [[gi-gta6-week-one-impact-2026-11]] — 1주 뒤 후속 묶음. Sensor Tower가 위 2,450만 장은 디지털 사전 주문만 센 값이었다고 해명했다. 2절의 ⚠️ 블록은 이 해명과 함께 읽을 것

@@ -2,7 +2,7 @@
 title: "전체 개념 목록"
 type: concept
 created: 2026-04-22
-updated: 2026-11-17
+updated: 2026-12-07
 ---
 
 ← [홈으로](../index.md)
@@ -47,6 +47,7 @@ updated: 2026-11-17
 | [[game-market-trends]] | **게임 시장 트렌드** — 저가 프리미엄 부상, 세분화 |
 | [[game-pricing-strategy]] | **게임 가격 전략** — 가격대 지형, 지역 차등화, 세일 타이밍, 비즈니스 모델 |
 | [[console-retail-strategy]] | **콘솔 리테일·유통 전략** — 디스크 vs 디지털 단위 경제, 패키지 비중 편차, 에디션 티어링, 진입 사다리 |
+| [[coop-play]] | **협동 플레이** — 개인이 아니라 친구 무리에게 판다·발견 경로·가격·트레일러·테스트가 혼자 하는 게임과 다르게 움직이는 축·friendslop 포함 |
 | [[catalog-economics]] | **카탈로그 이코노믹스** — 시리즈 IP의 장기 매출 모델, 캡콤 카탈로그 84% |
 | [[evergreen-ip]] | **에버그린 IP** — 라이브서비스형·시리즈 반복형·카탈로그 롱테일형 3갈래, 같은 목적함수의 다른 해법 |
 | [[long-tail-survival-economics]] | **롱테일 생존 경제학** — Top 20 밖 게임의 생존 조건·PC Rank 21+ ▲44%·progression 깊이·백카탈로그 |
@@ -57,6 +58,7 @@ updated: 2026-11-17
 | [[mobile-gamedev]] | **모바일 게임 개발** — 4대 현장 벽, 상업 성립 4요소, 원신 쇼크의 역설 |
 | [[free-to-play]] | **F2P·부분유료 모델** — 배틀패스·가챠·외형, F2P를 떠난 사례와 장르가 진 불신, 서구 시장 약세 |
 | [[monetization-regulation]] | **게임 수익화 규제** — 사후 벌금에서 설계 요건으로·EU Digital Fairness Act 제안·루트박스·가상 화폐·접속 유도 장치 |
+| [[gacha-battle-pass]] | **가챠·배틀패스** — 가챠는 확률에, 배틀패스는 시간에 돈을 걸게 한다·규제도 서로 다른 문으로 들어온다 |
 | [[mmorpg]] | **MMO·MMORPG** — 수십 년 운영하는 사업 구조, 바닥은 되지만 천장은 안 된다, 클래식 서버 |
 | [[genre-tag-taxonomy]] | **장르 태그 분류 체계** — 태그는 장르 사실이 아닌 마케팅 산물·관행 변화와 장르 이동의 미분리·렌즈 격차가 드러내는 단가 |
 | [[audience-discovery-systems]] | **오디언스 발견 시스템** — Intent vs Algorithm, Seek→Feed, 표면 alignment 함정 |
