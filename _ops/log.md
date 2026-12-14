@@ -2700,3 +2700,10 @@ title: "활동 로그"
 - 자동 갱신: `_ops/status.md` 5곳(INGEST 105→106 · 소스 241→244 · 총 md 490→493 · 헤더 날짜 · 마지막 갱신) / `wiki/overview.md` 변경 없음(개념 · 엔티티 신규 없음)
 - changelog는 12월 2주차 블록 **초안만 보고** — 사용자 승인 대기, 파일 미반영
 - 커밋 · push 미실행 — 12-14 ingest 3건 + lint 1회분이 미push
+
+## [2026-12-14] 배포 | 주간 LINT 배포 창구 — push 1건
+
+- push: **996e2b6** (12-14 ingest 3건 + lint 1회분 + changelog 12월 2주차, 사용자 승인). 직전 push는 772cc06(b6ec50a 배포 기록 커밋이 이번에 함께 올라감). 빌드 검사 통과(493 파싱 · 1,034 emit) · 줄바꿈 churn 0
+- my-wiki `Update Quartz` run 49249668409 success — QUARTZ_TOKEN 정상
+- `Deploy Quartz site to GitHub Pages` run **49249702140 success** (1m44s, 2026-12-14T09:02:25Z)
+- deck 신규·수정 없음 → 단독 배포본(`dist/`) 재생성 불필요 / 챗봇 재색인 해당 없음(delist) / Quartz repo 변경 없음
