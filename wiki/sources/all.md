@@ -1,13 +1,16 @@
 ---
 title: "소스 전체 목록"
 created: 2026-04-16
-updated: 2026-12-07
+updated: 2026-12-14
 ---
 
-총 241개 | 최신순 정렬
+총 244개 | 최신순 정렬
 
 | 파일 | 제목 | 날짜 |
 |------|------|------|
+| [alinea-marathon-second-wind-2026-12](alinea-marathon-second-wind-2026-12.md) | Alinea — Marathon 9개월: 180만 장과 Symbiosis 업데이트 (Elliott) — 3월 120만 → 3개월 150만 → 12월 180만 장 · \$60.5M·Steam 장수 67.2% · 장당 약 \$30 대 콘솔 약 \$42·업데이트 달 판매 13.7만 → 2.6만(모두 무료 주간 · 할인 동반)·6월 Destiny 2 겹침 42%·Symbiosis 첫날 일간 이용자 32.1만 · 콘솔은 6월보다 적음·PS5 이용자 47%가 GTA 6도 플레이 | 2026-12-10 |
+| [alinea-dawn-of-war-4-rts-2026-12](alinea-dawn-of-war-4-rts-2026-12.md) | Alinea — Dawn of War IV 출시와 Steam RTS 장르 (Elliott) — RTS 신작 18편(2016) → 187편(2026) · 5만 장 넘긴 것 7편·장르 매출 \$64M → \$155M·Age of Empires가 해마다 42–44%·Dawn of War IV 일주일 51.9만 장 · \$25M·Space Marine 2 겹침 약 65% 대 AoE IV 24%·리뷰 79% 긍정 · 한국어 57% | 2026-12-08 |
+| [carless-ai-steam-what-next-2026-12](carless-ai-steam-what-next-2026-12.md) | GameDiscoverCo — AI 사용과 Steam 게임, 다음에 벌어질 일 (Carless) — 11월 Steam 신작 5,565편(전년 2,150편의 약 2.6배)·Claude + Godot로 한 달 만에 만든 \$19.99 게임이 14일 약 2,700장 · 약 \$5만 · 리뷰는 Mixed로 하락·바이브 코딩 RTS Defilade 위시리스트 55만 이상·Valve 다음 수 확률: 작동 · 플레이테스트 기준 강화 60% · 등록비 인상 30% · 데모 의무 20% · AI 코드 공시 10% 미만 | 2026-12-08 |
 | [valve-next-fest-feb-2027-cancel-2026-12](valve-next-fest-feb-2027-cancel-2026-12.md) | Valve — 2027년 2월 Next Fest 취소 공지 (Steamworks) — 이유 셋 모두 물량(심사 적체·행사 재설계·신규 가입 대기)·대체 행사 없음·다음은 6월(목표)·그 사이 출시하면 참가 불가·개인화 추천 강화와 "적당한 양의 무작위"·공지에 숫자 없음 | 2026-12-01 |
 | [carless-november-2026-top-new-games](carless-november-2026-top-new-games.md) | GameDiscoverCo — 2026년 11월 신작 결산 (Carless) — Steam 판매량 상위 10개가 \$6.99–\$9.99·Worst Class Ever 100만 장 이상·매출 \$3.5M 넘긴 신작 하나·GTA VI 11월 5,850만 장 · 약 \$5B(PS 77% · Xbox 23%)·미국 하드웨어 2배 이상·PS5 위젯 유출 주간 이용자 4,380만·Phantom Blade Zero 700만 장 이상·후반부 유료 | 2026-12-04 |
 | [alinea-goty-win-sales-lift-2026-12](alinea-goty-win-sales-lift-2026-12.md) | Alinea — GOTY 수상은 판매를 늘리는가 (Elliott) — 시상식 전 2주 대비·Expedition 33 다음 날 약 10만 장(가격 그대로인 Steam도 6배)·Astro Bot 정가로 4배 · 크리스마스 9배·후보작은 할인 없이 0.7–1.2배·KCD2 반값 4.58배·15–25% 할인은 효과 없음·증분 56.4만 · 41.6만 · 26.3만 장·수상작 표본 2편 | 2026-12-04 |

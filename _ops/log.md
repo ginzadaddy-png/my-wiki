@@ -2674,3 +2674,29 @@ title: "활동 로그"
 - my-wiki `Update Quartz` run 47739703736 success — QUARTZ_TOKEN 정상
 - `Deploy Quartz site to GitHub Pages` run **47739727933 success** (1m47s, 2026-12-07T03:05:22Z)
 - deck 신규·수정 없음 → 단독 배포본(`dist/`) 재생성 불필요 / 챗봇 재색인 해당 없음(delist) / Quartz repo 변경 없음
+
+## [2026-12-14] ingest | source radar 상위 3건 — AI와 Steam 출시 편수 · Dawn of War IV와 RTS 장르 · Marathon 9개월
+
+- 트리거: 12-14 source radar 추천 1–3번, 사용자 지정("상위 3건 ingest")
+- Source: raw/articles/2026-12-08-carless-ai-usage-steam.md · raw/articles/2026-12-08-alinea-dawn-of-war-4-rts.md · raw/articles/2026-12-10-alinea-marathon-second-wind.md (모두 구조화 발췌, 무료 공개 글 본문 전체 확인, 차트 이미지 미열람)
+- 생성(source 3): **carless-ai-steam-what-next-2026-12** · **alinea-dawn-of-war-4-rts-2026-12** · **alinea-marathon-second-wind-2026-12** (모두 confidence medium, 「약점과 한계」 포함)
+- 업데이트(entity 1): marathon (판매량 행 · 새 절 「9개월 뒤」 · PvE 모드 문장 · sources · updated. relations는 그대로)
+- 업데이트(concept 2): ai-gamedev (새 절 「한 달 만에 만든 게임이 팔린다」 · sources · updated) · launch-metrics (새 절 「같은 장르보다 같은 IP」 · sources · updated)
+- ⚠️ 모순 블록 신규 1건: ai-gamedev — Carless 10월 "바이브 코딩 게임은 차트를 위협하지 않는다" 대 12월 "바이브 코딩 RTS Defilade 위시리스트 55만 · 주간 1위"
+- 원문 안에서 맞지 않는 수치(모순 블록 아님, source 한계 절에 기록): Marathon "42% 성장" 대 120만 → 180만(50%) · Dawn of War IV 16.2% 대 계산값 16.1%
+- 카탈로그: sources/all(241 → 244, updated 12-14) · index.md(소스 244 · Last updated 12-14). 개념 · 엔티티 신규 없음 → concepts/all · entities/all 변경 없음. `_ops/status.md` 통계는 주간 LINT에서 갱신
+- 줄바꿈: 신규 wiki 페이지 3개는 CRLF, raw 3개는 LF. 편집한 기존 파일 5개(marathon · ai-gamedev · launch-metrics · sources/all · index)는 LF 그대로
+- 강조점 확인(INGEST 2–3번)은 따로 묻지 않고 레이더 보고의 요약을 기준으로 진행 — 사용자가 추가 강조점을 주면 반영
+- source radar 잔여: 추천 4번(Steam 선물 설문) · 5번(PocketGamer 모바일 퍼즐) · 6번(Satvat 스튜디오 폐쇄)은 ingest하지 않음. GamesIndustry.biz 인덱스와 Rock Paper Shotgun 기사 1건은 접근 실패(크롬 승인 프롬프트 무응답)
+- **미커밋 상태** — 배포는 주간 LINT로 유예 (INGEST 절차 9번)
+
+## [2026-12-14] lint | 주간 정기 점검 (스케줄 루틴)
+
+- 빌드: **통과** (493 파싱 · 1,034 emit · 48초). frontmatter YAML 오류 0 → 자동 수정 없음
+- 모순 블록 43줄·38개 파일(이번 주 신규 1 — ai-gamedev: Carless 10월 "바이브 코딩 게임은 차트를 위협하지 않는다" 대 12월 Defilade 위시리스트 55만) · 끊긴 wikilink 0 · 고립 0(카탈로그 all 4개는 사이드바에서만 링크) · `]](` 0 · alias 슬래시 0 · frontmatter 역슬래시-달러 0 · confidence 위반 0 · 줄바꿈 churn 0
+- 표시 안 된 수치 차이 1건(미수정 — 보고만): 2026년 11월 Steam 출시가 carless-ai-steam-what-next-2026-12에서는 5,565편(신작 게임), alinea-steam-discoverability-crisis-2026-12에서는 11,127건(게임 · 데모 · DLC 합산). 재는 범위가 다르다는 설명이 새 소스와 ai-gamedev 새 절에 없음
+- 미페이지 개념(파일 수): Minecraft 21 · 리니지 17 · RTS 17 · Horizon 16 · Gears of War 15 · 던파 15 · Resident Evil 13 · 클래식 서버 11 · MapleStory 10 · Overwatch 10 · Warhammer 8 · Destiny 8 / 데이터 벤더 엔티티 없음(Alinea 82 · GameDiscoverCo 45 · Newzoo 35 · Sensor Tower 25 · Circana 16)
+- raw 미처리 **0건** — 탐지 9건은 전부 기처리분(지난주와 동일)
+- 자동 갱신: `_ops/status.md` 5곳(INGEST 105→106 · 소스 241→244 · 총 md 490→493 · 헤더 날짜 · 마지막 갱신) / `wiki/overview.md` 변경 없음(개념 · 엔티티 신규 없음)
+- changelog는 12월 2주차 블록 **초안만 보고** — 사용자 승인 대기, 파일 미반영
+- 커밋 · push 미실행 — 12-14 ingest 3건 + lint 1회분이 미push

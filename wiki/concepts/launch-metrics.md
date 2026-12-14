@@ -1,10 +1,10 @@
 ---
 title: "흥행 예측 지표"
 type: concept
-sources: ["[[firstlook-signals-of-success]]", "[[gdc25-balatro-marketing]]", "[[gdc25-steam-new-rules]]", "[[steam-next-fest-wishlist-benchmarks-2025]]", "[[zukowski-next-fest-strategy]]", "[[ign-generations-in-play-2026]]", "[[zrconsulting-steam-forecaster-2026]]", "[[carless-steam-reviews-purchase-2026-07]]", "[[gamesight-creator-count-prediction-2026-07]]", "[[zukowski-golden-age-week-2026-08]]", "[[alinea-phantom-blade-zero-preorder-2026-08]]", "[[alinea-mortal-shell-2-launch-2026-08]]", "[[zukowski-demos-wishlist-conversion]]", "[[carless-steam-demo-ccu-2026-09]]", "[[alinea-wardogs-launch-2026-09]]", "[[alinea-q4-games-to-watch-2026-09]]", "[[alinea-gears-e-day-launch-2026-10]]", "[[alinea-phantom-blade-zero-ff-resonance-2026-10]]", "[[phantom-blade-zero-launch-4m-2026-11]]", "[[alinea-phantom-blade-zero-223m-2026-11]]", "[[carless-probably-stolen-2026-11]]", "[[gi-gta6-launch-numbers-2026-11]]", "[[alinea-gta6-launch-449m-2026-11]]", "[[gi-gta6-week-one-impact-2026-11]]"]
+sources: ["[[firstlook-signals-of-success]]", "[[gdc25-balatro-marketing]]", "[[gdc25-steam-new-rules]]", "[[steam-next-fest-wishlist-benchmarks-2025]]", "[[zukowski-next-fest-strategy]]", "[[ign-generations-in-play-2026]]", "[[zrconsulting-steam-forecaster-2026]]", "[[carless-steam-reviews-purchase-2026-07]]", "[[gamesight-creator-count-prediction-2026-07]]", "[[zukowski-golden-age-week-2026-08]]", "[[alinea-phantom-blade-zero-preorder-2026-08]]", "[[alinea-mortal-shell-2-launch-2026-08]]", "[[zukowski-demos-wishlist-conversion]]", "[[carless-steam-demo-ccu-2026-09]]", "[[alinea-wardogs-launch-2026-09]]", "[[alinea-q4-games-to-watch-2026-09]]", "[[alinea-gears-e-day-launch-2026-10]]", "[[alinea-phantom-blade-zero-ff-resonance-2026-10]]", "[[phantom-blade-zero-launch-4m-2026-11]]", "[[alinea-phantom-blade-zero-223m-2026-11]]", "[[carless-probably-stolen-2026-11]]", "[[gi-gta6-launch-numbers-2026-11]]", "[[alinea-gta6-launch-449m-2026-11]]", "[[gi-gta6-week-one-impact-2026-11]]", "[[alinea-dawn-of-war-4-rts-2026-12]]"]
 related: ["[[marketing-strategy|마케팅 전략]]", "[[indie-business-strategy|인디 비즈니스 전략]]", "[[game-market-trends|게임 시장 트렌드]]", "[[subscription-economy-gaming|구독 경제와 게이밍]]", "[[audience-discovery-systems|오디언스 발견 시스템]]", "[[steam-revenue-forecasting|Steam 매출 예측 모델]]", "[[creator-economy-trust|크리에이터 경제와 신뢰]]", "[[forecasting-vs-launch-metrics|예측 vs 측정 비교]]", "[[audience-age-segmentation|연령대별 발견 경로]]", "[[wardogs|Wardogs]]", "[[data-vendor-estimates|데이터 벤더 추정치 비교]]"]
 created: 2026-04-20
-updated: 2026-11-30
+updated: 2026-12-14
 confidence: high
 ---
 
@@ -309,6 +309,20 @@ Zukowski 해석: *visibility는 충분히 줬는데 게임이 흥분을 못 만�
 - 같은 메커니즘의 선행 관측 — [[alinea-phantom-blade-zero-preorder-2026-08|만리방화벽 때문에 포럼·디스코드를 못 쓰는 중국 플레이어가 불만을 스팀 리뷰로 낸다]]. 그쪽이 *최적화 불량*이었다면 이쪽은 *난이도*다
 - **실무 함의**: 중국어권 비중이 높을 것으로 예상되는 타이틀은 등급 경계선(70%·80%) 근처에서 **6%p 규모의 하방 여유를 미리 계산**해 둘 것. 지역별 난이도 옵션·튜토리얼 보강이 등급 방어 수단이 된다
 - ⚠️ *어느 쪽이 옳은가*는 이 데이터로 판정되지 않는다. 중국어 리뷰 19.7%는 실제 오디언스의 일부이고, 특정 언어권을 빼면 점수가 오른다는 사실이 그 평가를 무효화하지 않는다
+
+## 같은 장르보다 같은 IP — 겹침으로 수요를 가늠한다 ([[alinea-dawn-of-war-4-rts-2026-12]])
+
+2026년 Steam RTS 신작 187편 가운데 5만 장을 넘긴 것은 7편이다. 그 해에 Dawn of War IV는 일주일에 51.9만 장 · \$25M을 팔아 전작 Dawn of War III의 Steam 누적(\$20.6M)을 넘었다.
+
+| 함께 한 게임 | Dawn of War IV 이용자 중 비율 |
+|---|---|
+| Space Marine 2 (같은 IP · 3인칭 액션) | 약 **65%** |
+| Total War: Warhammer III (같은 IP · 전략) | 절반 |
+| Age of Empires IV (같은 장르 대표작) | 24% |
+
+- **쓰는 법**: 출시 전 수요를 가늠할 때 같은 장르 게임의 판매보다 같은 IP 최근작의 이용자 수가 더 가까운 잣대일 수 있다. 장르가 붐비고 위쪽에 쏠려 있을수록(Age of Empires가 해마다 장르 매출의 42–44%) 그렇다
+- **대가**: IP 팬에 맞춰 조작을 줄이자 장르에 익숙한 언어권이 가장 낮게 평가했다(전체 79% 긍정, 한국어 57%). 위 「단일 언어권이 티어를 끌어내린다」와 같은 현상이다. 다만 한국 판매는 1만 장 미만이라 전체 등급에는 거의 영향이 없었다
+- ⚠️ 겹침은 "한 번이라도 한 적 있는 사람" 기준이다. 12월 한 달로 좁히면 Space Marine 2 겹침은 8%다. 워해머가 아닌 RTS 신작과의 대조가 없어 IP가 원인이라고 단정할 수는 없고, 수치는 출시 일주일 치다
 
 ## 데모 최고 동접 → 본편 동접 배수 ([[carless-steam-demo-ccu-2026-09]])
 

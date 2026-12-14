@@ -1,10 +1,10 @@
 ---
 title: "게임 개발에서의 생성형 AI"
 type: concept
-sources: ["[[gamedev-leadership-dynamics]]", "[[gi-tencent-live-service-strategy-2026-09]]", "[[carless-ai-decompilation-demos-2026-10]]", "[[zukowski-ai-cloners-2026-10]]", "[[carless-ai-signifier-engines-2026-10]]", "[[gi-tinybuild-ai-clones-2026-11]]", "[[unreal-engine-6-blueprints-update-2026-11]]"]
+sources: ["[[gamedev-leadership-dynamics]]", "[[gi-tencent-live-service-strategy-2026-09]]", "[[carless-ai-decompilation-demos-2026-10]]", "[[zukowski-ai-cloners-2026-10]]", "[[carless-ai-signifier-engines-2026-10]]", "[[gi-tinybuild-ai-clones-2026-11]]", "[[unreal-engine-6-blueprints-update-2026-11]]", "[[carless-ai-steam-what-next-2026-12]]"]
 related: ["[[tencent|텐센트]]", "[[studio-culture|스튜디오 문화]]", "[[dev-org-structure|개발 조직 구조]]", "[[data-driven-development|데이터 기반 개발]]", "[[ai-asset-pipeline|AI 게임 에셋 산업화 파이프라인]]", "[[ai-disclosure-player-sentiment|AI 디스클로저 플레이어 정서]]", "[[unreal-engine-5|Unreal Engine 5]]"]
 created: 2026-04-23
-updated: 2026-11-30
+updated: 2026-12-14
 confidence: high
 ---
 
@@ -72,6 +72,14 @@ AI는 만드는 쪽만이 아니라 *베끼는 쪽*의 비용도 낮춘다. 2026
 공급 쪽에서는 바이브 코딩이 **엔진 선택**까지 바꾸는 신호가 보인다([[carless-ai-signifier-engines-2026-10]]). 2026-10 Next Fest 데모에서 엔진 미탐지(Three.js 같은 웹 프레임워크로 추정)가 17.7%, MCP 연동이 있는 Godot이 17.4%로 커졌지만, 이 둘은 피크 CCU 상위 100에서 합쳐 13%뿐이다. Carless의 결론: 바이브 코딩 게임은 차트를 위협하지 않고, **진짜 경쟁자는 AI 코드 도움을 "메스처럼" 쓰는 숙련된 1인·초소형 팀**이다.
 
 출시된 게임도 대상이다([[gi-tinybuild-ai-clones-2026-11]]). 실행 파일을 소스 코드로 되돌리는 도구가 퍼지면서 Graveyard Keeper가 무단으로 Android에 이식됐고, [[gta-6|GTA 6]]는 출시 하루 만에 Xbox 빌드를 Windows용으로 다시 컴파일하려는 프로젝트가 GitHub에 올라와 Take-Two가 저장소 3,007개를 내리게 했다. Rob Fahey는 GTA 6에는 오차 수준의 피해지만 **콘솔 독점 기간이 계약의 일부인 작은 게임**이 위험하다고 보고, 기술 대책 대신 좋은 PC판을 더 일찍 내는 것을 해법으로 든다. 미출시 게임의 클론과 출시작의 무단 이식 모두 처방이 같다 — 알려졌는데 살 수 없는 기간을 줄인다.
+
+## 한 달 만에 만든 게임이 팔린다 — 그리고 플랫폼이 움직인다 ([[carless-ai-steam-what-next-2026-12]])
+
+2026년 11월 Steam 신작은 5,565편으로 한 해 전 2,150편의 약 2.6배다. Carless가 든 사례는 1인 개발자가 Claude · Godot 4 · Blender로 한 달 만에 만든 \$19.99 게임 Shelf-Made Tycoon이다. 출시 14일에 약 2,700장 · 약 \$5만을 벌었고, 같은 2주 뒤 리뷰가 Mostly Positive에서 Mixed로 내려갔다. 무너진 곳은 개발자가 직접 시험해 보지 못한 후반부였다. 만드는 시간이 줄면 시험하는 시간도 함께 준다.
+
+Carless는 Valve의 다음 조치로 AI 코드 공시(10% 미만)보다 **제출 시 작동 · 플레이테스트 기준 강화(60%)**를 높게 본다. 확률은 저자의 감이고 근거 데이터는 없다. 물량 때문에 Valve가 이미 움직인 일은 [[steam-next-fest|Steam Next Fest]] 「2027년 2월 회차 취소」 절 참조.
+
+> ⚠️ 모순: 같은 저자가 2026-10에는 바이브 코딩 게임이 차트를 위협하지 않는다고 적었다([[carless-ai-signifier-engines-2026-10]] — 피크 CCU 상위 100에서 합쳐 13%). 2026-12 글에서는 바이브 코딩 RTS Defilade가 위시리스트 55만 이상으로 주간 신규 위시리스트 1위다. 두 달 사이에 상황이 바뀐 것인지, 데모 동접과 위시리스트라는 잣대 차이인지는 아직 가를 수 없다. Defilade는 미출시이고 55만의 출처도 글에 없다.
 
 ## 엔진 회사가 이전 비용을 AI에 맡긴다 ([[unreal-engine-6-blueprints-update-2026-11]])
 
