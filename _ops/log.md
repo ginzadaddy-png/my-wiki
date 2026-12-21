@@ -2831,3 +2831,9 @@ title: "활동 로그"
 - push: **6a3deb2** (AI DEV RADAR 첫 실행 ingest 3건 · AI 개발 도구 지형 · 홈 질문 입구 · Next Fest 결론 블록 시범 · 검토 지적 2건 수정 · CLAUDE.md 작업 5·6). 직전 미push 1df03ef(12-21 배포 기록)도 함께 올라감. 로컬 빌드 검사 통과(504 파싱 · 1,056 emit)
 - `Deploy Quartz site to GitHub Pages` run **50736965278 success** (2026-12-21T05:40:03Z → 05:41:54Z)
 - 사이트 확인: 홈 callout 4개 · ai-dev-tool-landscape 「지금 흐름」 · steam-next-fest 「지금 결론」 노출
+
+## [2026-12-21] update | 홈 질문 영역 축소 — callout 4개 → 질문당 한 줄 목록
+
+- 사용자 피드백 "상단 질문이 차지하는 영역이 너무 넓다": 한 줄 답 + 링크 묶음이 든 callout 4개가 첫 화면을 거의 다 차지 → 굵은 질문 → 링크 3개의 4줄 목록으로 교체, 안내 문장·업데이트 소식 줄 제거
+- CLAUDE.md INGEST 7번의 질문 입구 규칙을 한 줄 목록 기준으로 수정
+- 로컬 빌드 통과(504 파싱 · 끊긴 링크 0)
