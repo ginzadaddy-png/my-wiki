@@ -211,7 +211,7 @@ Star Wars: Galactic Racer(\$59.99)는 위시리스트 약 80만에 사전 판매
 
 ### 시상식 주의 할인 — 수상작은 정가, 후보작은 할인 ([[alinea-goty-win-sales-lift-2026-12]])
 
-The Game Awards 2024 · 2025 올해의 게임 후보작을 시상식 전 2주 판매 속도와 비교한 Alinea 추정이다.
+[[the-game-awards|The Game Awards]] 2024 · 2025 올해의 게임 후보작을 시상식 전 2주 판매 속도와 비교한 Alinea 추정이다.
 
 | 처지 | 게임 | 시상식 주 | 가격 |
 |---|---|---|---|

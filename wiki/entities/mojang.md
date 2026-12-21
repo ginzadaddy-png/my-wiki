@@ -2,9 +2,9 @@
 title: "Mojang"
 type: entity
 sources: ["[[naavik-xbox-strategy-reset-2026-07]]", "[[naavik-creator-led-growth]]", "[[ukyou-sweden-steam-2025]]", "[[alinea-ps-july-2026-cod-catalog]]"]
-related: ["[[microsoft|마이크로소프트]]", "[[subscription-economy-gaming|구독 경제]]", "[[creator-economy-trust|크리에이터 경제와 신뢰]]", "[[evergreen-ip|에버그린 IP]]", "[[catalog-economics|카탈로그 이코노믹스]]", "[[game-market-trends|시장 구조 변화]]", "[[webshop-direct-monetization|웹샵·D2C 직접 수익화]]", "[[hit-driven-strategy|홈런 전략]]"]
+related: ["[[microsoft|마이크로소프트]]", "[[subscription-economy-gaming|구독 경제]]", "[[creator-economy-trust|크리에이터 경제와 신뢰]]", "[[evergreen-ip|에버그린 IP]]", "[[catalog-economics|카탈로그 이코노믹스]]", "[[game-market-trends|시장 구조 변화]]", "[[webshop-direct-monetization|웹샵·D2C 직접 수익화]]", "[[hit-driven-strategy|홈런 전략]]", "[[minecraft|Minecraft]]"]
 created: 2026-09-08
-updated: 2026-09-08
+updated: 2026-12-21
 confidence: medium
 ---
 
@@ -31,6 +31,8 @@ confidence: medium
 
 ## Minecraft — IP로서의 위치
 
+게임 단위 수치와 인용 위치는 [[minecraft|Minecraft]] 페이지에 모았다. 아래는 요약이다.
+
 | 관측 | 값·내용 | 출처 |
 |---|---|---|
 | 카탈로그 롱테일 | 2026-07 PS 톱 안에 **50.1만 장** | [[alinea-ps-july-2026-cod-catalog]] |
@@ -41,4 +43,4 @@ confidence: medium
 
 [[epic-games|에픽]]의 UEFN 전략이 겨냥한 영역도 *[[roblox|Roblox]]·Minecraft 영역*으로 서술된다 — 즉 Minecraft는 위키에서 **UGC 플랫폼 경쟁의 기준선**으로도 쓰인다.
 
-> ⚠️ **커버리지 경계**: Minecraft 전용 페이지는 만들지 않았다. 위키의 Minecraft 언급은 전부 *다른 주제의 준거점*으로 등장하고 1차 자료(Mojang·MS 발표, 판매 통계 원본)를 ingest한 적이 없다. 이 페이지도 그 언급들을 모은 것이며, 스튜디오 규모·조직·개발 방법론은 자료 없음. confidence: medium.
+> ⚠️ **커버리지 경계**: 위키의 Minecraft 언급은 전부 *다른 주제의 준거점*으로 등장하고 1차 자료(Mojang·MS 발표, 판매 통계 원본)를 ingest한 적이 없다. 게임 쪽 수치는 [[minecraft|Minecraft]] 페이지(2026-12-21 신설)에 모았다. 스튜디오 규모·조직·개발 방법론은 자료 없음. confidence: medium.

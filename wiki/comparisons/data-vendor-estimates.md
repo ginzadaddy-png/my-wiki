@@ -1,10 +1,10 @@
 ---
 title: "데이터 벤더 추정치 비교"
 type: comparison
-sources: ["[[gi-gta6-launch-numbers-2026-11]]", "[[gi-gta6-week-one-impact-2026-11]]", "[[alinea-gta6-launch-449m-2026-11]]", "[[alinea-gta6-week-one-2026-11]]", "[[carless-november-2026-top-new-games]]", "[[gi-sensortower-gta6-preorders-2026-11]]", "[[circana-us-physical-lowest-2026-07]]", "[[alinea-phantom-blade-zero-223m-2026-11]]", "[[carless-september-2026-top-new-games]]", "[[carless-steam-fans-ai-sentiment-2026-07]]", "[[alinea-steam-discoverability-crisis-2026-12]]", "[[alinea-goty-win-sales-lift-2026-12]]"]
+sources: ["[[gi-gta6-launch-numbers-2026-11]]", "[[gi-gta6-week-one-impact-2026-11]]", "[[alinea-gta6-launch-449m-2026-11]]", "[[alinea-gta6-week-one-2026-11]]", "[[carless-november-2026-top-new-games]]", "[[gi-sensortower-gta6-preorders-2026-11]]", "[[circana-us-physical-lowest-2026-07]]", "[[alinea-phantom-blade-zero-223m-2026-11]]", "[[carless-september-2026-top-new-games]]", "[[carless-steam-fans-ai-sentiment-2026-07]]", "[[alinea-steam-discoverability-crisis-2026-12]]", "[[alinea-goty-win-sales-lift-2026-12]]", "[[carless-ai-steam-what-next-2026-12]]", "[[alinea-year-in-review-2026-12]]", "[[carless-2026-top-new-games-2026-12]]", "[[valve-next-fest-feb-2027-cancel-2026-12]]"]
 related: ["[[gta-6|GTA 6]]", "[[launch-metrics|런치 메트릭]]", "[[steam-revenue-forecasting|스팀 매출 예측]]", "[[forecasting-vs-launch-metrics|예측 vs 측정]]", "[[game-market-trends|시장 구조 변화]]", "[[console-retail-strategy|콘솔 리테일·유통 전략]]", "[[mid-price-sweet-spot|중가 프리미엄 스위트스폿]]", "[[phantom-blade-zero|Phantom Blade Zero]]", "[[wardogs|Wardogs]]"]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-21
 confidence: medium
 ---
 
@@ -86,6 +86,41 @@ confidence: medium
 
 다섯 건 가운데 추정 모델의 오차로 볼 만한 것은 Phantom Blade Zero 하나이고, 나머지는 기간 · 대상 · 기준선이 달랐다.
 
+## 출시 편수 — 무엇을 한 편으로 세나
+
+판매 추정만 갈리는 것이 아니다. "몇 편 나왔나"라는 가장 단순해 보이는 수치도 벤더마다 다르다. 2026년 12월 둘째 · 셋째 주에만 두 번 부딪혔다.
+
+### 월간 — 세는 대상이 다르다
+
+| 누가 | 2026년 11월 Steam | 무엇을 센 값인가 | 출처 |
+|---|---|---|---|
+| GameDiscoverCo | **5,565편** (한 해 전 2,150편) | 신작 게임. 집계 출처와 본편만인지는 글에 없음 | [[carless-ai-steam-what-next-2026-12]] |
+| Alinea | **11,127건** (10월 11,950건) | 게임 · 데모 · DLC 합산 | [[alinea-steam-discoverability-crisis-2026-12]] |
+
+같은 달인데 두 배 차이다. 오차가 아니라 데모와 DLC를 넣었느냐의 차이다. Alinea 쪽 수치로 비율을 낼 때는 분모가 커진다. 실제로 "11월 출시의 약 2%만 AI를 공시했다"는 값은 이 합산 수를 분모로 한 것이라, 데모만 센 Next Fest 공시율 34.4%와 견줄 수 없다 (위 「그 밖의 사례」). [[valve|Valve]]가 2027년 2월 Next Fest를 취소하며 든 "심사 적체"도 게임 · 데모 · DLC를 함께 말한 것이라, 이 물량을 말할 때는 합산 수가 맞는 잣대다 ([[valve-next-fest-feb-2027-cancel-2026-12]]).
+
+### 연간 — Steam은 맞고 PlayStation은 두 배 갈린다
+
+같은 날(12-18) 나온 두 연간 결산을 겹치면 플랫폼마다 사정이 다르다.
+
+| 연도 | Steam — Alinea | Steam — GameDiscoverCo(SteamDB) | PlayStation — Alinea | PS4 · PS5 — GameDiscoverCo |
+|---|---|---|---|---|
+| 2020 | 9,734 | 9,476 | 960 | 801 |
+| 2022 | 12,579 | 12,340 | 1,532 | 1,635 |
+| 2023 | 14,126 | 14,533 | 1,776 | 1,335 |
+| 2024 | 18,596 | 18,591 | 2,260 | 1,292 |
+| 2025 | 21,247 | 21,192 | **2,741** | **1,347** |
+| 2026 (12월 중순까지) | 34,017 | 34,296 | 2,267 | 1,830 |
+
+출처: [[alinea-year-in-review-2026-12]] · [[carless-2026-top-new-games-2026-12]]
+
+- **Steam은 두 값이 3% 안에서 맞는다.** 2024 · 2025년은 0.3% 차이다. Steam은 스토어 페이지가 공개돼 있어 SteamDB 같은 공용 목록을 둘 다 쓸 수 있기 때문으로 보인다 (위키의 추정)
+- **PlayStation은 2022년까지 비슷하다가 2023년부터 벌어진다.** 2025년에는 Alinea가 두 배이고, 2026년에는 방향까지 반대다 — Alinea는 처음 줄었다고, GameDiscoverCo는 36% 늘었다고 한다. 둘 다 무엇을 한 편으로 세는지 밝히지 않았다. 한쪽이 같은 게임의 PS4판 · PS5판이나 지역판을 따로 셌을 가능성이 있지만 확인할 수 없다 (위키의 추정)
+- 그래서 **"콘솔은 걸러내고 Steam은 쌓인다"는 대비는 PlayStation 쪽 근거가 약하다.** Steam 증가는 두 소스가 함께 받치지만 PlayStation 감소는 Alinea 한 곳의 수치다 ([[game-market-trends|시장 구조 변화]]의 ⚠️ 모순 블록)
+- 같은 업체 안에서도 기준일에 따라 값이 흔들린다. Alinea는 같은 주 글에서 Steam 2026년 출시를 34,017편(장표)과 35,417편(전망 글)으로 적었다
+
+> 💡 출시 편수를 인용할 때는 **① 게임만인가, 데모 · DLC를 합쳤나 ② 콘솔이면 세대 · 지역판을 한 편으로 묶었나 ③ 언제까지의 누계인가**를 함께 적는다. Steam 수치는 업체를 바꿔도 크게 흔들리지 않지만, 콘솔 수치는 한 업체 값만으로 방향을 말하지 않는다.
+
 ## 숫자를 읽을 때 먼저 가를 것
 
 1. **장수인가 금액인가.** 금액을 장수로 나눠 장당 가격을 내려면 둘의 구간이 같아야 한다. GTA 6 공식 수치는 구간이 달라 장당 \$117이라는 불가능한 값이 나왔다
@@ -106,6 +141,7 @@ confidence: medium
 - **"비율과 순서는 맞는다"는 표본이 작다.** 플랫폼 비중과 라이브 게임 두 종의 낙폭에서 본 것이 전부다. 업체들이 같은 원자료에 기대고 있어서 비슷하게 나온 것일 수도 있는데, 위키는 그 여부를 모른다
 - **Sensor Tower의 해명은 당사자의 말이다.** 처음 보도 제목과 맞지 않고, 디지털 사전 주문 최종 2,600만이라는 수치도 자기 추정이다. "범위 차이였다"를 확정된 사실로 쓰면 안 된다
 - **위키의 인용이 업체마다 고르지 않다.** Alinea와 GameDiscoverCo는 원문을 직접 읽었지만 Sensor Tower · Ampere · NielsenIQ · AppMagic은 GamesIndustry.biz 기사를 거친 재인용이다. 재인용 쪽은 기사가 범위를 잘못 옮겼을 가능성이 하나 더 있다
+- **출시 편수 비교는 두 업체 한 쌍이다.** Steam 일치도 두 업체가 같은 공용 목록을 써서 맞은 것일 수 있고, PlayStation 차이의 원인은 짐작일 뿐이다. 업체의 집계 기준 문서를 읽지 않았다
 - **차트를 읽지 못한 글이 많다.** Alinea와 GameDiscoverCo 글의 수치는 본문 문장에서 옮긴 것이다. 범위와 기준 기간이 차트 주석에만 있었다면 이 페이지의 "위키 미확인" 일부는 실제로는 공개된 정보일 수 있다
 
 ## 관련 페이지

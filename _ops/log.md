@@ -2707,3 +2707,54 @@ title: "활동 로그"
 - my-wiki `Update Quartz` run 49249668409 success — QUARTZ_TOKEN 정상
 - `Deploy Quartz site to GitHub Pages` run **49249702140 success** (1m44s, 2026-12-14T09:02:25Z)
 - deck 신규·수정 없음 → 단독 배포본(`dist/`) 재생성 불필요 / 챗봇 재색인 해당 없음(delist) / Quartz repo 변경 없음
+
+## [2026-12-21] ingest | source radar 추천 1–5번 — 2026 연간 결산 2건 · TGA 2026 위시리스트 · Steam Replay 2026 · 1047 Games 회고
+
+- 트리거: 12-21 source radar 추천 1–5번, 사용자 지정("1-5 ingest")
+- Source: raw/articles/2026-12-18-carless-2026-top-new-games.md · raw/articles/2026-12-18-alinea-year-in-review-2026.md · raw/articles/2026-12-15-carless-tga-2026-wishlists.md · raw/articles/2026-12-15-kotaku-steam-replay-2026.md · raw/articles/2026-12-15-1047-games-what-happened.md (모두 구조화 발췌, 본문 전체 확인, 차트 · 표 이미지 미열람)
+- 생성(source 5): **carless-2026-top-new-games-2026-12** · **alinea-year-in-review-2026-12** · **carless-tga-2026-wishlists-2026-12** · **steam-replay-2026-new-game-playtime-2026-12** · **1047-games-postmortem-2026-12** (모두 confidence medium, 「약점과 한계」 포함)
+- 업데이트(entity 1): gta-6 (출시 실측 표에 12-18 누계 행 · sources · updated. relations는 그대로)
+- 업데이트(concept 3): festival-showcase-strategy (5절 아래 「TGA 2026 실측」 소절 · sources · updated) · game-market-trends (새 절 「2026 결산」 · sources · updated) · live-service-design (새 절 「실패를 숫자로 적은 사례 — 1047 Games」 · sources · updated)
+- ⚠️ 모순 블록 신규 3건(같은 내용): PlayStation 2026 출시 편수 — Alinea "PS5 2,741 → 2,267편 첫 감소" 대 GameDiscoverCo "PS5 · PS4 +36% · 1,830편". carless-2026-top-new-games-2026-12 · alinea-year-in-review-2026-12 · game-market-trends에 표시
+- 원문 안에서 맞지 않는 수치(모순 블록 아님, source 한계 절에 기록): Kotaku 제목 "3년 연속 하락" 대 수열 17 → 9 → 15 → 14 → 10%(연속 2년) · Steam Replay 합 98% · Alinea "2016년 5편 중 4편이 1만 장 미만" 대 462 ÷ 4,361(약 89% 미만) · 같은 주 Alinea 글 사이 Steam 출시 편수 3.4만 대 35,417편 · 1047 감원 인원(200 − 30 대 약 90)
+- Steam Replay: source_url은 실제로 읽은 Kotaku 기사. Valve 공지(store.steampowered.com/news/app/593110/view/685272339021037992)는 통계가 텍스트로 반환되지 않아 미확인, Polygon 재인용(GameDiscoverCo 12-18)과 수치 일치만 확인. 발굴 경로는 파사본 위클리 12-16
+- 1047 Games: 발굴 경로는 Game Developer 기사(수치 없음), source_url은 당사자 원문(splitgate.com). 연도 없는 날짜는 문맥 추정
+- 카탈로그: sources/all(244 → 249, updated 12-21) · index.md(소스 249 · Last updated 12-21). 개념 · 엔티티 신규 없음 → concepts/all · entities/all 변경 없음. `_ops/status.md` 통계는 주간 LINT에서 갱신
+- 줄바꿈: 신규 wiki 5개 · raw 5개는 LF. 편집한 기존 파일 6개는 파일별 기존 줄바꿈 그대로(game-market-trends · live-service-design 추가분은 CRLF)
+- 강조점 확인(INGEST 2–3번)은 따로 묻지 않고 레이더 보고의 요약을 기준으로 진행 — 사용자가 추가 강조점을 주면 반영
+- source radar 잔여: 추천 6번(닌텐도 eShop 가이드라인) · 선택 2건(Naavik Moon Active · IFRS 18)은 ingest하지 않음. GamesIndustry.biz 인덱스는 접근 실패(WebFetch · WebSearch 거부, 크롬 승인 프롬프트 무응답)
+- **미커밋 상태** — 배포는 주간 LINT로 유예 (INGEST 절차 9번)
+
+## [2026-12-21] update | 12-21 ingest 3건 차트 이미지 판독 보강 — 연간 결산 2건 · TGA 2026
+
+- 트리거: 사용자 지적("이미지 못 읽어?" → "이미지 읽는 도구라도 찾아봐"). 오전 ingest에서 "차트는 이미지라 미열람"으로 남긴 3건을 보강
+- 방법: WebFetch로 기사 본문의 차트 이미지 URL(substackcdn)을 직접 받아 세션 tool-results 폴더에 저장 → Read 도구로 판독. 26장 중 순위 · 수치가 있는 23장 판독(GameDiscoverCo 연간 9 · TGA 6 · Alinea 8). 이미지는 vault에 두지 않음. **다음부터 Substack 글은 본문과 함께 차트 이미지도 같은 방식으로 읽을 것**
+- raw 3건에 「차트 이미지에서 읽은 내용」 절 추가(기존 발췌는 그대로, 접근 메모에 1차 표시): 2026-12-18-carless-2026-top-new-games · 2026-12-15-carless-tga-2026-wishlists · 2026-12-18-alinea-year-in-review-2026
+- source 3건 전면 재작성: carless-2026-top-new-games-2026-12(Steam 판매량 · 매출 상위 20 · 콘솔 4종 상위 10 · 2020–2026 플랫폼별 출시 편수) · carless-tga-2026-wishlists-2026-12(쇼케이스별 중앙값 · TGA 3개년 · 위시리스트 상위 10 정확값 · YouTube · 매체 · 종합 순위) · alinea-year-in-review-2026-12(신작 상위 15 · 출시 편수와 판매 구간 2016–2026 · MAU · 일본 · 사전 주문 · 위시리스트 잔고)
+- **오전 서술 정정 1건**: carless-2026-top-new-games-2026-12와 game-market-trends에 "판매량 표와 매출 표의 게임이 거의 겹치지 않는다"고 썼으나 표를 읽어 보니 상위 20개 중 12개가 겹침 → "겹치되 순서가 뒤집힌다(판매량 1 · 2위가 매출 9 · 17위)"로 고침
+- 새로 확인된 것: TGA 중앙값은 2024년 87,659 대 2026년 88,085로 차이 0.5% · 평균은 2025년이 더 높음 / PlayStation 1만 장 이상 비율 47.5%(2016) → 12.8%(2025) / PlayStation 출시 편수 모순은 2025년 값부터 Alinea가 GDCo의 두 배(2,741 대 1,347) / Alinea 장표 \$667M 대 본문 \$662M / SteamDB 차트상 2026년 증가분은 리뷰 0–9개 구간에 몰림(눈대중)
+- 업데이트(concept 2): festival-showcase-strategy(TGA 소절에 쇼케이스별 중앙값 · 3개년 비교 · 종합 순위 문장, 표 수치 정밀화) · game-market-trends(2026 결산 절 수치 · 모순 블록 보강). sources/all 3행 설명 갱신
+- **미커밋 상태** — 배포는 주간 LINT로 유예
+
+## [2026-12-21] lint | 주간 정기 점검 (스케줄 루틴)
+
+- 빌드: **통과** (498 파싱 · 1,044 emit · 49초). frontmatter YAML 오류 0 → 자동 수정 없음
+- 모순 블록 44줄·40개 파일(이번 주 신규 3줄 — PlayStation 2026 출시 편수: Alinea "2,741 → 2,267편 첫 감소" 대 GameDiscoverCo "+36% · 1,830편", 소스 2건 + game-market-trends에 같은 내용) · 끊긴 wikilink 0 · 고립 0(본문 링크 없이 카탈로그에서만 걸린 페이지 4: ps4 · xbox-one · reports 2건) · `]](` 0 · alias 슬래시 0 · frontmatter 역슬래시-달러 0 · confidence 위반 0 · 줄바꿈 churn 0
+- 표시 안 된 수치 차이 1건(지난주 보고분, 미수정 그대로): 2026년 11월 Steam 출시 5,565편(신작 게임) 대 11,127건(게임 · 데모 · DLC 합산) — ai-gamedev 「한 달 만에 만든 게임이 팔린다」 절에 범위 설명 없음
+- 미페이지 개념(파일 수): Minecraft 22 · Horizon 19 · RTS 18 · 리니지 17 · Gears of War 17 · Resident Evil 16 · 던파 15 · The Game Awards 11 · Battlefield 11 · Overwatch 10 · MapleStory 10 · Forza Horizon 9 / 데이터 벤더 엔티티 없음(Alinea 84 · GameDiscoverCo 48 · Newzoo 35 · Sensor Tower 25 · Circana 16 · SteamDB 12)
+- raw 미처리 **0건** — 탐지 9건은 전부 기처리분(지난주와 동일)
+- 자동 갱신: `_ops/status.md` 5곳(INGEST 106→108 · 소스 244→249 · 총 md 493→498 · 헤더 날짜 · 마지막 갱신) / `wiki/overview.md` 변경 없음(개념 · 엔티티 신규 없음)
+- changelog는 12월 3주차 블록 **초안만 보고** — 사용자 승인 대기, 파일 미반영
+- 커밋 · push 미실행 — 12-21 ingest 5건 + 차트 판독 보강 1건 + lint 1회분이 미push
+
+## [2026-12-21] 신규 페이지 | 12-21 lint 조사 주제 1–3번 — Minecraft · The Game Awards · 출시 편수 집계 기준
+
+- 트리거: 12-21 주간 lint 조사 주제 제안 중 사용자 지정(1–3번). 새 소스 없이 기존 위키 근거를 모은 종합
+- 생성(entity 2): **minecraft** (게임. relations developedBy [mojang] · platform [pc] — 콘솔 수치는 세대 미상이라 넣지 않음. confidence medium, sources 9) · **the-game-awards** (미디어·플랫폼 분류. relations 해당 어휘 없음. confidence medium, sources 7)
+- 업데이트(comparison 1): data-vendor-estimates — 새 절 「출시 편수 — 무엇을 한 편으로 세나」(월간 5,565편 대 11,127건 · 연간 Steam 3% 안 일치 대 PlayStation 두 배 · 인용 시 적을 세 가지) · 약점 1줄 · sources 4 · updated
+- 역링크: mojang(커버리지 경계 문구를 새 페이지 안내로 바꿈 · related · updated) · evergreen-ip · festival-showcase-strategy · game-pricing-strategy(CRLF 유지) · ai-gamedev
+- 해소: 12-14 · 12-21 lint에서 보고한 "11월 Steam 5,565편 대 11,127건 범위 설명 없음" — ai-gamedev 해당 문장에 범위 설명과 링크 추가
+- 카탈로그: entities/all(2행, updated 11-30 → 12-21) · comparisons/all(설명 · updated 12-07 → 12-21) · index.md(게임 54 → 55 · data-vendor-estimates pill 설명) · overview 커버리지(게임 55 · 미디어·플랫폼 14) · `_ops/status.md`(엔티티 124 → 126 · 총 md 500)
+- changelog 12월 3주차 블록 반영(lint 초안 + 새 엔티티 2 · 출시 편수 읽을거리 1)
+- 줄바꿈: 전부 바이트 단위 치환, 파일별 기존 방식 유지. churn 0
+- **미커밋 상태**

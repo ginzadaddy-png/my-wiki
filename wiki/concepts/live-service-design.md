@@ -1,10 +1,10 @@
 ---
 title: "라이브 서비스 설계"
 type: concept
-sources: ["[[missing-middle-paradigm-shift-2026]]", "[[ukyou-mobile-liveservice-survival]]", "[[ukyou-mobile-liveservice-walls]]", "[[ign-generations-in-play-2026]]", "[[roblox-retention-algorithm-tradeoff-2026-08]]", "[[gi-sony-live-service-opportunity-cost-2026-08]]", "[[gi-tencent-live-service-strategy-2026-09]]", "[[gi-sega-super-game-cancelled-2026-09]]", "[[gi-newzoo-ggmr-2026-release-2026-09]]", "[[eu-digital-fairness-act-2026-11]]"]
+sources: ["[[missing-middle-paradigm-shift-2026]]", "[[ukyou-mobile-liveservice-survival]]", "[[ukyou-mobile-liveservice-walls]]", "[[ign-generations-in-play-2026]]", "[[roblox-retention-algorithm-tradeoff-2026-08]]", "[[gi-sony-live-service-opportunity-cost-2026-08]]", "[[gi-tencent-live-service-strategy-2026-09]]", "[[gi-sega-super-game-cancelled-2026-09]]", "[[gi-newzoo-ggmr-2026-release-2026-09]]", "[[eu-digital-fairness-act-2026-11]]", "[[1047-games-postmortem-2026-12]]"]
 related: ["[[helldivers-2|헬다이버스 2]]", "[[arc-raiders|아크 레이더스]]", "[[arrowhead-game-studios|애로우헤드]]", "[[embark-studios|엠바크 스튜디오]]", "[[community-management|커뮤니티 운영]]", "[[player-trust-design|플레이어 신뢰 설계]]", "[[subscription-economy-gaming|구독 경제와 게이밍]]", "[[game-utility-systems|게임 유틸리티 시스템]]", "[[mobile-gamedev|모바일 게임 개발]]", "[[player-retention|플레이어 리텐션]]", "[[engagement-loop|인게이지먼트 루프]]", "[[free-to-play|F2P·부분유료 모델]]", "[[monetization-regulation|게임 수익화 규제]]"]
 created: 2026-04-23
-updated: 2026-11-17
+updated: 2026-12-21
 confidence: high
 ---
 
@@ -157,3 +157,20 @@ Newzoo GGMR 2026 전체판은 **이미 자리 잡은 라이브서비스·에버�
 > 💡 **"한번 띄우면 굴러간다"가 집계에서 부정된다.** 라이브서비스 설계의 암묵 전제는 *초기 획득 비용을 치르고 나면 장기 수익이 따라온다*는 것인데, 시장이 6% 크는 해에 기성 타이틀 다수가 제자리였다. 성장은 신작·신흥 시장·소수 플랫폼으로 갔다. 위 [밀고 가는 쪽과 접는 쪽](#밀고-가는-쪽과-접는-쪽--2026-09-세-회사-gi-tencent-live-service-strategy-2026-09--gi-sega-super-game-cancelled-2026-09)에서 세가가 Super Game을 접은 판단(*"지금은 리스크 과다"*)이 개별 회사의 보수적 선택이 아니라 **업계 집계와 같은 방향**이었다는 뒷받침이 된다.
 
 > ⚠️ 보도에 정량이 없다 — 몇 %인지, 몇 종이 해당하는지, 무엇을 "기성 라이브서비스"로 분류했는지 확인되지 않는다. 성장한 세 Blizzard 타이틀도 그해 확장·시즌 캘린더 효과일 수 있어 구조적 성장과 구분되지 않는다.
+
+## 실패를 숫자로 적은 사례 — 1047 Games ([[1047-games-postmortem-2026-12]])
+
+무료 아레나 슈터 Splitgate를 만든 1047 Games의 창업자가 2026년 12월에 직접 쓴 회고다. 운영비와 인원을 숫자로 공개한 드문 자료다.
+
+| 시점 | 상황 | 어긋난 것 |
+|---|---|---|
+| 2019 | 1일차 리텐션 28% → 40%로 개선 | 동접은 약 400에서 움직이지 않음 — 들어오는 사람이 없었다 |
+| 2021 | 콘솔 출시 한 달 1,000만 다운로드 | 팀 15명 · 백엔드 재구축에 9개월 — 받을 준비가 없었다 |
+| 2025 | 속편 출시 · 인원 약 200명 · 서버비 월 \$28만 | 사람이 오지 않았고 한 달 뒤 베타로 되돌림 |
+| 2026 | 개발 종료 · 약 25명 | 이후 게임은 "한 번 구매 · P2P · 라이브 서비스 없음" |
+
+- 전작 서버는 **매출 0에 월 약 \$7만**이 나갔다. 라이브 게임은 접을 때도 비용이 든다
+- 창업자가 꼽은 잘못: 속편에서 진영 · 클래스 · 어빌리티를 한꺼번에 바꿈, 베타 첫날 48시간 접속 장애 뒤에도 쇼케이스 자리를 지키려고 출시 강행, 담당자 없이 스프레드시트로 짠 \$80 번들, 절차 없이 15명에서 200명으로 키운 조직
+- 위 「세지 않은 비용」 절이 대형 퍼블리셔의 기회비용을 다뤘다면, 이 사례는 **작은 스튜디오에서 서버비와 약속한 업데이트가 고정비로 남는 모습**을 보여 준다
+
+> 💡 **핵심 인사이트:** 세 번 모두 수요와 준비가 어긋났다 — 준비됐을 때는 사람이 없었고, 사람이 왔을 때는 준비가 없었고, 크게 준비했을 때는 다시 사람이 없었다. 라이브 서비스는 이 둘을 **같은 시점에** 맞춰야 하는 사업이고, 어긋나면 고정비가 그대로 남는다. 당사자 글이라 매출과 투자액은 빠져 있다는 점은 감안할 것.

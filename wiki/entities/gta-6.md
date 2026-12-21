@@ -1,14 +1,14 @@
 ---
 title: "GTA 6"
 type: entity
-sources: ["[[gi-newzoo-console-gta6-2026-08]]", "[[newzoo-ggmr-2026-preview]]", "[[gi-newzoo-ggmr-2026-release-2026-09]]", "[[newzoo-pc-console-2026]]", "[[naavik-ai-memory-console-economics-2026-07]]", "[[remedy-control-resonant-pricing-2026-08]]", "[[ps-physical-digital-share-2026]]", "[[game-marketing-strategy-2026]]", "[[gi-sensortower-gta6-preorders-2026-11]]", "[[alinea-gta6-engagement-whirlpool-2026-11]]", "[[alinea-gta6-launch-449m-2026-11]]", "[[gi-gta6-launch-numbers-2026-11]]", "[[alinea-gta6-week-one-2026-11]]", "[[gi-gta6-week-one-impact-2026-11]]", "[[gi-sp-console-price-2028-2026-11]]", "[[carless-november-2026-top-new-games]]"]
+sources: ["[[gi-newzoo-console-gta6-2026-08]]", "[[newzoo-ggmr-2026-preview]]", "[[gi-newzoo-ggmr-2026-release-2026-09]]", "[[newzoo-pc-console-2026]]", "[[naavik-ai-memory-console-economics-2026-07]]", "[[remedy-control-resonant-pricing-2026-08]]", "[[ps-physical-digital-share-2026]]", "[[game-marketing-strategy-2026]]", "[[gi-sensortower-gta6-preorders-2026-11]]", "[[alinea-gta6-engagement-whirlpool-2026-11]]", "[[alinea-gta6-launch-449m-2026-11]]", "[[gi-gta6-launch-numbers-2026-11]]", "[[alinea-gta6-week-one-2026-11]]", "[[gi-gta6-week-one-impact-2026-11]]", "[[gi-sp-console-price-2028-2026-11]]", "[[carless-november-2026-top-new-games]]", "[[alinea-year-in-review-2026-12]]", "[[carless-2026-top-new-games-2026-12]]"]
 related: ["[[game-market-trends|시장 구조 변화]]", "[[game-pricing-strategy|게임 가격 전략]]", "[[console-retail-strategy|콘솔 리테일·유통 전략]]", "[[catalog-economics|카탈로그 이코노믹스]]", "[[marketing-strategy|마케팅·출시 전략]]", "[[rockstar-games|록스타 게임즈]]", "[[take-two-interactive|테이크투 인터랙티브]]", "[[gta5|GTA5]]", "[[nintendo-switch-2|Nintendo Switch 2]]", "[[data-vendor-estimates|데이터 벤더 추정치 비교]]"]
 relations:
   developedBy: [rockstar-games]
   publishedBy: [take-two-interactive]
   platform: [ps5, xbox-series]
 created: 2026-09-14
-updated: 2026-12-07
+updated: 2026-12-21
 confidence: medium
 ---
 
@@ -38,6 +38,7 @@ confidence: medium
 | 일요일(11-22) DAU | 약 4,080만 | Alinea 추정 | 〃 |
 | 1주 실제 판매 | **5,300만 장 · \$4.7B** — PS5 75.7% · Xbox 24.3% | Alinea 추정 | [[alinea-gta6-week-one-2026-11]] |
 | 11월 판매 (11-19 – 11-30) | **5,850만 장 · 약 \$5B** — PlayStation 77% · Xbox 23%. 자사 예상보다 50% 이상 많다고 밝힘 | GameDiscoverCo 추정 | [[carless-november-2026-top-new-games]] |
+| 12-18 누계 | **6,180만 장 · \$5.4B 이상** — PS5 76.5%(장수 · 매출 구분 없음). 21일 만에 6,000만 장(GTA 5는 869일) · PlayStation 최고 MAU 4,370만 · 100시간 이상 120만 명 | Alinea 추정 | [[alinea-year-in-review-2026-12]] |
 | 하드웨어 | 미국 PS5 2.4배 이상 · Xbox Series 2.3배 이상(Circana, 비교 기준 불분명) · 영국 출시 주 PS5 +46% · Xbox Series +75% | 인용 수치 | 〃 |
 | 출시 주말 누적 | 4,700만 장 (Sensor Tower) · 4,020만 장 (Ampere) | 각 업체 추정 | [[gi-gta6-week-one-impact-2026-11]] |
 | PlayStation 플레이어 | 고유 3,900만 명 이상 · 1인당 17.4시간 · 새 PS5의 70%에서 처음 실행한 게임 | Sony 발표 | 〃 |

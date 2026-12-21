@@ -1,13 +1,13 @@
 # Game Dev Wiki
 
-Last updated 2026-12-14
+Last updated 2026-12-21
 
 ![[overview#^wiki-intro]]
 
 <div class="wiki-stats">
-  <div class="stat-card"><a href="sources/all.md" class="internal"><span class="stat-label">소스</span><span class="stat-num">244</span></a></div>
+  <div class="stat-card"><a href="sources/all.md" class="internal"><span class="stat-label">소스</span><span class="stat-num">249</span></a></div>
   <div class="stat-card"><a href="entities/all.md#스튜디오" class="internal"><span class="stat-label">스튜디오</span><span class="stat-num">55</span></a></div>
-  <div class="stat-card"><a href="entities/all.md#게임" class="internal"><span class="stat-label">게임</span><span class="stat-num">54</span></a></div>
+  <div class="stat-card"><a href="entities/all.md#게임" class="internal"><span class="stat-label">게임</span><span class="stat-num">55</span></a></div>
   <div class="stat-card"><a href="concepts/all.md" class="internal"><span class="stat-label">개념</span><span class="stat-num">85</span></a></div>
   <div class="stat-card"><a href="comparisons/all.md" class="internal"><span class="stat-label">비교 분석</span><span class="stat-num">23</span></a></div>
   <div class="stat-card"><a href="reports/all.md" class="internal"><span class="stat-label">보고서</span><span class="stat-num">7</span></a></div>
@@ -152,7 +152,7 @@ Last updated 2026-12-14
 - [[physical-retail-retention|물리 유통 잔존율 3층 — 플랫폼 매출 7% vs 타이틀 48%·닌텐도 63% vs PS 32%·공급 차단 vs 유인 부착]]
 - [[project-cycle-length|프로젝트 사이클 길이 — 초고속 출시(4–12개월) vs 장기 AAA(3–6년)의 손익 기준선·실패 비용·파이프라인 리스크]]
 - [[price-distribution-middle-vs-barbell|가격 분포 — 미싱 미들 vs 양끝 확산 — 밴드 매출 성장과 히트작 중앙값이 동시에 참인 이유]]
-- [[data-vendor-estimates|데이터 벤더 추정치 비교 — 누가 무엇을 어디까지 재나·GTA 6 숫자 여러 벌 읽는 법·수치 옮기기 전 가를 일곱 가지]]
+- [[data-vendor-estimates|데이터 벤더 추정치 비교 — 누가 무엇을 어디까지 재나·GTA 6 숫자 여러 벌 읽는 법·수치 옮기기 전 가를 일곱 가지·출시 편수 집계 기준]]
 
 </div>
 

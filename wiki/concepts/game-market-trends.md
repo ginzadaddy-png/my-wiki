@@ -1,10 +1,10 @@
 ---
 title: "게임 시장 트렌드"
 type: concept
-sources: ["[[gdc26-newzoo-market-analysis]]", "[[sensortower-2026-report]]", "[[matthew-ball-2026-report]]", "[[gdc26-idg-finding-signal-noise]]", "[[missing-middle-paradigm-shift-2026]]", "[[bain-gaming-report-2026]]", "[[newzoo-pc-console-2026]]", "[[newzoo-ggmr-2026-preview]]", "[[ukyou-sweden-steam-2025]]", "[[capcom-fy26-ir]]", "[[carless-genres-ruled-steam-2025-06]]", "[[zukowski-2025-year-review]]", "[[alinea-steam-record-year-2026]]", "[[sp-kagan-console-shipments-2026]]", "[[naavik-ai-memory-console-economics-2026-07]]", "[[pearl-abyss-ir-1q26]]", "[[alinea-ps-physical-fc27-odyssey-2026-07]]", "[[sony-ir-1q-fy2026]]", "[[alinea-phantom-blade-zero-preorder-2026-08]]", "[[circana-us-physical-lowest-2026-07]]", "[[gi-newzoo-console-gta6-2026-08]]", "[[carless-hit-pc-genres-2021-2025]]", "[[gi-newzoo-ggmr-2026-release-2026-09]]", "[[alinea-phantom-blade-zero-ff-resonance-2026-10]]", "[[carless-ai-signifier-engines-2026-10]]", "[[phantom-blade-zero-launch-4m-2026-11]]", "[[gi-sp-console-price-2028-2026-11]]", "[[gi-gta6-week-one-impact-2026-11]]"]
+sources: ["[[gdc26-newzoo-market-analysis]]", "[[sensortower-2026-report]]", "[[matthew-ball-2026-report]]", "[[gdc26-idg-finding-signal-noise]]", "[[missing-middle-paradigm-shift-2026]]", "[[bain-gaming-report-2026]]", "[[newzoo-pc-console-2026]]", "[[newzoo-ggmr-2026-preview]]", "[[ukyou-sweden-steam-2025]]", "[[capcom-fy26-ir]]", "[[carless-genres-ruled-steam-2025-06]]", "[[zukowski-2025-year-review]]", "[[alinea-steam-record-year-2026]]", "[[sp-kagan-console-shipments-2026]]", "[[naavik-ai-memory-console-economics-2026-07]]", "[[pearl-abyss-ir-1q26]]", "[[alinea-ps-physical-fc27-odyssey-2026-07]]", "[[sony-ir-1q-fy2026]]", "[[alinea-phantom-blade-zero-preorder-2026-08]]", "[[circana-us-physical-lowest-2026-07]]", "[[gi-newzoo-console-gta6-2026-08]]", "[[carless-hit-pc-genres-2021-2025]]", "[[gi-newzoo-ggmr-2026-release-2026-09]]", "[[alinea-phantom-blade-zero-ff-resonance-2026-10]]", "[[carless-ai-signifier-engines-2026-10]]", "[[phantom-blade-zero-launch-4m-2026-11]]", "[[gi-sp-console-price-2028-2026-11]]", "[[gi-gta6-week-one-impact-2026-11]]", "[[carless-2026-top-new-games-2026-12]]", "[[alinea-year-in-review-2026-12]]", "[[steam-replay-2026-new-game-playtime-2026-12]]"]
 related: ["[[marketing-strategy|마케팅 전략]]", "[[launch-metrics|흥행 예측 지표]]", "[[indie-business-strategy|인디 비즈니스 전략]]", "[[catalog-economics|카탈로그 이코노믹스]]", "[[console-retail-strategy|콘솔 리테일·유통 전략]]", "[[mid-price-sweet-spot|중가 프리미엄 스위트스폿]]", "[[long-tail-survival-economics|롱테일 생존 경제학]]", "[[2026-08-03-console-retail-arpu-focus|콘솔 물리 유통 폐지는 옳은가 — 확장 vs 수익]]", "[[gta-6|GTA 6]]", "[[call-of-duty|Call of Duty]]"]
 created: 2026-04-20
-updated: 2026-11-30
+updated: 2026-12-21
 confidence: high
 ---
 
@@ -263,3 +263,24 @@ AAA 개발비 폭증(일부 \$10억 추산)과 라이브 서비스 피로도 속
 - 콘솔+PC 캡콤 타겟 1.5억 이용자, ~\$93B (2025) → ~\$103B (2028E)
 - 전체 시장 +16% 4년 성장, 모바일이 절대 규모로 1위 (\$108B → \$123B)
 - 159 JPY/USD 환산 시 ~¥36조 시장
+
+## 2026 결산 — 출시는 늘고 신작이 받는 시간은 줄었다 ([[carless-2026-top-new-games-2026-12]] · [[alinea-year-in-review-2026-12]] · [[steam-replay-2026-new-game-playtime-2026-12]])
+
+12월 셋째 주에 벤더 두 곳의 연간 결산과 Valve의 Steam Replay가 함께 나왔다. 셋을 겹쳐 보면 같은 그림이 나온다.
+
+| 항목 | 값 | 누구의 수치 |
+|---|---|---|
+| Steam 2026 출시 | 34,296편(2025년 21,192편) · +62% | SteamDB (GameDiscoverCo 인용) |
+| 〃 | 34,017편(12-11까지) · 2025년 21,247편의 1.6배 | Alinea 추정 |
+| Steam 플레이 시간 중 2026년 출시작 | **10%** (2025년 14%) · 8년 넘은 게임 46% | Valve Steam Replay (Kotaku 전달) |
+| Steam 첫해 100만 장 이상 | 49편(2025 출시작) — 출시작의 0.2% | Alinea 추정 |
+| Steam 판매량 상위 20 문턱 | 200만 장 | GameDiscoverCo 추정 |
+| Steam 매출 상위 20 문턱 | \$40M | 〃 |
+| Switch 1 · 2 출시 | 3,977편 · +27% (Xbox 1,335편 · +49%) | 〃 |
+
+- **판매량 순위와 매출 순위가 뒤집힌다.** Steam 상위 20개 중 12개는 두 표에 다 있지만 순서가 거꾸로다 — 장수 1 · 2위인 \$10 아래 파티 게임(Meccha Chameleon 2,000만 장 · 장당 약 \$4.65, How to Fish)은 매출 9 · 17위이고, 매출 1 · 2위인 \$70 이상 대작(Forza Horizon 6 · 붉은사막)은 장수 8 · 9위다. 위 「저가 프리미엄의 부상」 절이 연간 순위로 확인된 셈이다
+- **신작 한 편이 받는 시간이 줄었다.** 출시 편수가 약 60% 늘어난 해에 신작 전체의 플레이 시간 몫이 14%에서 10%로 내려갔다. 다만 2023년에도 9%였으므로 한 해 수치로 흐름을 단정할 수는 없다
+- **큰 성공의 수는 편수를 따라 늘지 않는다.** Steam에서 100만 장 넘긴 게임은 12편(2016)에서 49편(2025)이 됐지만 비율은 0.2%대 그대로다. PlayStation은 28편에서 25편으로 줄었고, 1만 장 넘긴 게임의 비율은 47.5%(2016)에서 12.8%(2025)로 내려갔다 — 출시가 4배 넘게 늘어난 동안 1만 장 넘긴 게임 수는 300편대 그대로다
+- **스포츠를 뺀 프리미엄 신작은 Steam 쪽으로 기운다.** Subnautica 2는 장수의 97%, Phantom Blade Zero는 70%가 Steam이다. EA Sports FC 27과 NBA 2K27은 92%가 콘솔이다
+
+> ⚠️ 모순: PlayStation 출시 편수의 방향이 벤더마다 반대다. Alinea는 2024년 2,260 → 2025년 2,741 → 2026년 2,267편(12-11까지)으로 **처음 줄었다**고 하고 Sony의 양산 게임 단속 때문이라고 읽는다. GameDiscoverCo는 PS4 · PS5가 2024년 1,292 → 2025년 1,347 → 2026년 1,830편으로 **36% 늘었다**고 한다. 2025년 값부터 Alinea가 두 배다. 둘 다 무엇을 한 편으로 세는지 밝히지 않았다. "콘솔은 걸러내고 Steam은 쌓인다"는 대비는 Alinea 수치 하나에만 기대므로 근거로 쓸 때 조심할 것 ([[data-vendor-estimates|데이터 벤더 추정치 비교]]).

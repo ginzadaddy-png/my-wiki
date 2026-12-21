@@ -1,13 +1,18 @@
 ---
 title: "소스 전체 목록"
 created: 2026-04-16
-updated: 2026-12-14
+updated: 2026-12-21
 ---
 
-총 244개 | 최신순 정렬
+총 249개 | 최신순 정렬
 
 | 파일 | 제목 | 날짜 |
 |------|------|------|
+| [carless-2026-top-new-games-2026-12](carless-2026-top-new-games-2026-12.md) | GameDiscoverCo — 2026년 신작 연간 결산 (Carless) — Steam 판매량 상위 20 모두 200만 장 이상 · 상위 5개 500만 장 이상·매출 상위 20 모두 \$40M 이상 · 상위 8개 \$100M 이상·판매량 11–20위에 인디 8편(작년 2편)·Steam 34,300편(+62%) · Switch 3,977편(+27%) · PS4 · PS5 1,830편(+36%, Alinea와 방향 반대)·판매량 1 · 2위 Meccha Chameleon · How to Fish가 매출 9 · 17위·플랫폼별 상위 20 순위 수록(게임별 수치 없음) | 2026-12-18 |
+| [alinea-year-in-review-2026-12](alinea-year-in-review-2026-12.md) | Alinea — 2026 PC · 콘솔 연간 결산 요약 (Elliott) — GTA 6 6,180만 장 · \$5.4B 이상 · 21일 만에 6,000만 장·Steam 3.4만 편 이상 · 첫해 100만 장 49편(0.2%)·PlayStation 출시 2,741 → 2,267편 첫 감소 · 1만 장 넘긴 비율 47.5% → 12.8%·Forza Horizon 6 Game Pass 940만 · 합계 \$595M·Big Walk PS Plus 300만 대 판매 3.4만 장·일본산 Steam \$662M(Capcom \$342M)·God of War Laufey 사전 주문 약 \$20M | 2026-12-18 |
+| [carless-tga-2026-wishlists-2026-12](carless-tga-2026-wishlists-2026-12.md) | GameDiscoverCo — TGA 2026 공개작 위시리스트 벤치마크 (Carless) — 약 75개 타이틀 · 쇼 뒤 5일(표준은 7일)·중앙값 88,085(2024년 87,659 · 2025년 81,726 · Summer Game Fest 75,229)·The Witcher IV 146만 · BioShock 81.6만 · KOTOR 68.1만·상위 4개 전부 기존 IP · 리메이크·신규 IP는 이름난 개발자만 상위 9위 안·새로 연 Steam 페이지에 유리한 지표·상위 20개 중 콘솔 독점 둘 | 2026-12-15 |
+| [steam-replay-2026-new-game-playtime-2026-12](steam-replay-2026-new-game-playtime-2026-12.md) | Steam Replay 2026 — 신작 플레이 시간 비중 (Kotaku, Valve 수치) — 2026년 출시작 10% · 1–7년 42% · 8년 이상 46%·5년 수열 17 → 9 → 15 → 14 → 10%·제목의 "3년 연속 하락"은 수열과 불일치(연속 2년)·원인 설명은 기자 추측·Valve 공지에서 통계 미확인 · Polygon 재인용과 일치 | 2026-12-15 |
+| [1047-games-postmortem-2026-12](1047-games-postmortem-2026-12.md) | 1047 Games — Splitgate에서 Empulse까지 창업자 회고 (Proulx · Bagamian) — 1일차 리텐션 28% → 40% → 60%인데 동접 정체·콘솔 첫 달 1,000만 다운로드를 15명으로 받고 백엔드 재구축 9개월·Splitgate 2 서버비 월 \$28만 · 전작 월 \$7만에 매출 0·\$80 번들 24시간 만에 \$40·인원 15 → 약 200 → 약 25명·앞으로는 라이브 서비스 없음·매출 · 투자액 미공개 | 2026-12-15 |
 | [alinea-marathon-second-wind-2026-12](alinea-marathon-second-wind-2026-12.md) | Alinea — Marathon 9개월: 180만 장과 Symbiosis 업데이트 (Elliott) — 3월 120만 → 3개월 150만 → 12월 180만 장 · \$60.5M·Steam 장수 67.2% · 장당 약 \$30 대 콘솔 약 \$42·업데이트 달 판매 13.7만 → 2.6만(모두 무료 주간 · 할인 동반)·6월 Destiny 2 겹침 42%·Symbiosis 첫날 일간 이용자 32.1만 · 콘솔은 6월보다 적음·PS5 이용자 47%가 GTA 6도 플레이 | 2026-12-10 |
 | [alinea-dawn-of-war-4-rts-2026-12](alinea-dawn-of-war-4-rts-2026-12.md) | Alinea — Dawn of War IV 출시와 Steam RTS 장르 (Elliott) — RTS 신작 18편(2016) → 187편(2026) · 5만 장 넘긴 것 7편·장르 매출 \$64M → \$155M·Age of Empires가 해마다 42–44%·Dawn of War IV 일주일 51.9만 장 · \$25M·Space Marine 2 겹침 약 65% 대 AoE IV 24%·리뷰 79% 긍정 · 한국어 57% | 2026-12-08 |
 | [carless-ai-steam-what-next-2026-12](carless-ai-steam-what-next-2026-12.md) | GameDiscoverCo — AI 사용과 Steam 게임, 다음에 벌어질 일 (Carless) — 11월 Steam 신작 5,565편(전년 2,150편의 약 2.6배)·Claude + Godot로 한 달 만에 만든 \$19.99 게임이 14일 약 2,700장 · 약 \$5만 · 리뷰는 Mixed로 하락·바이브 코딩 RTS Defilade 위시리스트 55만 이상·Valve 다음 수 확률: 작동 · 플레이테스트 기준 강화 60% · 등록비 인상 30% · 데모 의무 20% · AI 코드 공시 10% 미만 | 2026-12-08 |

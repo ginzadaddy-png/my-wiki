@@ -1,10 +1,10 @@
 ---
 title: "페스티벌·쇼케이스 노출 전략"
 type: concept
-sources: ["[[zukowski-3rd-party-festivals-2026]]", "[[carless-showcase-selection-2026-08]]", "[[zukowski-next-fest-strategy]]", "[[gdc26-lieu-back-to-basics-marketing]]", "[[gdc2023-no-budget-marketing]]"]
+sources: ["[[zukowski-3rd-party-festivals-2026]]", "[[carless-showcase-selection-2026-08]]", "[[zukowski-next-fest-strategy]]", "[[gdc26-lieu-back-to-basics-marketing]]", "[[gdc2023-no-budget-marketing]]", "[[carless-tga-2026-wishlists-2026-12]]"]
 related: ["[[marketing-strategy|마케팅 전략]]", "[[marketing-channels|인디 마케팅 채널 전략 비교]]", "[[steam-next-fest|Steam Next Fest]]", "[[game-trailer-design|게임 트레일러 설계]]", "[[audience-discovery-systems|오디언스 발견 시스템]]", "[[publisher-deal-structures|퍼블리셔 딜 구조]]", "[[launch-metrics|흥행 예측 지표]]", "[[indie-business-strategy|인디 비즈니스 전략]]"]
 created: 2026-08-18
-updated: 2026-08-18
+updated: 2026-12-21
 confidence: high
 ---
 
@@ -107,6 +107,26 @@ Next Fest를 빼고도 출시작 3개 중 1개가 어딘가에 실렸다.
 > ⚠️ **이 서열의 한계**(원전 명시): 위시리스트는 추정치이고, Steam 페이지 없는 게임은 안 잡히며, **이미 출시된 게임은 구매로 가므로 증가가 안 잡힌다.** 콘솔 위시리스트는 아예 관측 불가.
 
 > ⚠️ **순위로 고르지 말 것.** 원전 저자의 단서가 명확하다 — *"위시리스트가 가장 많이 오르는 곳에만 넣으면 된다"*가 아니라 **내 게임의 결이 어느 관객과 맞물리는가**로 판단해야 한다. 행사마다 고유한 결이 있고 모든 게임이 모든 행사에 맞지 않는다.
+
+### TGA 2026 실측 — 가장 큰 무대의 중앙값은 8.8만 ([[carless-tga-2026-wishlists-2026-12]])
+
+[[the-game-awards|The Game Awards]] 2026에 나온 약 75개 타이틀의 쇼 뒤 5일 Steam 위시리스트 증가를 GameDiscoverCo가 견줬다.
+
+| 구간 | 위시리스트 증가 | 어떤 게임인가 |
+|---|---|---|
+| 1위 | 146만 | The Witcher IV |
+| 2–4위 | 58.7만 – 81.6만 | 전부 리메이크(BioShock · KOTOR · The Simpsons: Hit & Run) |
+| 5–7위 | 27만 – 46만 | 전부 속편 |
+| 8–9위 | 22만 – 25만 | 신규 IP이지만 이름난 개발자 · 스튜디오 |
+| 중앙값 | **약 8.8만** | — |
+
+- 이름값 없는 신규 IP는 12위가 가장 높았다. 그 수치는 원문에 없다
+- 쇼케이스별 중앙값(GameDiscoverCo 대시보드): TGA 2026 88,085 · Summer Game Fest 75,229 · Triple-i Initiative 63,863 · Xbox Games Showcase 58,016 · Gamescom Opening Night Live 58,013. **가장 큰 무대와 5위 무대의 차이가 1.5배**다
+- TGA끼리는 2024년 87,659 · 2025년 81,726 · 2026년 88,085로 3년째 8만 대다. 평균은 2025년(170,185)이 2026년(158,441)보다 높았다
+- 위시리스트에서 8 · 9위였던 신규 IP 둘은 YouTube 조회와 매체 언급을 합친 종합 순위에서 10위 밖으로 밀린다
+- 이 지표는 **이번에 Steam 페이지를 처음 연 게임에 유리**하다. 저자가 직접 밝힌 치우침이다
+
+> 💡 **핵심 인사이트:** 위 5문 중 "이 쇼의 관객이 우리 게임과 맞는가"를 TGA에 대면, 이 무대의 관객은 **이미 아는 이름**에 반응한다. 신규 IP가 여기서 기대할 값은 상위 수십만이 아니라 중앙값 언저리이고, 그 중앙값은 다른 대형 쇼케이스의 1.2–1.5배 수준이다. 2026년 값은 5일 창의 잠정치다. 공개와 Steam 페이지 개설을 같은 날로 맞추는 것이 이 숫자를 가장 크게 만든다.
 
 ## 6. 한계 — 노출은 판매가 아니다
 
