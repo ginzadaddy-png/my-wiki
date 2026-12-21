@@ -2758,3 +2758,10 @@ title: "활동 로그"
 - changelog 12월 3주차 블록 반영(lint 초안 + 새 엔티티 2 · 출시 편수 읽을거리 1)
 - 줄바꿈: 전부 바이트 단위 치환, 파일별 기존 방식 유지. churn 0
 - **미커밋 상태**
+
+## [2026-12-21] 배포 | 주간 LINT 배포 창구 — push 1건
+
+- push: **e4227a2** (12-21 ingest 5건 + 차트 판독 보강 + 주간 lint + 조사 주제 1–3번 신규 엔티티 2 · 출시 편수 절 + changelog 12월 3주차, 사용자 승인). 직전 push는 996e2b6(321f127 배포 기록 커밋이 이번에 함께 올라감). 빌드 검사 통과(500 파싱 · 1,048 emit) · 줄바꿈 churn 0
+- my-wiki `Update Quartz` run 50725524510 success — QUARTZ_TOKEN 정상
+- `Deploy Quartz site to GitHub Pages` run **50725553248 success** (1m31s, 2026-12-21T04:05:25Z)
+- deck 신규·수정 없음 → 단독 배포본(`dist/`) 재생성 불필요 / 챗봇 재색인 해당 없음(delist) / Quartz repo 변경 없음
