@@ -2825,3 +2825,9 @@ title: "활동 로그"
 - AI DEV RADAR 첫 실행(14:11–14:24) 검수: 사내 출처 언급 0 · frontmatter·줄바꿈 정상 · Roblox 수치 4건 원문 대조 일치(교차 검증 항목은 Part 2 출처)
 - Quartz 로컬 빌드 통과(504 파싱 · 1,056 emit), 홈 callout 4개 · 끊긴 링크 0
 - **미커밋 상태** — 16시 LINT 배포 창구에서 처리
+
+## [2026-12-21] 배포 | 2.0 첫 적용분 — push 1건 (사용자 지시, LINT 창구 전)
+
+- push: **6a3deb2** (AI DEV RADAR 첫 실행 ingest 3건 · AI 개발 도구 지형 · 홈 질문 입구 · Next Fest 결론 블록 시범 · 검토 지적 2건 수정 · CLAUDE.md 작업 5·6). 직전 미push 1df03ef(12-21 배포 기록)도 함께 올라감. 로컬 빌드 검사 통과(504 파싱 · 1,056 emit)
+- `Deploy Quartz site to GitHub Pages` run **50736965278 success** (2026-12-21T05:40:03Z → 05:41:54Z)
+- 사이트 확인: 홈 callout 4개 · ai-dev-tool-landscape 「지금 흐름」 · steam-next-fest 「지금 결론」 노출
