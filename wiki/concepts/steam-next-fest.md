@@ -4,11 +4,28 @@ type: concept
 sources: ["[[zukowski-next-fest-strategy]]", "[[steam-next-fest-2026-analysis]]", "[[steam-next-fest-wishlist-benchmarks-2025]]", "[[gdc25-balatro-marketing]]", "[[gdc25-steam-new-rules]]", "[[gdc26-lieu-back-to-basics-marketing]]", "[[airbridge-steam-marketing-playbook]]", "[[cgdc-dave-the-diver]]", "[[sgc-steam-survival]]", "[[gdc2023-no-budget-marketing]]", "[[carless-steam-personal-calendar-2026-06]]", "[[carless-twitch-discovery-2026-06]]", "[[carless-next-fest-june-2026]]", "[[zukowski-personal-calendar-launch]]", "[[zukowski-golden-age-week-2026-08]]", "[[zukowski-next-fest-october-2026]]", "[[carless-ai-decompilation-demos-2026-10]]", "[[carless-next-fest-october-2026-results]]", "[[carless-ai-signifier-engines-2026-10]]", "[[zukowski-ai-cloners-2026-10]]", "[[carless-coop-habits-survey-2026-11]]", "[[gi-tinybuild-ai-clones-2026-11]]", "[[alinea-steam-discoverability-crisis-2026-12]]", "[[valve-next-fest-feb-2027-cancel-2026-12]]"]
 related: ["[[marketing-strategy|마케팅 전략]]", "[[launch-metrics|흥행 예측 지표]]", "[[playtesting|플레이테스팅]]", "[[indie-business-strategy|인디 비즈니스 전략]]", "[[early-access-strategy|얼리 액세스 전략]]", "[[valve|Valve]]", "[[festival-showcase-strategy|페스티벌·쇼케이스 노출 전략]]", "[[coop-play|협동 플레이]]"]
 created: 2026-05-18
-updated: 2026-12-07
+updated: 2026-12-21
 confidence: high
 ---
 
-**Steam Next Fest**는 [[valve|Valve]]가 분기마다 운영하는 무료 데모 페스티벌. 인디·중소 스튜디오 출시 마케팅 캘린더의 *피크 이벤트*로 자리잡았다. 위시리스트 누적, 알고리즘 매칭, 데모 검증, 커뮤니티 신호가 한 주에 압축되어 발생하는 구조라 *어떻게 들어가서 무엇을 얻을지* 결정 자체가 출시 전략의 핵심 변수.
+**Steam Next Fest**는 [[valve|Valve]]가 해마다 세 번(2월·6월·10월) 여는 무료 데모 페스티벌. 인디·중소 스튜디오 출시 마케팅 캘린더의 *피크 이벤트*로 자리잡았다. 위시리스트 누적, 알고리즘 매칭, 데모 검증, 커뮤니티 신호가 한 주에 압축되어 발생하는 구조라 *어떻게 들어가서 무엇을 얻을지* 결정 자체가 출시 전략의 핵심 변수.
+
+## 지금 결론 (2026-12-21 기준)
+
+> 라벨 — 📜 **공식 규칙**(Valve 문서·공지 원문) · 📊 **관측·추정**(데이터·설문·분석가 집계) · 💭 **해석**(이 위키의 판단). 각 명제의 "바뀌는 조건"은 이 판단을 다시 볼 신호다. 자세한 근거는 아래 본문에.
+
+1. 📜 **Next Fest는 출시 전에 한 번만 쓸 수 있고, 2027년에는 2월 회차가 없다.** 이미 출시한 게임은 얼리 액세스라도 참가할 수 없고, 얼리 액세스로 출시할 *예정*인 게임은 참가할 수 있다. 다음 회차는 2027년 6월이다.
+   - 근거: [Valve Next Fest 문서](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest) · [[valve-next-fest-feb-2027-cancel-2026-12]] — 2026-12 원문 확인
+   - 바뀌는 조건: Valve가 6월 회차의 일정이나 참가 자격을 다시 공지할 때
+2. 📊 **성과는 페스트 전에 대부분 정해진다.** 사전 위시리스트와 페스트 성과의 상관이 r 0.825이고, 2026년 10월 회차에서도 데모 최고 동접과 가장 잘 맞은 것은 팔로워 총량(ρ 0.55)이었다. 상위권은 3주 전부터 이미 상위였다.
+   - 근거: [[steam-next-fest-wishlist-benchmarks-2025]] (2025, 182개 게임 설문) · [[zukowski-next-fest-october-2026]] (2026-10, 데모 7,240개) · [[carless-next-fest-october-2026-results]]
+   - 바뀌는 조건: Valve가 예고한 "행사 첫날부터 개인화 추천"이 6월 회차에서 하위권 노출을 실제로 늘렸다는 데이터
+3. 📊 **참가하는 것만으로 얻는 몫은 줄고 있다.** 데모가 4,382개(2026-06)에서 7,240개(2026-10)로 늘어나는 사이, 상위 10% 게임의 팔로워 증가는 +121에서 +63으로 48% 줄었다.
+   - 근거: [[carless-next-fest-june-2026]] · [[zukowski-next-fest-october-2026]] · [[carless-next-fest-october-2026-results]] — 데모 수와 팔로워 증가는 GameDiscoverCo·Zukowski 집계
+   - 바뀌는 조건: 2027년 6월 회차에서 참가작이 줄거나 상위 10% 증가량이 다시 오를 때
+4. 💭 **그래서 Next Fest는 검증이 아니라 증폭에 쓴다.** 데모는 한 달 이상 먼저 내서 팔로워를 모으고, 페스트는 출시 직전의 마지막 증폭 구간으로 잡는다. 디자인 검증은 페스트 전 [[playtesting|플레이테스트]]에서 끝낸다.
+   - 근거: 위 2·3번 + [[zukowski-next-fest-strategy]]의 95p 10개 게임 데모 시점 — 표본이 10개라 방향만 본다
+   - 바뀌는 조건: 누적 팬덤 없이 페스트 직전 쉐도우 드롭으로 상위권에 든 사례가 되풀이될 때
 
 > 💡 **핵심 인사이트:** Next Fest는 *마케팅 부스터*이지 *디자인 검증 도구*가 아니다 ([[zukowski-next-fest-strategy]]). "여기서 검증하자"는 마인드는 위험 — 이미 다듬어진 데모와 누적 위시리스트가 페스트 성과를 결정한다. 위시리스트는 목표가 아니라 *결과*. 알고리즘은 시청률보다 *성향 매칭*을 본다.
 
@@ -17,9 +34,9 @@ confidence: high
 ## 운영 규칙 (Valve 공식)
 
 - 같은 게임은 **출시 전 1회만** 참가 가능 — 타이밍 선택이 결정적
-- 분기마다 1회 (2월·6월·10월 패턴), 각 회차 약 1주일
+- 연 3회(2월·6월·10월), 각 회차 약 1주일 — 2027년은 2월 회차 취소(아래 절)
 - 참가 게임은 **회기 동안만 무료 데모** 공개 (이후 데모 유지 여부는 개발사 결정)
-- 출시 후엔 참가 불가, EA 출시 후엔 부분 참가 가능 (정확한 정책은 분기별 변동)
+- **출시 전 게임만 참가 가능** — 회차가 끝나기 전에 출시하지 않는 게임이어야 한다. **얼리 액세스로 출시할 예정인 게임은 참가할 수 있지만, 이미 얼리 액세스로 출시한 게임은 참가할 수 없다** (Valve 공식 FAQ "Only unreleased games are eligible", 2026-12-21 확인 — [Steamworks Next Fest 문서](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest))
 
 ## 위시리스트 성과 티어
 
@@ -190,4 +207,4 @@ Valve 공지 원문을 확인했다([[valve-next-fest-feb-2027-cancel-2026-12]])
 
 - 코옵·friendslop 게임의 위시리스트→구매 전환율 정량 데이터
 - 알고리즘 재조정이 신규 IP vs 시리즈 후속작에 미친 차등 효과
-- EA 출시 게임이 Next Fest 부분 참가 시 위시리스트 곡선 변화
+- 얼리 액세스 출시 예정작이 Next Fest를 거친 뒤 EA 출시 때 보이는 위시리스트 전환 — 1.0 직행작과의 차이

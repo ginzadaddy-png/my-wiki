@@ -1,10 +1,10 @@
 ---
 title: "AI 게임 에셋 산업화 파이프라인 (AI Asset Industrialization Pipeline)"
 type: concept
-sources: ["[[tencent-light-ai-pipeline-2026]]", "[[ai-asset-pipeline-tech-landscape-2026]]"]
-related: ["[[ai-gamedev|게임 개발에서의 생성형 AI]]", "[[art-pipeline-design|아트 파이프라인 설계]]", "[[designer-empowerment|디자이너 도구화]]", "[[embark-studios|엠바크 스튜디오]]", "[[unreal-engine-5|Unreal Engine 5]]"]
+sources: ["[[tencent-light-ai-pipeline-2026]]", "[[ai-asset-pipeline-tech-landscape-2026]]", "[[unreal-engine-5-9-release-2026-12]]"]
+related: ["[[ai-gamedev|게임 개발에서의 생성형 AI]]", "[[art-pipeline-design|아트 파이프라인 설계]]", "[[designer-empowerment|디자이너 도구화]]", "[[embark-studios|엠바크 스튜디오]]", "[[unreal-engine-5|Unreal Engine 5]]", "[[ai-dev-tool-landscape|AI 개발 도구 지형]]"]
 created: 2026-06-16
-updated: 2026-06-17
+updated: 2026-12-21
 confidence: medium
 ---
 
@@ -61,5 +61,9 @@ confidence: medium
 **조직 층 — 저항.** [[ai-gamedev|개발자 정서]]는 부정 52%로 과반(아티스트 64%). [[ai-asset-pipeline-tech-landscape-2026|METR 연구]]는 "체감 20% 빠름 vs 실측 19% 느림"의 인지 괴리를 보였다(단 원 연구는 *코딩* 대상 — 에셋 작업 확장은 추론). "숨은 보정 공수"가 저항의 기술적 뿌리.
 
 > 💡 **핵심 인사이트:** 표준(USD)은 왔고 생성 모델도 진짜다. 다만 자동화는 둘로 나눠 봐야 한다 — *생성형 AI의 from-scratch 생성*은 배경·소품까지가 한계라 핵심 캐릭터는 사람이 만들지만, *절차적 파이프라인 자동화*([[embark-studios|Embark]])는 사람이 만든 캐릭터의 후공정을 이미 가속한다. 실제 병목은 이제 "생성"이 아니라 *핵심 에셋의 생성 품질 천장*과 *보정 공수를 둘러싼 조직적 신뢰*로 옮겨갔다.
+
+## 2026-12 — 생성 도구가 엔진 안으로 들어왔다 ([[unreal-engine-5-9-release-2026-12]])
+
+UE 5.9의 Unreal Canvas(실험)는 에디터 안에서 콘셉트 아트 · 3D 메시 · 영상을 만들고 뷰포트 · 시퀀스 · 에셋에 바로 연결한다. 프롬프트와 생성 그래프를 남겨 반복 과정을 추적하고, 모델은 사용자가 자기 API 키로 고른다. 시퀀서의 Guided Animation은 NVIDIA Kimodo로 포즈 · 경로 기반 애니메이션을 만든 뒤 사람이 다듬는다. 위 *노드 캔버스 + Agent* 방향을 엔진 회사가 직접 제품으로 낸 셈이다. 다만 위 *숨은 보정 공수* 문제 — 생성 결과를 쓸 수 있는 에셋으로 고치는 데 드는 시간 — 에 대한 수치는 Epic 발표에 없다. 도구 출시 흐름은 [[ai-dev-tool-landscape|AI 개발 도구 지형]] 참조.
 
 > ⚠️ **검증 한계:** 현재까지 이 방향의 대표 사례인 텐센트 [[tencent-light-ai-pipeline-2026|Light AI]]는 *벤더 자기 발표* 기반이고 상용 제품 미출시 상태. "개별 생성(single-point)"의 한계 진단은 폭넓게 공감받는 업계 통념이지만, *통일 파이프라인이 실제로 규모화 효과를 내는지*는 출시 후 검증 필요. 또 [[ai-gamedev|개발자 정서 데이터]]에서 에셋 생성 AI 수용도는 19%로 낮아, "산업화 파이프라인"이 창작 직군 저항을 어떻게 다루는지는 미해결 과제.

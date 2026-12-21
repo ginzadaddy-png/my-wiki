@@ -1,10 +1,10 @@
 ---
 title: "Unreal Engine 5"
 type: concept
-sources: ["[[expedition33-ue5-interview]]", "[[missing-middle-paradigm-shift-2026]]", "[[gdc26-expedition33-programmers]]", "[[gdc26-hogwarts-evolving-aaa]]", "[[gdc26-newzoo-market-analysis]]", "[[capcom-fy26-ir]]", "[[unreal-engine-6-roadmap-2026-06]]", "[[unreal-engine-6-blueprints-update-2026-11]]"]
-related: ["[[proprietary-engine-strategy|독자 엔진 전략]]", "[[sandfall-interactive|샌드폴 인터랙티브]]", "[[clair-obscur-expedition-33|클레르 옵스퀴르: 33원정대]]", "[[small-team-development|소규모 팀 개발]]", "[[designer-empowerment|디자이너 도구화]]", "[[avalanche-software|Avalanche Software]]", "[[hogwarts-legacy|호그와트 레거시]]", "[[game-market-trends|게임 시장 트렌드]]", "[[proprietary-engine-vs-ue5|자체 엔진 vs UE5 의사결정 매트릭스]]"]
+sources: ["[[expedition33-ue5-interview]]", "[[missing-middle-paradigm-shift-2026]]", "[[gdc26-expedition33-programmers]]", "[[gdc26-hogwarts-evolving-aaa]]", "[[gdc26-newzoo-market-analysis]]", "[[capcom-fy26-ir]]", "[[unreal-engine-6-roadmap-2026-06]]", "[[unreal-engine-6-blueprints-update-2026-11]]", "[[unreal-engine-5-9-release-2026-12]]"]
+related: ["[[proprietary-engine-strategy|독자 엔진 전략]]", "[[sandfall-interactive|샌드폴 인터랙티브]]", "[[clair-obscur-expedition-33|클레르 옵스퀴르: 33원정대]]", "[[small-team-development|소규모 팀 개발]]", "[[designer-empowerment|디자이너 도구화]]", "[[avalanche-software|Avalanche Software]]", "[[hogwarts-legacy|호그와트 레거시]]", "[[game-market-trends|게임 시장 트렌드]]", "[[proprietary-engine-vs-ue5|자체 엔진 vs UE5 의사결정 매트릭스]]", "[[ai-dev-tool-landscape|AI 개발 도구 지형]]"]
 created: 2026-05-18
-updated: 2026-11-30
+updated: 2026-12-21
 confidence: high
 ---
 
@@ -119,6 +119,16 @@ UE5 Blueprint는 [[designer-empowerment]]의 *기술적 인프라*:
 - **반응**: 전 Valve 작가 Chet Faliszek은 팀이 UE5에 남는다고 밝혔다. 직군마다 직접 쥐던 작업이 프롬프트 방식에서는 손을 떠난다는 이유다
 
 위 *Blueprint 95%* 모델로 만든 스튜디오가 골라야 하는 것은 "AI를 쓰느냐"가 아니라 **Blueprint로 쌓은 것을 들고 UE5에 언제까지 머무느냐**다. 변환 도구의 시점과 값, UE5 지원 종료 시점이 발표되지 않아 지금은 답을 정할 수 없다. 다섯 달 만에 계획이 바뀌었다는 사실 자체가 아래 「한계와 우려」의 Epic 의존성을 보여 주는 사례다.
+
+### 2026-12 UE 5.9 출시 — 약속한 AI 도구와 새 EULA ([[unreal-engine-5-9-release-2026-12]])
+
+11월에 말한 "UE6용 AI 도구를 UE 5.9부터"가 2026-12-10 실제로 나왔다.
+
+- **에이전트**: Unreal Assistant(옛 EDA)로 에디터 안에서 Claude Code · Codex · Cursor · OpenCode를 쓴다. Unreal MCP(실험)는 에디터와 함께 켜지고, 에이전트가 뷰포트 스크린샷을 보며 렌더링 · 프로파일링 · 게임플레이 디버깅 · 레벨 제작을 한다. Fab 에셋 검색 · 추가, Lore 버전 관리도 에이전트에 맡긴다
+- **생성**: Unreal Canvas(실험)가 콘셉트 아트 · 이미지 · 3D 메시 · 영상을 에디터에서 만든다. 모델은 사용자 API 키로 붙인다. 시퀀서의 Guided Animation(실험)은 NVIDIA Kimodo로 포즈 · 경로 기반 애니메이션을 만든다
+- **EULA 업데이트 23**: 엔진 소스를 계약서를 붙여 누구에게나 배포할 수 있고, Seat 구독 매출 기준이 \$100만에서 \$1,000만으로 올랐다. 로열티 대상 매출에는 라이선시가 직접 호스팅하는 환경의 매출이 더해졌다. **AI 에이전트로 엔진을 써도 되고 에이전트의 행위는 라이선시 책임**이라는 조항이 들어갔다. 바로 앞 업데이트 22(2026-10-30)는 엔진 · MetaHuman을 생성형 AI 학습 입력으로 쓰지 못하게 한 제한을 지웠다
+
+위 「한계와 우려」의 Epic 의존성은 여기서도 보인다. UE5에 남는 팀도 같은 AI 도구를 받지만, 대부분이 실험 단계이고 효과를 보여 주는 수치는 아직 없다.
 
 ## 추가 조사 주제
 

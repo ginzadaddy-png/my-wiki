@@ -4,10 +4,13 @@ created: 2026-04-16
 updated: 2026-12-21
 ---
 
-총 249개 | 최신순 정렬
+총 252개 | 최신순 정렬
 
 | 파일 | 제목 | 날짜 |
 |------|------|------|
+| [roblox-ai-code-review-2026-12](roblox-ai-code-review-2026-12.md) | Roblox — AI 코드 리뷰 (Roblox Engineering, 2부작) — 주 3만 건 이상 · 누적 PR 40만 건·지난 한 달 병합 PR 15% 이상 자율 승인·지적 수용률 24% → 77% · LGTM 정합 92%·리뷰 비용 86% 감소 · 지연 3배 개선·규칙별 병렬 서브에이전트 · 서로 다른 제공사 모델 2개 이상 교차 검증·과거 PR 600건 이상 평가 세트·모두 회사 자체 측정 · 모델 이름 비공개 | 2026-12-14 |
+| [unreal-engine-5-9-release-2026-12](unreal-engine-5-9-release-2026-12.md) | Epic — 언리얼 엔진 5.9 출시 + EULA 업데이트 23 — Unreal Assistant로 에디터 안 Claude Code · Codex · Cursor · OpenCode·Unreal MCP(실험) 레벨 제작 · 디버깅·Unreal Canvas(실험) 이미지 · 메시 · 영상, 모델은 사용자 API 키·Guided Animation(NVIDIA Kimodo)·EULA: 에이전트 사용 허용 · 책임은 라이선시, Seat 기준 \$100만 → \$1,000만, 엔진 소스 배포 허용·업데이트 22(10-30)에서 AI 학습 입력 금지 삭제 | 2026-12-10 |
+| [kocca-game-worker-survey-2026-12](kocca-game-worker-survey-2026-12.md) | 콘진원 — 2026 게임종사자 노동환경 조사 (문체부 · 콘진원 보도자료) — 종사자 3,000명·업무 AI 활용 88.2%(전년 72.0%) · 프로그래밍 92.2%·생산성 향상 73.1%·어려움: 정확도 · 신뢰성 46.5%·크런치 경험 51.8%(전년 35.5%) · 원인 1위 상시 업무량 48.3%·비공식 노동 11.3시간(전년 9.2)·GDC 개인 사용률 36%와 모순 표시 | 2026-12-09 |
 | [carless-2026-top-new-games-2026-12](carless-2026-top-new-games-2026-12.md) | GameDiscoverCo — 2026년 신작 연간 결산 (Carless) — Steam 판매량 상위 20 모두 200만 장 이상 · 상위 5개 500만 장 이상·매출 상위 20 모두 \$40M 이상 · 상위 8개 \$100M 이상·판매량 11–20위에 인디 8편(작년 2편)·Steam 34,300편(+62%) · Switch 3,977편(+27%) · PS4 · PS5 1,830편(+36%, Alinea와 방향 반대)·판매량 1 · 2위 Meccha Chameleon · How to Fish가 매출 9 · 17위·플랫폼별 상위 20 순위 수록(게임별 수치 없음) | 2026-12-18 |
 | [alinea-year-in-review-2026-12](alinea-year-in-review-2026-12.md) | Alinea — 2026 PC · 콘솔 연간 결산 요약 (Elliott) — GTA 6 6,180만 장 · \$5.4B 이상 · 21일 만에 6,000만 장·Steam 3.4만 편 이상 · 첫해 100만 장 49편(0.2%)·PlayStation 출시 2,741 → 2,267편 첫 감소 · 1만 장 넘긴 비율 47.5% → 12.8%·Forza Horizon 6 Game Pass 940만 · 합계 \$595M·Big Walk PS Plus 300만 대 판매 3.4만 장·일본산 Steam \$662M(Capcom \$342M)·God of War Laufey 사전 주문 약 \$20M | 2026-12-18 |
 | [carless-tga-2026-wishlists-2026-12](carless-tga-2026-wishlists-2026-12.md) | GameDiscoverCo — TGA 2026 공개작 위시리스트 벤치마크 (Carless) — 약 75개 타이틀 · 쇼 뒤 5일(표준은 7일)·중앙값 88,085(2024년 87,659 · 2025년 81,726 · Summer Game Fest 75,229)·The Witcher IV 146만 · BioShock 81.6만 · KOTOR 68.1만·상위 4개 전부 기존 IP · 리메이크·신규 IP는 이름난 개발자만 상위 9위 안·새로 연 Steam 페이지에 유리한 지표·상위 20개 중 콘솔 독점 둘 | 2026-12-15 |

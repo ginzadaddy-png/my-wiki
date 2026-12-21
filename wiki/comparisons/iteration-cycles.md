@@ -4,7 +4,7 @@ type: comparison
 sources: ["[[gdc25-astrobot]]", "[[gdc26-ghost-of-yotei]]", "[[gdc24-baldurs-gate-3]]", "[[gdc26-expedition33-programmers]]"]
 related: ["[[rapid-prototyping|빠른 프로토타이핑]]", "[[playtesting|플레이테스팅]]", "[[vision-statement|비전 선언문]]", "[[early-access-strategy|얼리 액세스 전략]]"]
 created: 2026-04-13
-updated: 2026-04-13
+updated: 2026-12-21
 confidence: high
 ---
 
@@ -15,7 +15,8 @@ confidence: high
 | 스튜디오 | 주기 | 검증 단위 | 참여 범위 | 목적 |
 |---------|------|----------|----------|------|
 | [[team-asobi]] | **2주** | 프로토타입 1개 | 전 팀원 금요일 리뷰 | 재미 존재 여부 검증 |
-| [[sucker-punch-productions]] | **6주** | 마일스톤 목표 | 팀 리드 발표 + 전 팀원 내부 테스트 | 방향 정렬 + 반짝임 검증 |
+| [[sucker-punch-productions]] | **6주** | 마일스톤 목표 | 팀 리드 발표 + 수요일 AMA | 방향 정렬 |
+| [[sucker-punch-productions]] | **6개월** | 현재 빌드 전체 | 전 팀원 내부 플레이테스트 | 반짝임 검증 + 팀 전체의 게임 이해 |
 | [[larian-studios]] | **수개월** | 액트 단위 | 실제 유저 수십만 명 (얼리 액세스) | 구조 검증 + 재원 확보 |
 | [[sandfall-interactive]] | **엔진 업데이트 주기** | 빌드 전체 | 테크니컬 디자이너 전원 | 통합 안정성 + 도구 검증 |
 
@@ -28,7 +29,7 @@ confidence: high
 - 검증 통과 후에야 아트팀 투입 → "핵심 재미가 보장된 상태에서 외형 집중"
 - **특징**: 가장 짧고 가장 많은 횟수. 아이디어 10%만 통과. 폐기율이 높을수록 건강함
 
-## 서커펀치 프로덕션 — 6주 (고스트 오브 요테이)
+## 서커펀치 프로덕션 — 6주 · 6개월 두 겹 (고스트 오브 요테이)
 **"방향을 잃지 않기 위한 체크포인트"**
 - 팀 리드들이 마일스톤 달성 여부를 발표 → 수요일 AMA로 즉시 질의응답
 - 6개월마다 전 팀원 내부 플레이테스트 (6주 주기와 별개)

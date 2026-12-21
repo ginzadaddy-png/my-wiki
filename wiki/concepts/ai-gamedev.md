@@ -1,10 +1,10 @@
 ---
 title: "게임 개발에서의 생성형 AI"
 type: concept
-sources: ["[[gamedev-leadership-dynamics]]", "[[gi-tencent-live-service-strategy-2026-09]]", "[[carless-ai-decompilation-demos-2026-10]]", "[[zukowski-ai-cloners-2026-10]]", "[[carless-ai-signifier-engines-2026-10]]", "[[gi-tinybuild-ai-clones-2026-11]]", "[[unreal-engine-6-blueprints-update-2026-11]]", "[[carless-ai-steam-what-next-2026-12]]"]
-related: ["[[tencent|텐센트]]", "[[studio-culture|스튜디오 문화]]", "[[dev-org-structure|개발 조직 구조]]", "[[data-driven-development|데이터 기반 개발]]", "[[ai-asset-pipeline|AI 게임 에셋 산업화 파이프라인]]", "[[ai-disclosure-player-sentiment|AI 디스클로저 플레이어 정서]]", "[[unreal-engine-5|Unreal Engine 5]]"]
+sources: ["[[gamedev-leadership-dynamics]]", "[[gi-tencent-live-service-strategy-2026-09]]", "[[carless-ai-decompilation-demos-2026-10]]", "[[zukowski-ai-cloners-2026-10]]", "[[carless-ai-signifier-engines-2026-10]]", "[[gi-tinybuild-ai-clones-2026-11]]", "[[unreal-engine-6-blueprints-update-2026-11]]", "[[carless-ai-steam-what-next-2026-12]]", "[[kocca-game-worker-survey-2026-12]]", "[[unreal-engine-5-9-release-2026-12]]", "[[roblox-ai-code-review-2026-12]]"]
+related: ["[[tencent|텐센트]]", "[[studio-culture|스튜디오 문화]]", "[[dev-org-structure|개발 조직 구조]]", "[[data-driven-development|데이터 기반 개발]]", "[[ai-asset-pipeline|AI 게임 에셋 산업화 파이프라인]]", "[[ai-disclosure-player-sentiment|AI 디스클로저 플레이어 정서]]", "[[unreal-engine-5|Unreal Engine 5]]", "[[ai-dev-tool-landscape|AI 개발 도구 지형]]", "[[roblox|Roblox]]"]
 created: 2026-04-23
-updated: 2026-12-14
+updated: 2026-12-21
 confidence: high
 ---
 
@@ -19,6 +19,12 @@ confidence: high
 | 2026 | 52% | 30% | 7% | 36% |
 
 부정적 정서는 3년 만에 3배 폭증했지만 개인 사용률은 36%로 안정적. **"AI를 비판하면서도 쓴다"**는 역설은 창작물 대체와 생산성 보조의 명확한 분리를 시사한다.
+
+## 국내 공공 통계 — 88.2%가 쓰고, 크런치도 늘었다 ([[kocca-game-worker-survey-2026-12]])
+
+2026-11 문체부 · 콘진원 조사(종사자 3,000명)에서 국내 게임 종사자의 **88.2%가 업무에 AI를 쓴다**고 답했다. 전년 72.0%에서 16.2%p 올랐고 프로그래밍 직군은 92.2%다. 73.1%는 생산성이 나아졌다고 했지만 같은 해 **크런치 경험률은 35.5%에서 51.8%로** 올랐고 보상 없는 노동시간도 9.2시간에서 11.3시간으로 늘었다. 크런치 원인 1위는 "늘 많은 업무량"(48.3%)이다. 쓰면서 겪는 어려움은 결과를 믿기 어렵다(46.5%)는 것이 가장 컸다.
+
+> ⚠️ 모순: 위 GDC 조사의 2026년 개인 사용률은 36%, 콘진원 조사의 업무 활용률은 88.2%다. 대상(글로벌 개발자 대 국내 종사자 전체)과 질문(개인 사용 대 업무 활용)이 달라 생긴 차이로 보이나, 정의를 맞춰 볼 자료는 아직 없다. 인용할 때 어느 조사인지 함께 적을 것.
 
 ## 용도별 수용도 격차
 
@@ -84,6 +90,14 @@ Carless는 Valve의 다음 조치로 AI 코드 공시(10% 미만)보다 **제출
 ## 엔진 회사가 이전 비용을 AI에 맡긴다 ([[unreal-engine-6-blueprints-update-2026-11]])
 
 2026-11 Epic은 UE6에서 Blueprint와 Actor 프레임워크를 빼면서, UE5 프로젝트를 옮기는 일은 AI가 크게 돕거나 전부 자동으로 할 것이라고 밝혔다. 근거는 Fortnite의 Blueprint 2만 개 이상을 AI로 Verse 약 300만 줄로 옮긴 실험이다(검증 중). AI가 "만드는 비용"을 낮춘다는 이야기에서 한 걸음 나아가 **플랫폼이 호환성을 끊는 근거로 AI를 쓴 첫 사례**다. 비용이 실제로 얼마인지, 외부 스튜디오의 프로젝트에서도 되는지는 아직 아무도 보여 주지 않았다. 상세는 [[unreal-engine-5|Unreal Engine 5]] 「UE6 로드맵」 절.
+
+## 엔진 계약이 에이전트를 받아들였다 — UE 5.9 ([[unreal-engine-5-9-release-2026-12]])
+
+2026-12-10 UE 5.9가 나오면서 Claude Code · Codex · Cursor 같은 코딩 에이전트를 에디터 안에서 쓰고(Unreal Assistant), 에이전트가 뷰포트를 보며 레벨 제작 · 디버깅을 하게 됐다(Unreal MCP, 실험). 같은 날 EULA에는 **"AI 에이전트로 엔진을 써도 되며 에이전트의 행위는 라이선시 책임"**이라는 문장이 들어갔다. Epic은 2024년에 엔진을 생성형 AI 입력으로 쓰는 것을 명시적으로 막았다가 2026-10에 풀었고, 두 달 뒤 에이전트 사용을 계약으로 허용했다. 이제 스튜디오가 정할 것은 "쓰느냐"보다 **누가 어떤 권한으로 돌리고 누가 검수하느냐**다. 상세는 [[unreal-engine-5|Unreal Engine 5]] 「UE 5.9」 소절.
+
+## 코드 리뷰가 다음 병목이다 — Roblox ([[roblox-ai-code-review-2026-12]])
+
+코딩 에이전트로 코드가 싸지면 막히는 곳은 "어떤 변경을 믿을지"다. [[roblox|Roblox]]는 사내 코드 리뷰를 AI에 맡겨 주 3만 건 이상을 리뷰하고, 지난 한 달 병합된 PR의 15% 이상을 에이전트가 스스로 승인했다. 엔지니어가 지적을 받아들인 비율은 출시 때 24%에서 77%로 올랐다. 방법은 세 가지다 — 팀이 "이런 코드는 이런 장애로 이어진다"는 규칙을 자연어로 쌓고, 서로 다른 회사 모델 둘 이상이 교차 검증하며, 기계 혼자 통과시켜도 되는 범위를 정책 코드로 좁게 정한다. 수치는 모두 회사 자체 측정이고, 게임 제작 코드가 아니라 플랫폼 서비스 코드다. 도구 출시 흐름은 [[ai-dev-tool-landscape|AI 개발 도구 지형]] 참조.
 
 ## 역할 변화
 

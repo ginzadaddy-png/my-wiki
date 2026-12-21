@@ -2765,3 +2765,63 @@ title: "활동 로그"
 - my-wiki `Update Quartz` run 50725524510 success — QUARTZ_TOKEN 정상
 - `Deploy Quartz site to GitHub Pages` run **50725553248 success** (1m31s, 2026-12-21T04:05:25Z)
 - deck 신규·수정 없음 → 단독 배포본(`dist/`) 재생성 불필요 / 챗봇 재색인 해당 없음(delist) / Quartz repo 변경 없음
+
+## [2026-12-21] decision | Wiki 2.0 착수 — 팀 공유 전제 · AI 개발 주간 트랙 신설 · 실무 소스 6곳 추가 · 월요일 루틴 재배치
+
+- 2.0 독자: 팀·사내 공유. 방식은 공개 Quartz 사이트를 링크로 공유(A안), 공개 위키 + 사내 해석층 이원화는 보류. 유료 소스 요약 수위 제한 없음(공개 내용만 다룬다는 사용자 판단)
+- 진단: 수집 108건·소스 250개 대비 산출물이 얇고, 주간 갱신이 시장·마케팅에 쏠려 AI 개발 트렌드 공백 — 기존 AI 개념(ai-gamedev 등)은 시장 시각 위주, 제작 도구·에이전트 쪽은 비어 있음
+- **작업 6: AI DEV RADAR 신설** (CLAUDE.md) — 사내 AI 주간 뉴스(노션 DB, 링크 발굴 경로·문구 인용 금지) + AI and Games · Roblox Newsroom · DeepMind · AI Gamechangers · 디스이즈게임. A(깊은 소스, 주 3건 상한 → 정식 ingest) · B(도구 출시 → 새 개념 「AI 개발 도구 지형」 표) · C(제외). **루틴이 위키 파일을 직접 고침**(강조점 확인 생략), 커밋·push는 LINT
+- **작업 5 소스 6곳 추가**: GDC YouTube RSS · Deconstructor of Fun · 80.lv(Breakdown만) · Game File · Godot Blog · Graphics Programming weekly(발굴 경로). 소스 후보 리서치에서 정체·벤더 PR·날짜 미표기 등 18곳 제외
+- 루틴: source-radar 월 10시(프롬프트 갱신) → **ai-dev-radar 월 14시(신규)** → **llm-wiki-lint 월 16시(11시에서 이동)**. 세 루틴 모델 모두 Opus 5.5
+- LINT changelog 주차 블록에 「AI 개발」 소제목 분리 규칙 추가
+- **미커밋 상태**
+
+## [2026-12-21] update | 외부 검토 지적 2건 수정 — Next Fest 자격 규정 · 서커펀치 반복 주기 표
+
+- steam-next-fest: 「운영 규칙」의 "EA 출시 후엔 부분 참가 가능"은 틀림 → Valve 공식 FAQ("Only unreleased games are eligible", EA 출시 *예정작*만 가능)로 교체, 원문 링크·확인일 명시. 같은 전제에 기댄 「추가 조사 주제」 1줄도 고침 · updated (CRLF 유지)
+- iteration-cycles: 비교표에서 6주 마일스톤과 전원 내부 플레이테스트가 한 행에 묶여 있던 것을 6주·6개월 두 행으로 분리(본문·gdc26-ghost-of-yotei와 일치) · 절 제목 보정 · updated. 이 절을 가리키는 앵커 링크 없음 확인
+- **미커밋 상태**
+
+## [2026-12-21] ingest | AI 트랙 — 콘진원 2026 게임종사자 노동환경 조사 (AI 활용 88.2% · 크런치 51.8%)
+
+- 발굴 경로: 사내 AI 주간 뉴스 (W50) — 링크는 게임메카 기사, 1차 출처로 콘진원 보도자료(kocca.kr nttNo=1293) 확인
+- Source: raw/articles/2026-12-09-kocca-game-worker-survey-2026.md (구조화 발췌, 보도자료 본문 확인 · 보고서 hwp 미열람)
+- 생성(source 1): **kocca-game-worker-survey-2026-12** (confidence medium, 「약점과 한계」 포함)
+- 업데이트(concept 1): ai-gamedev (새 절 「국내 공공 통계 — 88.2%가 쓰고, 크런치도 늘었다」 · sources · related · updated)
+- ⚠️ 모순 블록 신규 2건(같은 내용): GDC 2026 개인 AI 사용률 36% 대 콘진원 업무 AI 활용 88.2% — source 페이지 · ai-gamedev에 표시
+- 언론 보도의 고용 불안 수치(53.9% · 72.0%)는 보도자료에서 확인 못 해 제외
+
+## [2026-12-21] ingest | AI 트랙 — Epic 언리얼 엔진 5.9 출시 + EULA 업데이트 23
+
+- 발굴 경로: 사내 AI 주간 뉴스 (W50) — 링크는 80.lv 기사(2차), 1차 출처로 Epic 공지와 EULA 변경 이력 확인(WebFetch 403 → 크롬)
+- Source: raw/articles/2026-12-10-epic-unreal-engine-5-9.md (구조화 발췌, 공지 본문 전체 · EULA 변경 이력 확인, 출시 노트 · EULA 본문 미열람)
+- 생성(source 1): **unreal-engine-5-9-release-2026-12** (confidence high — Epic 1차 문서 두 개, 「약점과 한계」 포함)
+- 업데이트(concept 3): unreal-engine-5 (「UE6 로드맵」 아래 「2026-12 UE 5.9 출시」 소절 · sources · related · updated) · ai-gamedev (새 절 「엔진 계약이 에이전트를 받아들였다」) · ai-asset-pipeline (새 절 「2026-12 — 생성 도구가 엔진 안으로 들어왔다」 · sources · related · updated 06-17 → 12-21)
+
+## [2026-12-21] ingest | AI 트랙 — Roblox AI 코드 리뷰 (주 3만 건 · 병합 PR 15% 자율 승인)
+
+- 발굴 경로: Roblox Newsroom (Engineering, 2부작 같은 날)
+- Source: raw/articles/2026-12-14-roblox-ai-code-review.md (구조화 발췌, 두 글 본문 전체 확인)
+- 생성(source 1): **roblox-ai-code-review-2026-12** (confidence medium — 회사 자체 지표뿐, 「약점과 한계」 포함)
+- 업데이트(concept 1): ai-gamedev (새 절 「코드 리뷰가 다음 병목이다 — Roblox」). roblox 엔티티는 retrofit 규칙에 따라 손대지 않음
+
+## [2026-12-21] ai-radar | 도구 지형 18행 추가 · 스킵 12건
+
+- 첫 실행. **신규 concept: ai-dev-tool-landscape** 「AI 개발 도구 지형」 (루틴 예외 허용 페이지). `지금 흐름` 명제 5개 + 분야별 표 7개
+- 입력: 사내 AI 주간 뉴스 W50(12-14 발행, 12-07 – 12-13 커버 — 오늘 12-21 호 미발행이라 최근 7일 안 최신 호 사용) 링크 23건 + AI and Games 2 · Roblox Newsroom 7 · DeepMind 0 · AI Gamechangers 2 · 디스이즈게임 1 (12-14 – 12-21)
+- B 16행(+ A 연결 행 2 = 18행): FLUX 3.1 Video · Nano Banana 3 · HappyWan(Higgsfield, 원 개발사 발표 미확인) · Vividis Musa · Unity 6.7 LTS · GPT-6.3 Astra · Copilot programmatic tool calling · Antigravity+Nano Banana 3 · Cursor Multiplayer Agents · Copilot in VS 11월 · Roblox Customuse·Flowstate 인수 · 넥슨 휙(보도자료 기반 기사) · Google Playground · SynthID Detector+C2PA · Copilot 리뷰 심각도 필터 · Devin Xbox 플러그인(X 게시물 대신 Devin 릴리스 노트로 확인) / A 연결 행: UE 5.9 · Roblox 코드 리뷰
+- 2차 → 1차 교체: FLUX(neurohive → bfl.ai) · Devin(newxboxone.ru → docs.devin.ai) · UE 5.9(80.lv → unrealengine.com) · 콘진원(게임메카 → kocca.kr)
+- C 스킵 12: 게임메카 칼럼(1차 통계 없음) · World Labs Darkroom(1차는 X 게시물만, 상세 미공개) · SAM3 스플랫 애드온(개인 프로젝트) · RenderMan 28(영화 렌더러, 생성형 AI 아님) · Fortnite AI 논란(플레이어 주장, 사용 여부 미확인) · AI and Games 2026 회고(유료 구간, 내용 미확인) · AI and Games GOTY 팟캐스트(주제 밖) · Roblox 안전 가이드 · RIVALS e스포츠 · Roblox Replay(주제 밖) · AI Gamechangers 서밋 티켓 공지 · 디스이즈게임 「AI 시대 인디게임 독창성」(독창성 · 마케팅 강연, AI 도입 취재 아님)
+- 상한 초과로 미룬 A 후보: Roblox Reality 플레이어 프리뷰(17B 비디오 월드 모델) · AI Gamechangers 1인 개발 인터뷰(Escape From Chronos, AI 고지 뒤 언론 · Reddit 거부) · Ubisoft Rayman 반AI 숨은 메시지(Game Developer)
+- fetch 실패 0건 최종(Epic 2페이지 WebFetch 403 → 크롬 성공). 노션은 읽기만
+- **미커밋 상태** — 16시 LINT 배포 창구에서 처리
+
+## [2026-12-21] update | 2.0 첫 적용 — 홈 질문 입구 · 결론 블록 시범(steam-next-fest) · 소개 문구
+
+- index.md 재배치: 맨 위 「질문으로 찾기」 callout 4개(프로토타입 검증 · 출시 전 숫자 · 작은 팀 · AI 활용, 각각 개념 → 비교 → 보고서) → 보고서 → 개념 → 비교 → 「규모」(통계 카드, 결정·가설 카드 제거) → 결정·가설. 외부 검토(GPT) 제안 중 "버티컬 슬라이스" 입구는 위키 커버리지가 3개 파일뿐이라 보류
+- steam-next-fest: 맨 위 `## 지금 결론 (2026-12-21 기준)` — 명제 4개에 📜 공식 규칙 · 📊 관측·추정 · 💭 해석 라벨, 근거(표본·시점), 바뀌는 조건. 같은 Valve FAQ로 "분기마다" → "연 3회(2월·6월·10월)" 보정 (CRLF 유지). 형식은 사용자 확인 후 CLAUDE.md 규칙으로 승격 예정
+- overview `^wiki-intro`: "개인 지식베이스" → 팀이 꺼내 쓰는 지식베이스 문구 (사용자 승인)
+- CLAUDE.md INGEST 7번: 통계 카드 위치 변경 반영 + 질문 입구 링크 검토 규칙
+- AI DEV RADAR 첫 실행(14:11–14:24) 검수: 사내 출처 언급 0 · frontmatter·줄바꿈 정상 · Roblox 수치 4건 원문 대조 일치(교차 검증 항목은 Part 2 출처)
+- Quartz 로컬 빌드 통과(504 파싱 · 1,056 emit), 홈 callout 4개 · 끊긴 링크 0
+- **미커밋 상태** — 16시 LINT 배포 창구에서 처리

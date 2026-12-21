@@ -4,14 +4,52 @@ Last updated 2026-12-21
 
 ![[overview#^wiki-intro]]
 
-<div class="wiki-stats">
-  <div class="stat-card"><a href="sources/all.md" class="internal"><span class="stat-label">소스</span><span class="stat-num">249</span></a></div>
-  <div class="stat-card"><a href="entities/all.md#스튜디오" class="internal"><span class="stat-label">스튜디오</span><span class="stat-num">55</span></a></div>
-  <div class="stat-card"><a href="entities/all.md#게임" class="internal"><span class="stat-label">게임</span><span class="stat-num">55</span></a></div>
-  <div class="stat-card"><a href="concepts/all.md" class="internal"><span class="stat-label">개념</span><span class="stat-num">85</span></a></div>
-  <div class="stat-card"><a href="comparisons/all.md" class="internal"><span class="stat-label">비교 분석</span><span class="stat-num">23</span></a></div>
-  <div class="stat-card"><a href="reports/all.md" class="internal"><span class="stat-label">보고서</span><span class="stat-num">7</span></a></div>
-  <div class="stat-card"><a href="decisions/all.md" class="internal"><span class="stat-label">결정·가설</span><span class="stat-num">1</span></a></div>
+## 질문으로 찾기
+
+자주 나오는 질문에서 출발해 *개념 → 비교 → 보고서* 순서로 따라가면 됩니다.
+
+> [!question] 프로토타입에서 무엇을 검증할까?
+> 재미가 있는지를 짧은 주기로 확인하고, 통과한 것만 키운다 — 팀 아소비는 2주마다 프로토타입을 돌려 아이디어의 약 10%만 남긴다.
+> - 개념: [[rapid-prototyping|빠른 프로토타이핑과 반복 개발]] · [[playtesting|플레이테스팅 방법론]]
+> - 비교: [[iteration-cycles|반복 개발 주기]] · [[player-feedback|플레이어 피드백 수집 전략]]
+> - 보고서: [[reports/how-small-teams-ship-big-games|소규모 팀은 어떻게 대작을 만드는가]]
+
+> [!question] 출시 전 어떤 숫자를 믿을까?
+> 겉으로 보이는 관심(조회수·디스코드 인원)보다 행동으로 남는 숫자를, 비율보다 절대량을 본다.
+> - 개념: [[launch-metrics|흥행 예측 지표]] · [[steam-next-fest|Steam Next Fest]]
+> - 비교: [[forecasting-vs-launch-metrics|예측 vs 측정]] · [[data-vendor-estimates|데이터 벤더 추정치 비교]]
+> - 보고서: [[reports/steam-launch-strategy|스팀 신규 게임 출시의 성공 방정식]]
+
+> [!question] 작은 팀으로 큰 게임을 어떻게 만드나?
+> 인원수보다 한 결정에 몇 명을 맞춰야 하는지가 속도를 가른다 — 역할을 나누고, 도구를 만들고, 범위를 자른다.
+> - 개념: [[small-team-development|소규모 팀 개발 전략]] · [[designer-empowerment|디자이너 도구화]]
+> - 비교: [[small-studio-goty|소규모 스튜디오 대작 전략]] · [[aaa-scaling-strategy|중소 스튜디오의 AAA 도전 전략]]
+> - 보고서: [[reports/how-small-teams-ship-big-games|소규모 팀은 어떻게 대작을 만드는가]]
+
+> [!question] AI를 개발에 어떻게 쓰나?
+> 엔진과 코딩 도구가 에이전트를 직접 받아들이기 시작했고, 병목은 만들기에서 검증으로 옮겨 가는 중이다. 도구 지형은 매주 갱신한다.
+> - 개념: [[ai-dev-tool-landscape|AI 개발 도구 지형]] · [[ai-gamedev|게임 개발에서의 생성형 AI]] · [[ai-asset-pipeline|AI 게임 에셋 산업화 파이프라인]]
+> - 비교: [[ai-disclosure-player-sentiment|AI 디스클로저 플레이어 정서]] — 플레이어 쪽 반응
+> - 보고서: [[reports/ai-asset-pipeline-2026-report|AI 게임 에셋 산업화 파이프라인 분석]]
+
+새로 들어온 자료와 갱신은 매주 [[changelog|업데이트 소식]]에 정리합니다.
+
+---
+
+## 보고서 (Reports)
+
+위키 소스를 재구성한 발표 deck·분석 보고서·소스 기반 아티클. 전체 카탈로그는 [[reports/all|보고서 카탈로그]] 참조.
+
+<div class="pill-grid">
+
+- [[reports/steam-launch-strategy|스팀 신규 게임 출시의 성공 방정식 — Pre·Launch·Post funnel · 8 driver 정량 모델]]
+- [[reports/studio-risk-defense|스튜디오 리스크 방어 — 정리해고·자원 잠식·인재 유실을 차단하는 5축 메커니즘]]
+- [[reports/ai-asset-pipeline-2026-report|AI 게임 에셋 산업화 파이프라인 — 분석 보고서: 표준·생성·조직 세 계층 + Light AI·Embark 파이프라인 심층 프로파일]]
+- [[reports/how-small-teams-ship-big-games|소규모 팀은 어떻게 대작을 만드는가 — 의사결정 비용·정렬 표면·5메커니즘·반례]]
+- [[reports/pc-console-pricing-playbook|PC·콘솔 패키지 게임 기준 가격 결정 가이드 — 가격 결정력·포지션·실수령 검산·의사결정 순서도]]
+- [[reports/nexon-ir-2q26-analysis|넥슨 FY2026 2분기 IR 분석 — 메이플 확장 +63%·ARC Raiders 서구 돌파·특별배당 3,240억엔]]
+- [[reports/nexon-ir-3q26-analysis|넥슨 FY2026 3분기 IR 분석 — 클래식이 올린 메이플 +72%·서구 비중 10%로 후퇴·던파 확장 신작 2027년 연기]]
+
 </div>
 
 ---
@@ -42,6 +80,7 @@ Last updated 2026-12-21
 - [[ai-gamedev|게임 개발에서의 생성형 AI — 정서 데이터·도입 원칙·역할 변화]]
 - [[ai-asset-pipeline|AI 게임 에셋 산업화 파이프라인 — 단점 생성 한계·포맷 통일·경험 침전·노드 캔버스 (텐센트 Light AI)]]
 - [[ai-disclosure-player-sentiment|AI 디스클로저 플레이어 정서 — 구매자는 AI보다 불투명성에 반응·무관심 43%·신뢰 17%·조건부 수용 51%]]
+- [[ai-dev-tool-landscape|AI 개발 도구 지형 — 엔진 에이전트·코딩 에이전트·아트 생성·QA 자동화 출시 표, 매주 갱신]]
 - [[constraint-driven-creativity|제약 기반 창의성 — 한계가 깊이를 만든다, 미야모토의 조각 퍼즐 밀도]]
 
 </div>
@@ -158,20 +197,15 @@ Last updated 2026-12-21
 
 ---
 
-## 보고서 (Reports)
+## 규모
 
-위키 소스를 재구성한 발표 deck·분석 보고서·소스 기반 아티클. 전체 카탈로그는 [[reports/all|보고서 카탈로그]] 참조.
-
-<div class="pill-grid">
-
-- [[reports/steam-launch-strategy|스팀 신규 게임 출시의 성공 방정식 — Pre·Launch·Post funnel · 8 driver 정량 모델]]
-- [[reports/studio-risk-defense|스튜디오 리스크 방어 — 정리해고·자원 잠식·인재 유실을 차단하는 5축 메커니즘]]
-- [[reports/ai-asset-pipeline-2026-report|AI 게임 에셋 산업화 파이프라인 — 분석 보고서: 표준·생성·조직 세 계층 + Light AI·Embark 파이프라인 심층 프로파일]]
-- [[reports/how-small-teams-ship-big-games|소규모 팀은 어떻게 대작을 만드는가 — 의사결정 비용·정렬 표면·5메커니즘·반례]]
-- [[reports/pc-console-pricing-playbook|PC·콘솔 패키지 게임 기준 가격 결정 가이드 — 가격 결정력·포지션·실수령 검산·의사결정 순서도]]
-- [[reports/nexon-ir-2q26-analysis|넥슨 FY2026 2분기 IR 분석 — 메이플 확장 +63%·ARC Raiders 서구 돌파·특별배당 3,240억엔]]
-- [[reports/nexon-ir-3q26-analysis|넥슨 FY2026 3분기 IR 분석 — 클래식이 올린 메이플 +72%·서구 비중 10%로 후퇴·던파 확장 신작 2027년 연기]]
-
+<div class="wiki-stats">
+  <div class="stat-card"><a href="sources/all.md" class="internal"><span class="stat-label">소스</span><span class="stat-num">252</span></a></div>
+  <div class="stat-card"><a href="entities/all.md#스튜디오" class="internal"><span class="stat-label">스튜디오</span><span class="stat-num">55</span></a></div>
+  <div class="stat-card"><a href="entities/all.md#게임" class="internal"><span class="stat-label">게임</span><span class="stat-num">55</span></a></div>
+  <div class="stat-card"><a href="concepts/all.md" class="internal"><span class="stat-label">개념</span><span class="stat-num">86</span></a></div>
+  <div class="stat-card"><a href="comparisons/all.md" class="internal"><span class="stat-label">비교 분석</span><span class="stat-num">23</span></a></div>
+  <div class="stat-card"><a href="reports/all.md" class="internal"><span class="stat-label">보고서</span><span class="stat-num">7</span></a></div>
 </div>
 
 ---
