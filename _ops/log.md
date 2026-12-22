@@ -2856,3 +2856,7 @@ title: "활동 로그"
 - 자동 갱신: `_ops/status.md` 4곳(INGEST 108→111 · 소스 249→252 · 개념 85→86 · 총 md 500→504) / `wiki/overview.md` 핵심 테마에 ai-dev-tool-landscape 1줄 추가
 - changelog는 12월 3주차 블록에 「AI 개발」 소제목 + 주요 갱신 2줄 **초안만 보고** — 사용자 승인 대기, 파일 미반영
 - 커밋 · push 미실행 — 미push 커밋 2(8110d12 · 0d1d2ad) + 이번 lint 변경분
+
+## [2026-12-22] update | changelog 12월 3주차에 주요 갱신 2줄 + 「AI 개발」 소제목 반영
+
+- 12-21 16시 lint 초안을 사용자 승인 후 그대로 반영. 직전 push 120f1b7(lint 갱신 · 루틴 모델 Opus 5.6) 배포 run 50942420915 success
