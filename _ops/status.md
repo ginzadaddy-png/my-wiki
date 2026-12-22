@@ -8,16 +8,16 @@
 
 | 항목 | 수치 |
 |---|---|
-| 누적 INGEST 건수 (`_ops/log.md`의 ingest 항목 고유 수) | 108건 |
-| 소스 요약 (`wiki/sources/`) | 249개 |
-| 개념 페이지 (`wiki/concepts/`) | 85개 |
+| 누적 INGEST 건수 (`_ops/log.md`의 ingest 항목 고유 수) | 111건 |
+| 소스 요약 (`wiki/sources/`) | 252개 |
+| 개념 페이지 (`wiki/concepts/`) | 86개 |
 | 엔티티 페이지 (스튜디오·게임·플랫폼·인물, `wiki/entities/`) | 126개 |
 | 비교 페이지 (`wiki/comparisons/`) | 23개 |
 | 보고서 (`wiki/reports/`) | 7개 — deck 4 + 아티클 3 |
 | 결정·가설 (`wiki/decisions/`) | 1개 |
 | 마지막 갱신 | 2026-12-21 |
 
-총 약 500개 md 페이지가 wikilink로 연결되어 있고, 모두 frontmatter(`type`, `sources`, `related`, `confidence` 등) 기반으로 구조화되어 있어 graph 추론·검색에 활용된다.
+총 약 504개 md 페이지가 wikilink로 연결되어 있고, 모두 frontmatter(`type`, `sources`, `related`, `confidence` 등) 기반으로 구조화되어 있어 graph 추론·검색에 활용된다.
 
 ## 작업 환경
 

@@ -2845,3 +2845,14 @@ title: "활동 로그"
 - INGEST 5번에 블록 확인 한 줄, LINT 1번에 기준일 6개월 초과 블록 보고, 작업 6의 「지금 흐름」을 같은 형식으로
 - ai-dev-radar 루틴 프롬프트의 같은 문구 수정은 자동 모드 검사에서 거부됨 → 루틴이 CLAUDE.md를 먼저 읽고 CLAUDE.md를 우선하므로 다음 실행(12-28)부터 새 형식 적용. 프롬프트 문구 정리는 사용자 몫으로 남김
 - 커밋 완료 · **미push** — 16시 LINT 배포 창구에서 처리
+
+## [2026-12-21] lint | 주간 정기 점검 16시 (스케줄 루틴, 새 시간대 첫 실행)
+
+- 빌드: **통과** (504 파싱 · 1,056 emit · 51초). frontmatter YAML 오류 0 → 자동 수정 없음
+- 모순 표기 47줄·40개 파일(changelog 제외, 본문 참조 포함) — 이번 주 신규 블록 2(같은 내용): GDC 2026 개인 AI 사용률 36% 대 콘진원 업무 AI 활용 88.2% (kocca-game-worker-survey-2026-12 · ai-gamedev) · 끊긴 wikilink 0 · 고립 0(본문 링크 없이 카탈로그에서만 걸린 페이지 2: ps4 · xbox-one) · `]](` 0 · alias 슬래시 0 · frontmatter 역슬래시-달러 0 · confidence 위반 0
+- 결론 블록 2개(steam-next-fest · ai-dev-tool-landscape) 모두 기준일 12-21 → 6개월 초과 없음
+- 미페이지 개념(파일 수): Horizon 22 · Gears of War 16 · Resident Evil 16 · RTS 15 · 리니지 14 · 던파 14 · MapleStory 13 · Overwatch 11 · Battlefield 10 / 데이터 벤더 엔티티 없음(Alinea 105 · GameDiscoverCo 48 · Newzoo 39 · Sensor Tower 23 · Circana 19 · SteamDB 13)
+- raw 미처리 **0건** — 탐지 9건은 전부 기처리분(지난주와 동일)
+- 자동 갱신: `_ops/status.md` 4곳(INGEST 108→111 · 소스 249→252 · 개념 85→86 · 총 md 500→504) / `wiki/overview.md` 핵심 테마에 ai-dev-tool-landscape 1줄 추가
+- changelog는 12월 3주차 블록에 「AI 개발」 소제목 + 주요 갱신 2줄 **초안만 보고** — 사용자 승인 대기, 파일 미반영
+- 커밋 · push 미실행 — 미push 커밋 2(8110d12 · 0d1d2ad) + 이번 lint 변경분
